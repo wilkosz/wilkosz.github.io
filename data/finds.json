@@ -1,13 +1,12 @@
 {
-  "as_of": "2026-12-18T08:02",
-  "summary": "Three of the six loader tractors sold this week (McCormick S-Max 90, Kioti PX1053, NH T5060), leaving the new Lovol 90hp ($51,990), the JD 5093E ($70,000) and the Ritchie Bros Lovol P4110 ($70,000). Auction yards are quiet before Christmas: Slattery shows no agriculture or portable-building lots, and Grays has three ag lots, none of them fit. Offset discs and diesel tanks are still cheap privately; no new portable home clears the two-room-plus-bathroom bar.",
+  "as_of": "2026-12-18T13:10",
+  "summary": "Pre-Christmas market is thin. Slattery's agriculture and container categories were empty and Grays had three tractor lots, none in range. The best new tractor is a 2014 Case JX100 with loader on AuctionsPlus near Albury, closing 28 Jan. Rippers, discs, diesel tanks and cabins are all unchanged apart from one price drop and one sale pending.",
   "headlines": [
-    "Tractor sold: McCormick S-Max 90 (251 hrs, $62k), Kioti PX1053 ($69.5k) and NH T5060 ($52k) all marked Sold.",
-    "New: 2017 Deutz-Fahr 5120C, 113hp, 3,890 hrs, loader, $63,900 inc GST, Colac VIC, about 530km.",
-    "Lead, no price: 2021 Deutz Agrofarm 115 with loader, 430 hrs, passed in on AuctionsPlus at Jugiong. Worth a phone call.",
-    "Griffith 28-plate Blue Line offset disc down from $7,500 to $5,800.",
-    "New: 28-plate Napier offset disc, $5,500 negotiable, Swan Hill, about 350km; tyres need replacing.",
-    "Young container home now Pending; Seymour granny flat and Wallaroo 1,000 L tank gone."
+    "New: 2014 Case Farmall JX100, 100hp, Challenge loader, 1,860 hours, Jindera (about 250km), no buyer premium, AuctionsPlus closes 28 Jan.",
+    "New: Jarrett 24-plate trailing offset discs with ram, $5,000, Bendigo (about 380km).",
+    "Yalgogrin single-tyne ripper dropped from $350 to $250.",
+    "2010 container home ($15,000) now shows sale pending on Facebook.",
+    "Also seen: 2019 Kubota M9540, 441 hours, Griffith, $73,000 ex GST, but it carries a Burder forklift mast, not a loader, and has no cab."
   ],
   "finds": [
     {
@@ -307,6 +306,28 @@
       "photo": "img/finds/fb-1605224174739541.jpg"
     },
     {
+      "key": "fb-881842591013684",
+      "want": "offset-discs",
+      "title": "Jarrett 24-plate trailing offset discs with ram",
+      "price_aud": 5000,
+      "location": "Bendigo, VIC",
+      "distance_km": 380,
+      "detail": [
+        "24 plates",
+        "trailing, hydraulic ram fitted",
+        "width not stated",
+        "used, good"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/881842591013684/",
+      "verdict": "decent",
+      "why": "Australian-made 24-plate set complete with ram at $5,000; width needs confirming.",
+      "status": "live",
+      "first_seen": "2026-12-18",
+      "updated": "2026-12-18",
+      "photo": "img/finds/fb-881842591013684.jpg"
+    },
+    {
       "key": "fb-1125242527170602",
       "want": "offset-discs",
       "title": "28-plate Napier Grasslands offset disc plough",
@@ -434,27 +455,6 @@
       "photo": "img/finds/fb-1576107450589526.jpg"
     },
     {
-      "key": "fb-1736086710766636",
-      "want": "offset-discs",
-      "title": "John Shearer 24-plate offset disc, hydraulic lift",
-      "price_aud": 9500,
-      "location": "Undera, VIC",
-      "distance_km": 280,
-      "detail": [
-        "24 plates",
-        "hydraulic lift",
-        "greased every use, seller says like new",
-        "working width not stated"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/1736086710766636/",
-      "verdict": "decent",
-      "why": "Known Australian brand at 24 plates with a lift ram; confirm cut width before calling it a fit.",
-      "status": "live",
-      "first_seen": "2026-11-23",
-      "updated": "2026-12-18"
-    },
-    {
       "key": "fb-1117657974131225",
       "want": "portable-home",
       "title": "Expanding container cabin, 2 bed, full bathroom, base unit (new)",
@@ -561,7 +561,7 @@
       "want": "portable-home",
       "title": "2010 homemade container home, bunk room, kitchenette, lounge, toilet and shower",
       "price_aud": 15000,
-      "price_note": "transport not included",
+      "price_note": "sale pending on Facebook as of 18 Dec",
       "location": "Young, NSW",
       "distance_km": 250,
       "detail": [
@@ -732,6 +732,32 @@
       "photo_url": "https://cdn.ironpla.net/i/23579/540/b1c7b3be-ee44-3e96-b3ed-16cf0a7e540a-med.jpg"
     },
     {
+      "key": "auctionsplus-case-jx100-jindera",
+      "want": "tractor",
+      "title": "2014 Case IH Farmall JX100 with Challenge loader, 1,860 hours",
+      "price_aud": null,
+      "price_note": "online auction, no buyer premium, GST registered",
+      "location": "Jindera, NSW",
+      "distance_km": 250,
+      "detail": [
+        "1,860 hours",
+        "100hp, 4WD",
+        "Challenge front-end loader, bucket and hay forks",
+        "A/C heated cab, near-new tyres",
+        "Auction closes 28 Jan 2027"
+      ],
+      "source": "AuctionsPlus",
+      "url": "https://auctionsplus.com.au/browse/machinery?categoryMachinery=Agriculture&categoryType=Tractor",
+      "verdict": "strong",
+      "why": "Clears every must at 1,860 hours and 100hp with a loader, close by, no premium; price set by the auction.",
+      "status": "live",
+      "ends": "2027-01-28",
+      "first_seen": "2026-12-18",
+      "updated": "2026-12-18",
+      "photo": "img/finds/auctionsplus-case-jx100-jindera.jpg",
+      "photo_url": "https://auctionsplusblob.blob.core.windows.net/apmediaprod/Thumbnails/1639330306296244033_f01b83d3-784d-48ed-b7af-6b31e835ba6f.webp"
+    },
+    {
       "key": "fb-1019671460703890",
       "want": "tractor",
       "title": "2017 Deutz-Fahr 5120C 4WD with Agro-Lift loader, 3,890 hours",
@@ -752,6 +778,30 @@
       "verdict": "decent",
       "why": "Clears hp, hours and loader at $63,900, but it is about 130km past the 400km limit.",
       "status": "live",
+      "first_seen": "2026-12-18",
+      "updated": "2026-12-18"
+    },
+    {
+      "key": "pickles-62493492",
+      "want": "tractor",
+      "title": "Case IH Farmall 110JX with loader, 216 hours",
+      "price_aud": null,
+      "price_note": "Pickles online auction, buyer premium applies; opens 12 Jan",
+      "location": "Tamworth, NSW",
+      "distance_km": 690,
+      "detail": [
+        "216 hours",
+        "110hp class, 4cyl turbo",
+        "front-end loader",
+        "year not stated",
+        "Auction opens 12 Jan 2027"
+      ],
+      "source": "Pickles",
+      "url": "https://www.pickles.com.au/used/details/earthmoving-and-mobile-plant/case-farmall-110jx/62493492",
+      "verdict": "stretch",
+      "why": "Very low hours with a loader, but about 690km away, well past the 400km limit.",
+      "status": "live",
+      "ends": "2027-01-12",
       "first_seen": "2026-12-18",
       "updated": "2026-12-18"
     }
