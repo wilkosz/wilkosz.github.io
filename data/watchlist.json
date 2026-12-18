@@ -7,12 +7,12 @@
     "status": "watch",
     "conviction": "medium",
     "thesis": "AI connectivity (PCIe/CXL retimers, Scorpio switches) riding rack-scale buildouts.",
-    "risks": "Rich multiple; after-hours pop may fade.",
-    "price_usd": 207.77,
-    "catalyst": "Rebounded +9.2% from Nov 25 to $207.77 Nov 27 (holiday, half day); thesis intact.",
+    "risks": "Rich multiple; +31% in 3 days may fade.",
+    "price_usd": 241.16,
+    "catalyst": "$241.16, +16% vs Nov 27; +10.4% Dec 16, +14.7% Dec 17. Dec 16-17 rally on Trump openness to China chip exports; thesis intact. Dec 18 intraday.",
     "source": "https://stockanalysis.com/stocks/alab/history/",
     "added": "2026-08-24",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   },
   {
     "ticker": "AMD",
@@ -22,12 +22,12 @@
     "status": "watch",
     "conviction": "medium",
     "thesis": "Second-source AI GPU supplier; OpenAI capacity via TensorWave 450MW deal.",
-    "risks": "Hunterbrook short-seller China-ties report Nov 19; -18% in two days.",
-    "price_usd": 425.06,
-    "catalyst": "Rebounded +4.7% from Nov 25 to $425.06 Nov 27 (holiday, half day); thesis intact.",
+    "risks": "Hunterbrook China-ties report; China export policy still unannounced.",
+    "price_usd": 510.74,
+    "catalyst": "$510.74, +20% vs Nov 27; +9.3% Dec 16, +11.6% Dec 17. Dec 16-17 rally on Trump openness to China chip exports; thesis intact. Dec 18 intraday.",
     "source": "https://stockanalysis.com/stocks/amd/history/",
     "added": "2026-11-04",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   },
   {
     "ticker": "AVGO",
@@ -37,12 +37,12 @@
     "status": "accumulate",
     "conviction": "medium",
     "thesis": "Custom AI accelerators and networking for hyperscalers.",
-    "risks": "Goldman and TD Cowen PT cuts; customer concentration.",
-    "price_usd": 312.24,
-    "catalyst": "Rebounded +3.8% from Nov 25 to $312.24 Nov 27 (holiday, half day); thesis intact.",
+    "risks": "Customer concentration; PT cuts earlier in Nov.",
+    "price_usd": 389.9,
+    "catalyst": "$389.90, +25% vs Nov 27; +7.9% Dec 17. Dec 16-17 rally on Trump openness to China chip exports; thesis intact. Dec 18 intraday.",
     "source": "https://stockanalysis.com/stocks/avgo/history/",
     "added": "2026-08-24",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   },
   {
     "ticker": "CLS",
@@ -52,12 +52,12 @@
     "status": "accumulate",
     "conviction": "high",
     "thesis": "Hyperscaler switch and server assembly; 800G/1.6T ramp.",
-    "risks": "Customer concentration; -15% Nov 20, worst on list; Bernstein PT cut to $340.",
-    "price_usd": 203.27,
-    "catalyst": "Rebounded +5.9% from Nov 25 to $203.27 Nov 27 (holiday, half day); thesis intact.",
+    "risks": "Customer concentration; volatile.",
+    "price_usd": 243.45,
+    "catalyst": "$243.45, +20% vs Nov 27; +13.1% Dec 16. Dec 16-17 rally on Trump openness to China chip exports; thesis intact. Dec 18 intraday.",
     "source": "https://stockanalysis.com/stocks/cls/history/",
     "added": "2026-10-10",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   },
   {
     "ticker": "SKHY",
@@ -67,12 +67,12 @@
     "status": "accumulate",
     "conviction": "medium",
     "thesis": "HBM leader supplying Nvidia/AMD.",
-    "risks": "DRAM price-fixing suit; Rosen and Kessler Topaz probes; DRAM spot flat.",
-    "price_usd": 119.01,
-    "catalyst": "Rebounded +7.1% from Nov 25 to $119.01 Nov 27 (holiday, half day); thesis intact.",
+    "risks": "DRAM price-fixing suit; DRAM spot falling (DDR5 51.3, -15% since Nov 27).",
+    "price_usd": 130.8,
+    "catalyst": "$130.80, +10% vs Nov 27; -4.4% Dec 18 intraday after +6.6% Dec 17. Dec 16-17 rally on Trump openness to China chip exports; thesis intact. Dec 18 intraday.",
     "source": "https://stockanalysis.com/stocks/skhy/history/",
     "added": "2026-08-24",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   },
   {
     "ticker": "VRT",
@@ -82,12 +82,12 @@
     "status": "accumulate",
     "conviction": "medium",
     "thesis": "Power and liquid cooling for AI data centres.",
-    "risks": "BofA dropped from US 1 List Nov 19; data-centre backlash in some states.",
-    "price_usd": 178.85,
-    "catalyst": "Rebounded +3.2% from Nov 25 to $178.85 Nov 27 (holiday, half day); thesis intact.",
+    "risks": "Data-centre backlash in some states.",
+    "price_usd": 190.6,
+    "catalyst": "$190.60, +6.6% vs Nov 27; +7.7% Dec 16. Dec 16-17 rally on Trump openness to China chip exports; thesis intact. Dec 18 intraday.",
     "source": "https://stockanalysis.com/stocks/vrt/history/",
     "added": "2026-09-29",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   },
   {
     "ticker": "BE",
@@ -97,12 +97,12 @@
     "status": "watch",
     "conviction": "medium",
     "thesis": "On-site fuel-cell power for data centres short on grid.",
-    "risks": "Kahn Swick & Foti probe of officers; -2.2% Nov 17.",
-    "price_usd": 163.08,
-    "catalyst": "Rebounded +6.7% from Nov 25 to $163.08 Nov 27 (holiday, half day); thesis intact.",
+    "risks": "Kahn Swick & Foti probe; stretched after +30% in 3 weeks.",
+    "price_usd": 211.86,
+    "catalyst": "$211.86, +30% vs Nov 27; +10.5% Dec 17. Dec 16-17 rally on Trump openness to China chip exports; thesis intact. Dec 18 intraday.",
     "source": "https://stockanalysis.com/stocks/be/history/",
     "added": "2026-08-24",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   },
   {
     "ticker": "GEV",
@@ -112,12 +112,12 @@
     "status": "accumulate",
     "conviction": "high",
     "thesis": "Gas turbines and grid gear sold out years ahead.",
-    "risks": "Erste cut to Hold Nov 18 on slower new-order pace; SoftBank cut US DC plans.",
-    "price_usd": 736.85,
-    "catalyst": "Rebounded +3.1% from Nov 25 to $736.85 Nov 27 (holiday, half day); thesis intact.",
+    "risks": "Slower new-order pace flagged by Erste.",
+    "price_usd": 820.7,
+    "catalyst": "$820.70, +11% vs Nov 27; +8.6% Dec 16. Dec 16-17 rally on Trump openness to China chip exports; thesis intact. Dec 18 intraday.",
     "source": "https://stockanalysis.com/stocks/gev/history/",
     "added": "2026-08-24",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   },
   {
     "ticker": "HOOD",
@@ -127,12 +127,12 @@
     "status": "watch",
     "conviction": "medium",
     "thesis": "Retail brokerage and crypto platform expanding abroad.",
-    "risks": "Kalshi adding stock trading; Evercore PT $100; crypto slump; -4.0% Nov 17.",
-    "price_usd": 67.91,
-    "catalyst": "Rebounded +3.2% from Nov 25 to $67.91 Nov 27 (holiday, half day); thesis intact.",
+    "risks": "Kalshi competition; crypto slump.",
+    "price_usd": 73.52,
+    "catalyst": "$73.52, +8% vs Nov 27; +12.1% Dec 17.",
     "source": "https://stockanalysis.com/stocks/hood/history/",
     "added": "2026-08-24",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   },
   {
     "ticker": "MELI",
@@ -142,12 +142,12 @@
     "status": "accumulate",
     "conviction": "medium",
     "thesis": "LatAm e-commerce and fintech compounder.",
-    "risks": "Brazil fears; UBS and BofA PT cuts.",
-    "price_usd": 1533.92,
-    "catalyst": "Rebounded +4.5% from Nov 25 to $1,533.92 Nov 27 (holiday, half day); thesis intact.",
+    "risks": "Brazil fears; lagged the rally.",
+    "price_usd": 1458.51,
+    "catalyst": "$1,458.51, -4.9% vs Nov 27; missed the chip rally; thesis intact.",
     "source": "https://stockanalysis.com/stocks/meli/history/",
     "added": "2026-08-24",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   },
   {
     "ticker": "NET",
@@ -157,12 +157,12 @@
     "status": "accumulate",
     "conviction": "high",
     "thesis": "Edge network and Workers AI inference platform.",
-    "risks": "Valuation; -3.0% Nov 17.",
-    "price_usd": 296.85,
-    "catalyst": "Rebounded +4.8% from Nov 25 to $296.85 Nov 27 (holiday, half day); thesis intact.",
+    "risks": "Valuation after +26% in 3 weeks.",
+    "price_usd": 375.14,
+    "catalyst": "$375.14, +26% vs Nov 27; +10.3% Dec 15; thesis intact.",
     "source": "https://stockanalysis.com/stocks/net/history/",
     "added": "2026-08-24",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   },
   {
     "ticker": "SE",
@@ -172,12 +172,12 @@
     "status": "watch",
     "conviction": "low",
     "thesis": "SE Asia e-commerce, gaming, fintech.",
-    "risks": "Run of PT cuts (Phillip $130, JPM $132, Barclays $150); -3.1% Nov 17.",
-    "price_usd": 69.07,
-    "catalyst": "Rebounded +3.3% from Nov 25 to $69.07 Nov 27 (holiday, half day); thesis intact.",
+    "risks": "Run of PT cuts; weakest growth case on list.",
+    "price_usd": 73.78,
+    "catalyst": "$73.78, +6.8% vs Nov 27; quiet; thesis intact but weakest.",
     "source": "https://stockanalysis.com/stocks/se/history/",
     "added": "2026-08-24",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   },
   {
     "ticker": "6861",
@@ -187,13 +187,13 @@
     "status": "buy",
     "conviction": "high",
     "thesis": "Factory automation sensors with very high margins.",
-    "risks": "Manufacturing cycle; yen.",
-    "price_usd": 97.15,
-    "catalyst": "Tokyo +3.7% Nov 27 to JPY 14,845 after -2.4% Nov 26; thesis intact.",
+    "risks": "Manufacturing cycle (US flash PMI 9-month low); yen.",
+    "price_usd": 100.65,
+    "catalyst": "Tokyo JPY 15,380 Dec 18 (+1.8%), +3.6% vs Nov 27; thesis intact.",
     "source": "https://stockanalysis.com/quote/tyo/6861/history/",
     "added": "2026-08-24",
-    "updated": "2026-11-27",
-    "note": "USD at ~152.8 JPY, implied from prior entry."
+    "updated": "2026-12-18",
+    "note": "USD at ~152.8 JPY, carried from prior entry; FX not re-checked."
   },
   {
     "ticker": "ASML",
@@ -203,12 +203,12 @@
     "status": "buy",
     "conviction": "high",
     "thesis": "EUV lithography monopoly.",
-    "risks": "Chip capex pause if AI trade unwinds; export curbs.",
-    "price_usd": 1328.6,
-    "catalyst": "Rebounded +2.0% from Nov 25 to $1,328.60 Nov 27 (holiday, half day); thesis intact.",
+    "risks": "Export curbs; chip capex pause if AI trade unwinds.",
+    "price_usd": 1421.58,
+    "catalyst": "$1,421.58, +7% vs Nov 27; +4.5% Dec 16, +5.0% Dec 17. Dec 16-17 rally on Trump openness to China chip exports; thesis intact. Dec 18 intraday.",
     "source": "https://stockanalysis.com/stocks/asml/history/",
     "added": "2026-08-24",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   },
   {
     "ticker": "TER",
@@ -219,10 +219,10 @@
     "conviction": "medium",
     "thesis": "Semi test gaining AI compute share.",
     "risks": "Nvidia dependence.",
-    "price_usd": 223.38,
-    "catalyst": "Rebounded +5.3% from Nov 25 to $223.38 Nov 27 (holiday, half day); thesis intact.",
+    "price_usd": 248.99,
+    "catalyst": "$248.99, +11.5% vs Nov 27; -2.4% Dec 18 intraday after +9.1%/+7.4% Dec 16-17. Dec 16-17 rally on Trump openness to China chip exports; thesis intact. Dec 18 intraday.",
     "source": "https://stockanalysis.com/stocks/ter/history/",
     "added": "2026-08-24",
-    "updated": "2026-11-27"
+    "updated": "2026-12-18"
   }
 ]

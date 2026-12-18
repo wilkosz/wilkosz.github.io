@@ -1,245 +1,65 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-18",
   "events": [
     {
-      "key": "2026-11-28-fed-blackout",
-      "date": "2026-11-28",
-      "time": "Through Dec 10",
-      "ticker": "FED",
-      "title": "Fed blackout before Dec 9 FOMC",
-      "type": "central_bank",
-      "why": "No Fed speeches; markets price ~90% 25bp hike, ~10% 50bp.",
-      "link": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview"
-    },
-    {
-      "key": "2026-11-30-aws-reinvent",
-      "date": "2026-11-30",
-      "time": "Nov 30 - Dec 4, Las Vegas; Garman keynote Tue Dec 1 8:30am PT (Wed 3:30am AEDT)",
-      "ticker": "AMZN",
-      "title": "AWS re:Invent 2026",
-      "type": "conference",
-      "why": "AI capex, Trainium and custom-silicon news; read-through for MRVL, ALAB, AVGO.",
-      "link": "https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2026/"
-    },
-    {
-      "key": "2026-12-01-crwd-q3",
-      "date": "2026-12-01",
-      "time": "After close; call 2:00pm PT (Wed 9:00am AEDT) (confirmed)",
-      "ticker": "CRWD",
-      "title": "CrowdStrike fiscal Q3 2027 results",
-      "type": "earnings",
-      "why": "ARR growth vs AI-security competition; peer read for NET.",
-      "link": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-announces-date-fiscal-third-quarter-2027-financial"
-    },
-    {
-      "key": "2026-12-01-jolts",
-      "date": "2026-12-01",
-      "time": "10am ET = 2am AEDT Wed",
-      "ticker": "MACRO",
-      "title": "JOLTS job openings, October",
-      "type": "macro",
-      "why": "Labour demand check before the Dec 9 FOMC. Date confirmed on the BLS schedule.",
-      "link": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-    },
-    {
-      "key": "2026-12-01-ism-manufacturing",
-      "date": "2026-12-01",
-      "time": "10:00am ET (Wed 2:00am AEDT) - ISM calendar",
-      "ticker": "MACRO",
-      "title": "ISM manufacturing PMI, November",
-      "type": "macro",
-      "why": "Factory demand and prices paid; ISM services follows Dec 3.",
-      "link": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
-    },
-    {
-      "key": "2026-12-01-rba-bullock",
-      "date": "2026-12-01",
-      "time": "7:15pm AEDT",
-      "ticker": "MACRO",
-      "title": "RBA Governor Bullock fireside chat, ABE annual dinner",
-      "type": "central_bank",
-      "why": "Signal a week before the Dec 7-8 board meeting (decision Tue Dec 8 2:30pm AEDT).",
-      "link": "https://www.rba.gov.au/schedules-events/calendar/"
-    },
-    {
-      "key": "2026-12-01-mrvl-q3-fy27",
-      "date": "2026-12-01",
-      "time": "After close; call 1:30pm PT (Wed 8:30am AEDT) (confirmed)",
-      "ticker": "MRVL",
-      "title": "Marvell fiscal Q3 2027 results and call",
-      "type": "earnings",
-      "why": "Holding. Custom AI silicon and optics read, first print since the all-stock Lumentum deal. Moved from the Nov 26 aggregator date.",
-      "link": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
-    },
-    {
-      "key": "2026-12-01-nvda-huang-house",
-      "date": "2026-12-01",
-      "time": "TBC (closed door)",
-      "ticker": "NVDA",
-      "title": "Huang closed-door interview with three House committees",
-      "type": "other",
-      "why": "First testimony since his return as CEO; only a released transcript would be public. Watch for leaks on the Megaspeed/China chip probe.",
-      "link": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
-    },
-    {
-      "key": "2026-12-01-okta-q3",
-      "date": "2026-12-01",
-      "time": "After close; webcast 2:00pm PT / 5:00pm ET (Wed 9:00am AEDT)",
-      "ticker": "OKTA",
-      "title": "Okta fiscal Q3 2027 results",
-      "type": "earnings",
-      "why": "Identity-security spend; read with CRWD same night.",
-      "link": "https://finviz.com/news/413169/okta-to-announce-third-quarter-fiscal-year-2027-financial-results-on-december-1-2026"
-    },
-    {
-      "key": "2026-12-02-crm-q3",
-      "date": "2026-12-02",
-      "time": "After close; call 5:00pm ET (Thu 9:00am AEDT)",
-      "ticker": "CRM",
-      "title": "Salesforce fiscal Q3 results",
-      "type": "earnings",
-      "why": "Agentforce monetisation; read for WDAY, SNOW, enterprise AI spend.",
-      "link": "https://techintelpro.com/news/AI/Enterprise-AI/salesforce-to-announce-q3-fiscal-2027-results-on-december-2"
-    },
-    {
-      "key": "2026-12-02-au-gdp-q3",
-      "date": "2026-12-02",
+      "key": "2026-12-22-rba-minutes",
+      "date": "2026-12-22",
       "time": "11:30am AEDT",
       "ticker": "MACRO",
-      "title": "Australia Q3 GDP (National Accounts)",
-      "type": "macro",
-      "why": "Growth read six days before the RBA Dec 8 decision.",
-      "link": "https://www.abs.gov.au/release-calendar/future-releases/202612"
-    },
-    {
-      "key": "2026-12-02-nvda-teter-house",
-      "date": "2026-12-02",
-      "time": "TBC (closed door)",
-      "ticker": "NVDA",
-      "title": "Nvidia general counsel Tim Teter, closed-door House interview",
-      "type": "other",
-      "why": "Second leg of the House chip-smuggling inquiry.",
-      "link": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
-    },
-    {
-      "key": "2026-12-02-snow-q3",
-      "date": "2026-12-02",
-      "time": "After close (Thu morning AEDT); call time per IR",
-      "ticker": "SNOW",
-      "title": "Snowflake fiscal Q3 2027 results",
-      "type": "earnings",
-      "why": "AI data-platform consumption; read with CRM same night.",
-      "link": "https://www.snowflake.com/en/news/press-releases/fy27-q3-earnings-date-announcement/"
-    },
-    {
-      "key": "2026-12-02-zs-q1",
-      "date": "2026-12-02",
-      "time": "After close; call 1:30pm PT (Thu 8:30am AEDT)",
-      "ticker": "ZS",
-      "title": "Zscaler fiscal Q1 2027 results",
-      "type": "earnings",
-      "why": "Security spend read; guide was $935-939M revenue, ~19% growth.",
-      "link": "https://www.globenewswire.com/news-release/2026/11/05/3396397/0/en/zscaler-to-host-first-quarter-fiscal-year-2027-earnings-conference-call.html"
-    },
-    {
-      "key": "2026-12-03-ism-services",
-      "date": "2026-12-03",
-      "time": "10:00am ET (Fri 2:00am AEDT)",
-      "ticker": "MACRO",
-      "title": "ISM services PMI, November",
-      "type": "macro",
-      "why": "Services prices feed the hike-size debate.",
-      "link": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
-    },
-    {
-      "key": "2026-12-03-nvda-senate-hearing",
-      "date": "2026-12-03",
-      "time": "TBC; date requested, not final",
-      "ticker": "NVDA",
-      "title": "Senate Banking public hearing requested with Huang; Commerce's Kessler asked to testify to House",
-      "type": "other",
-      "why": "Only public session in the probe. Sen. Tim Scott has floated a subpoena if Huang declines. Headline risk for NVDA and export rules.",
-      "link": "https://www.aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate"
-    },
-    {
-      "key": "2026-12-04-us-jobs-nov",
-      "date": "2026-12-04",
-      "time": "8:30am ET = 12:30am AEDT Sat",
-      "ticker": "MACRO",
-      "title": "US jobs report, November",
-      "type": "macro",
-      "why": "Last payrolls before the Dec 9 decision. Jobless claims were 189k last week, so a strong print could push the debate from 25bp to 50bp. Date confirmed on the BLS schedule.",
-      "link": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-    },
-    {
-      "key": "2026-12-08-us-productivity",
-      "date": "2026-12-08",
-      "time": "8:30am ET = 12:30am AEDT Wed",
-      "ticker": "MACRO",
-      "title": "US Q3 productivity and unit labour costs, revised",
-      "type": "macro",
-      "why": "Unit labour costs feed the Fed's view of wage-driven inflation, released the day the FOMC meeting starts.",
-      "link": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-    },
-    {
-      "key": "2026-12-08-rba-decision",
-      "date": "2026-12-08",
-      "time": "2:30pm AEDT; Bullock presser 3:30pm AEDT",
-      "ticker": "RBA",
-      "title": "RBA cash rate decision (Dec 7-8), last of 2026",
+      "title": "RBA minutes, December board meeting",
       "type": "central_bank",
-      "why": "Last RBA call of the year after Oct CPI (Nov 25) and Q3 GDP (Dec 2).",
+      "why": "Read on how close the board is to a February move.",
       "link": "https://www.rba.gov.au/schedules-events/calendar/"
     },
     {
-      "key": "2026-12-09-avgo-q4",
-      "date": "2026-12-09",
-      "time": "After US close; call 2pm PT / 5pm ET (Thu 9:00am AEDT) (confirmed)",
-      "ticker": "AVGO",
-      "title": "Broadcom Q4 FY26 results and call",
-      "type": "earnings",
-      "why": "Watchlist AI custom-silicon bellwether; guide was about $34.8B revenue. Read-through for MRVL, TSM, ALAB.",
-      "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+      "key": "2026-12-23-us-gdp",
+      "date": "2026-12-23",
+      "time": "8:30am ET (Thu 12:30am AEDT)",
+      "ticker": "MACRO",
+      "title": "US GDP Q3 third estimate and corporate profits",
+      "type": "macro",
+      "why": "Final Q3 growth and profit read after a Fed hike.",
+      "link": "https://www.bea.gov/news/schedule"
     },
     {
-      "key": "2026-12-09-fomc",
-      "date": "2026-12-09",
-      "time": "2:00pm ET decision, 2:30pm presser (Thu 6:00am / 6:30am AEDT)",
+      "key": "2026-12-23-us-pce",
+      "date": "2026-12-23",
+      "time": "8:30am ET (Thu 12:30am AEDT)",
       "ticker": "MACRO",
-      "title": "FOMC decision (Dec 8-9): hike priced in",
+      "title": "US PCE inflation and spending, November",
+      "type": "macro",
+      "why": "Fed's preferred gauge; Warsh called inflation too high, two 2027 hikes in dots.",
+      "link": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "key": "2026-12-25-holiday",
+      "date": "2026-12-25",
+      "time": "All day",
+      "ticker": "MACRO",
+      "title": "Christmas: US and ASX closed",
+      "type": "other",
+      "why": "ASX also shut Dec 28 (Boxing Day observed).",
+      "link": "https://www.rba.gov.au/schedules-events/calendar/"
+    },
+    {
+      "key": "2026-12-30-fomc-minutes",
+      "date": "2026-12-30",
+      "time": "2:00pm ET (Thu 6:00am AEDT)",
+      "ticker": "FED",
+      "title": "FOMC minutes, Dec 8-9 meeting",
       "type": "central_bank",
-      "why": "Futures price roughly 98% odds of a 25bp hike from 3.75-4.00%; dot plot sets 2027 path for growth stocks.",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html"
+      "why": "How firm the case is for a January hike.",
+      "link": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     },
     {
-      "key": "2026-12-10-us-cpi-nov",
-      "date": "2026-12-10",
-      "time": "8:30am ET = 12:30am AEDT Fri",
+      "key": "2027-01-01-holiday",
+      "date": "2027-01-01",
+      "time": "All day",
       "ticker": "MACRO",
-      "title": "US CPI, November",
-      "type": "macro",
-      "why": "First inflation print after the expected Dec 9 hike. It will shape the odds of a follow-up hike in January.",
-      "link": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-    },
-    {
-      "key": "2026-12-10-orcl-q2",
-      "date": "2026-12-10",
-      "time": "TBC (estimated after close ET = morning AEDT Fri)",
-      "ticker": "ORCL",
-      "title": "Oracle fiscal Q2 2027 results (date not yet confirmed)",
-      "type": "earnings",
-      "why": "A read on AI cloud backlog and capex while AI credit spreads are widening (CoreWeave 5-year CDS about 1,314bp). Calendars estimate Dec 10; Oracle usually confirms about two weeks ahead.",
-      "link": "https://days.to/oracle-earnings"
-    },
-    {
-      "key": "2026-12-11-uk-gdp",
-      "date": "2026-12-11",
-      "time": "7:00am GMT = 6:00pm AEDT Fri",
-      "ticker": "MACRO",
-      "title": "UK monthly GDP (October)",
-      "type": "macro",
-      "why": "Only scheduled macro print Dec 11-12; minor for holdings. No BLS releases Dec 11-12 (PPI is Dec 15).",
-      "link": "https://www.financecalendar.com/events/category/economic-indicators/day/2026-12-11/"
+      "title": "New Year's Day: US and ASX closed",
+      "type": "other",
+      "why": "Thin trade into year end. ISM Dec PMI and CES (Jan 6-9) fall just after the window.",
+      "link": "https://www.rba.gov.au/schedules-events/calendar/"
     }
   ]
 }
