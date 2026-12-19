@@ -1,13 +1,12 @@
 {
-  "as_of": "2026-12-19T01:40",
-  "summary": "Quiet pre-Christmas market. Grays has 3 tractor lots and Slattery 1 farm lot, none in range. No new tractor clears every must under $80k within 400km; the Case JX100 at Jindera (AuctionsPlus, closes 28 Jan) and JD 5093E at Culcairn are still the best. Only new finds are diesel storage near Wagga and Tocumwal.",
+  "as_of": "2026-12-19T12:07",
+  "summary": "Quiet market a week out from Christmas. Every live find re-checked and still listed; one cabin now Pending. One new 2-bed cabin within 210km, a 100hp New Holland TS100 loader package worth a question, and nothing new at the auction houses: Grays had 3 ag lots, Slattery 1, none relevant.",
   "headlines": [
-    "Diesel: salvage tandem fuel trailer, Wagga Pickles, $750 bid, closes 21 Dec 12pm, capacity not stated.",
-    "Diesel: 400 L fuel pod, Wagga Pickles, council surplus, sale opens 16 Jan.",
-    "Diesel: about 240 L stainless drum tank, Tocumwal, $50.",
-    "2010 container home ($15,000) now shows Pending on Facebook.",
-    "Every other live find re-checked; all still listed at the same price.",
-    "No new tractor clears 90-140hp, FEL and under 4,500 hours in band."
+    "New 2-bed expandable cabin with bathroom, $24,000, Quandialla, about 210km - closest new unit on the list.",
+    "2005 NH TS100 100hp with loader, Bendigo 340km, $55,000 with hay gear; hours not stated.",
+    "Young container home ($15,000) now marked Pending on Facebook.",
+    "All 27 other live finds still listed at the same price.",
+    "Grays and Slattery: nothing for any want this run."
   ],
   "finds": [
     {
@@ -555,6 +554,28 @@
       "photo": "img/finds/fb-1729183591520678.jpg"
     },
     {
+      "key": "fb-1380957247340183",
+      "want": "portable-home",
+      "title": "New expandable container home, 2 bed, bathroom, kitchen",
+      "price_aud": 24000,
+      "location": "Quandialla, NSW",
+      "distance_km": 210,
+      "detail": [
+        "20ft, opens to 6.0 x 6.4 m",
+        "2 bedrooms, bathroom, kitchen, floating floor",
+        "new, never set up",
+        "needs a flatbed truck to move"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1380957247340183/",
+      "verdict": "strong",
+      "why": "Same 2-bed-plus-bathroom spec as the Cobram units at $24,000, and 210km closer to home than Dubbo.",
+      "status": "live",
+      "first_seen": "2026-12-19",
+      "updated": "2026-12-19",
+      "photo": "img/finds/fb-1380957247340183.jpg"
+    },
+    {
       "key": "gumtree-1344906821",
       "want": "portable-home",
       "title": "New 20ft expandable granny flat, 2 bed, bathroom, kitchenette",
@@ -607,7 +628,7 @@
       "want": "portable-home",
       "title": "2010 homemade container home, bunk room, kitchenette, lounge, toilet and shower",
       "price_aud": 15000,
-      "price_note": "sale pending on Facebook as of 18 Dec",
+      "price_note": "marked Pending on Facebook 19 Dec - likely under offer",
       "location": "Young, NSW",
       "distance_km": 250,
       "detail": [
@@ -828,27 +849,25 @@
       "updated": "2026-12-19"
     },
     {
-      "key": "pickles-62493492",
+      "key": "fb-1947402409757732",
       "want": "tractor",
-      "title": "Case IH Farmall 110JX with loader, 216 hours",
-      "price_aud": null,
-      "price_note": "auction opens 12 Jan 2027 9am",
-      "location": "Tamworth, NSW",
-      "distance_km": 690,
+      "title": "2005 New Holland TS100 with loader, plus hay gear",
+      "price_aud": 55000,
+      "price_note": "price covers tractor plus 317 baler, flail mower and bale wagon; seller may split",
+      "location": "Bendigo, VIC",
+      "distance_km": 340,
       "detail": [
-        "216 hours",
-        "110hp class, 4cyl turbo",
-        "front-end loader",
-        "year not stated",
-        "Auction opens 12 Jan 2027"
+        "100hp",
+        "loader, A/C cab, 3PL, PTO",
+        "hours not stated",
+        "recently serviced"
       ],
-      "source": "Pickles",
-      "url": "https://www.pickles.com.au/used/details/earthmoving-and-mobile-plant/case-farmall-110jx/62493492",
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1947402409757732/",
       "verdict": "stretch",
-      "why": "Very low hours with a loader, but about 690km away, well past the 400km limit.",
+      "why": "Right hp and a loader, but hours unknown and the price is for a hay package; ask for hours and a tractor-only price.",
       "status": "live",
-      "ends": "2027-01-12",
-      "first_seen": "2026-12-18",
+      "first_seen": "2026-12-19",
       "updated": "2026-12-19"
     }
   ]
