@@ -1,65 +1,85 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "events": [
     {
       "key": "2026-12-22-rba-minutes",
       "date": "2026-12-22",
       "time": "11:30am AEDT",
-      "ticker": "MACRO",
-      "title": "RBA minutes, December board meeting",
+      "ticker": null,
+      "title": "RBA December meeting minutes",
       "type": "central_bank",
-      "why": "Read on how close the board is to a February move.",
-      "link": "https://www.rba.gov.au/schedules-events/calendar/"
+      "why": "Read on next RBA move with global yields near 5%",
+      "link": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/"
+    },
+    {
+      "key": "2026-12-22-us-consumer-confidence",
+      "date": "2026-12-22",
+      "time": "10:00am ET = 2:00am AEDT Wed",
+      "ticker": null,
+      "title": "US Conference Board consumer confidence (Dec)",
+      "type": "macro",
+      "why": "Consumer read after Dec 9 Fed hike",
+      "link": "https://www.conference-board.org/topics/consumer-confidence"
     },
     {
       "key": "2026-12-23-us-gdp",
       "date": "2026-12-23",
       "time": "8:30am ET (Thu 12:30am AEDT)",
-      "ticker": "MACRO",
-      "title": "US GDP Q3 third estimate and corporate profits",
+      "ticker": null,
+      "title": "US Q3 GDP (BEA release, date TBC)",
       "type": "macro",
-      "why": "Final Q3 growth and profit read after a Fed hike.",
+      "why": "Growth check; schedule shifted after shutdown - confirm on BEA",
       "link": "https://www.bea.gov/news/schedule"
     },
     {
       "key": "2026-12-23-us-pce",
       "date": "2026-12-23",
       "time": "8:30am ET (Thu 12:30am AEDT)",
-      "ticker": "MACRO",
-      "title": "US PCE inflation and spending, November",
+      "ticker": null,
+      "title": "US PCE inflation (date TBC)",
       "type": "macro",
-      "why": "Fed's preferred gauge; Warsh called inflation too high, two 2027 hikes in dots.",
+      "why": "Fed's preferred gauge; CPI ran 3.7% y/y in Nov",
       "link": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "key": "2026-12-24-us-early-close",
+      "date": "2026-12-24",
+      "time": "1:00pm ET = 5:00am AEDT Fri",
+      "ticker": null,
+      "title": "US stocks close early (Christmas Eve)",
+      "type": "other",
+      "why": "Thin trading",
+      "link": "https://www.nyse.com/markets/hours-calendars"
     },
     {
       "key": "2026-12-25-holiday",
       "date": "2026-12-25",
       "time": "All day",
-      "ticker": "MACRO",
-      "title": "Christmas: US and ASX closed",
+      "ticker": null,
+      "title": "Christmas - US and ASX closed",
       "type": "other",
-      "why": "ASX also shut Dec 28 (Boxing Day observed).",
-      "link": "https://www.rba.gov.au/schedules-events/calendar/"
+      "why": "No trading; ASX also shut Dec 28 (Boxing Day observed)",
+      "link": "https://www.nyse.com/markets/hours-calendars"
     },
     {
       "key": "2026-12-30-fomc-minutes",
       "date": "2026-12-30",
       "time": "2:00pm ET (Thu 6:00am AEDT)",
-      "ticker": "FED",
-      "title": "FOMC minutes, Dec 8-9 meeting",
+      "ticker": null,
+      "title": "FOMC minutes from Dec 8-9 hike",
       "type": "central_bank",
-      "why": "How firm the case is for a January hike.",
-      "link": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      "why": "How many more hikes; dot-plot overhaul talk under Warsh",
+      "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
       "key": "2027-01-01-holiday",
       "date": "2027-01-01",
       "time": "All day",
-      "ticker": "MACRO",
-      "title": "New Year's Day: US and ASX closed",
+      "ticker": null,
+      "title": "New Year's Day - US and ASX closed",
       "type": "other",
-      "why": "Thin trade into year end. ISM Dec PMI and CES (Jan 6-9) fall just after the window.",
-      "link": "https://www.rba.gov.au/schedules-events/calendar/"
+      "why": "No trading",
+      "link": "https://www.nyse.com/markets/hours-calendars"
     }
   ]
 }

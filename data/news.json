@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-18",
+    "ticker": "MU",
+    "headline": "Micron slides despite record quarter",
+    "summary": "Fiscal Q1 revenue hit a record $63.6B and Q2 guide is $68B, but some investors wanted above $70B. Shares fell ~6-8% on Dec 18 on rising startup costs and doubts the pace can last. Buyback lifted by $36B.",
+    "source": "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "GOOGL",
+    "headline": "Google launches Gemini 'Helium' coding model",
+    "summary": "Google says Helium cuts coding-task cost 20-30% and answers up to 2x faster. Investors still want proof of monetisation for its data-centre spend.",
+    "source": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/",
+    "impact": "positive"
+  },
+  {
     "date": "2026-12-15",
     "ticker": "LDI",
     "headline": "loanDepot slides further below NYSE minimum price",
@@ -622,21 +638,5 @@
     "summary": "Micron +4.7%, TSMC +4.6% and Marvell +5.7% after hours, reversing session losses for Micron and TSMC.",
     "source": "https://stockanalysis.com/stocks/mu/statistics/",
     "impact": "positive"
-  },
-  {
-    "date": "2026-11-17",
-    "ticker": "BABA",
-    "headline": "Alibaba slips 4.4% ahead of Nov 19 results",
-    "summary": "Pressure from a pending US rule barring Chinese AI firms from advanced chips in offshore data centres, plus its Megaspeed links. Results due Nov 19.",
-    "source": "https://www.tikr.com/blog/alibaba-sinks-7-as-u-s-readies-curbs-on-chinas-remote-ai-chip-access",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-11-17",
-    "ticker": "ENPH",
-    "headline": "Enphase falls 7.6%, extending slide since weak Q4 guide",
-    "summary": "No new company news found; shares continue lower after late-October Q3 miss and soft Q4 guidance.",
-    "source": "https://stockanalysis.com/stocks/enph/statistics/",
-    "impact": "negative"
   }
 ]
