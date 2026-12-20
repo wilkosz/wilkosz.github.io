@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-20T00:07",
-  "summary": "Quiet pre-Christmas market. Slattery has one ag lot and no buildings, Grays has three small tractors, and dealers are mostly listing new stock above the tractor band. Every existing find is still up at the same price. Two new leads worth a look: a near-new JD 6125M loader tractor on AuctionsPlus and a cheap 24-plate offset disc at Echuca.",
+  "as_of": "2026-12-20T12:07",
+  "summary": "Quiet pre-Christmas market. All 27 live finds re-checked and still listed at the same prices. Auction yards are near empty: Grays has 3 ag lots, Slattery 1, and nothing fits. The only new find worth listing is a new Lovol 110hp loader package; used loader tractors under 4,500 hours inside 400km are still scarce.",
   "headlines": [
-    "New: 2022 JD 6125M with 623R loader, 474 hours, 125hp, Burrumbuttock (260km); AuctionsPlus closes 4 Feb, no premium, price not published.",
-    "New: Shearer 300 24-plate offset disc, 2.4m, new front discs, $4,500 ono, Echuca (290km).",
-    "New: used 20ft expandable container home, $12,500 (was $15,000), Quandialla (230km); bathroom not stated.",
-    "All 30 existing finds re-checked: none sold, no price moves. 2010 container home still marked Pending.",
-    "Slattery: 1 ag lot (spray rig), 0 buildings. Grays: nothing that fits."
+    "New: Lovol 110hp powershift cab tractor with loader and 4-in-1, $67,990 inc GST, 0 hours, 5-year warranty.",
+    "No sales or price moves: every live find re-checked and still listed.",
+    "JD 5093E at Culcairn still $70,000 ONO, 1,748 hours, 260km.",
+    "Young container home still marked Pending; Cobram 2-bed units still in stock at $19,990 and $24,000.",
+    "Auction yards near empty: Grays 3 ag lots, Slattery 1, none fit."
   ],
   "finds": [
     {
@@ -652,7 +652,7 @@
       "want": "portable-home",
       "title": "2010 homemade container home, bunk room, kitchenette, lounge, toilet and shower",
       "price_aud": 15000,
-      "price_note": "marked Pending on Facebook 19 Dec - likely under offer",
+      "price_note": "still marked Pending on Facebook 20 Dec - likely under offer",
       "location": "Young, NSW",
       "distance_km": 250,
       "detail": [
@@ -813,7 +813,7 @@
         "includes 1,840mm slasher and grader blade"
       ],
       "source": "Ritchie Bros",
-      "url": "https://www.rbauction.com.au/pdp/2025-lovol-p4110-4wd-tractor/16312203",
+      "url": "https://www.ritchiebros.com/au/pdp/2025-lovol-p4110-4wd-tractor/16312203",
       "verdict": "strong",
       "why": "Nearly new 110hp cab loader tractor with implements thrown in, at the top of the band but under the new-dealer price.",
       "status": "live",
@@ -873,29 +873,29 @@
       "updated": "2026-12-20"
     },
     {
-      "key": "auctionsplus-jd-6125m-burrumbuttock",
+      "key": "m4u-1022255",
       "want": "tractor",
-      "title": "2022 John Deere 6125M with 623R loader, 474 hours",
-      "price_aud": null,
-      "price_note": "AuctionsPlus, no buyer premium; price not published",
-      "location": "Burrumbuttock, NSW",
-      "distance_km": 260,
+      "title": "New Lovol 110hp powershift 4WD cab tractor with loader and 4-in-1 bucket",
+      "price_aud": 67990,
+      "price_note": "inc GST ($61,809 ex GST); dealer delivers nationally, freight not stated",
+      "location": "Nicola's Machinery, delivers nationally",
+      "distance_km": null,
       "detail": [
-        "474 hours",
-        "125hp, 4WD",
-        "623R front-end loader",
-        "bought new Feb 2022, full service history",
-        "Trimble GPS included",
-        "agent: Paull & Scollard Nutrien Albury"
+        "new, 0 hours",
+        "110hp",
+        "4WD, A/C cab, powershift",
+        "FEL with 4-in-1 bucket",
+        "5-year parts and labour warranty"
       ],
-      "source": "AuctionsPlus",
-      "url": "https://auctionsplus.com.au/browse/machinery?categoryMachinery=Agriculture&categoryType=Tractor",
+      "source": "Machines4u",
+      "url": "https://www.machines4u.com.au/view/advert/LOVOL-110HP-POWERSHIFT-4WD-A-C-CABIN-TRACTOR-WITH-4IN1-BUCKET-COMBO-DEAL-5-YEARS-WARRANTY/1022255/",
       "verdict": "decent",
-      "why": "Clears every must with very low hours, but a near-new 6125M will likely sell above the $80k band.",
+      "why": "Same dealer as the 90hp package; $16k more buys 20hp and powershift, and it is $2k under the used Dubbo P4110.",
       "status": "live",
-      "ends": "2027-02-04",
       "first_seen": "2026-12-20",
-      "updated": "2026-12-20"
+      "updated": "2026-12-20",
+      "photo": "img/finds/m4u-1022255.jpg",
+      "photo_url": "https://media.machines4u.com.au/machinery/55/1022255/LOVOL-110HP-POWERSHIFT-4WD-A-C-CABIN-TRACTOR-WITH-4IN1-BUCKET-COMBO-DEAL-5-YEARS-WARRANTY_72855555.h.jpg"
     }
   ]
 }
