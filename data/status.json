@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-20T06:07",
+  "as_of": "2026-12-20T18:07",
   "market_summary": "US stocks rallied into the Dec 18 close (S&P 500 +1.5%, Nasdaq +1.9%), their best three days in a long while, despite Micron sliding after earnings. The Fed under Warsh hiked on Dec 9 and officials are still sounding hawkish; the 10-year Treasury yield sits near 4.98%, up about 10bp on the week, keeping pressure on growth valuations. AI capex demand is still strong (Micron sold out of HBM, Oracle signed big Google and Meta contracts) but investors are punishing anything short of perfect guidance. Oil rose about 6% on the week on tanker attacks, lifting energy shares. The end of the Trump-Xi meetings, with talks touching semiconductors, eased some China worries.",
   "takes": {
     "AMZN": {
@@ -129,9 +129,8 @@
     }
   },
   "headlines": [
-    "Weekend: no US trading since the Friday Dec 18 close; takes unchanged.",
-    "Week ended Dec 18 roughly flat for US stocks (Morningstar US index +0.06%).",
-    "Next: RBA minutes Tue Dec 22 11:30am AEDT; US GDP and PCE Thu Dec 24 12:30am AEDT.",
-    "US early close Thu Dec 24 (Fri 5am AEDT); markets shut for Christmas."
+    "Weekend: US markets shut since Friday; no new holding news found.",
+    "FT: Nvidia is giving Amazon up to a year and Meta 90 days to pay for chips, a vendor-financing flag for the AI trade.",
+    "Next: US trading resumes Mon night AEST; holiday-shortened week with Christmas Day closed."
   ]
 }

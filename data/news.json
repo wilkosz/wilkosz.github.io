@@ -1,6 +1,14 @@
 [
   {
     "date": "2026-12-18",
+    "ticker": "NVDA",
+    "headline": "Nvidia extends long payment terms to Amazon and Meta",
+    "summary": "FT reports Nvidia lets Amazon pay up to a year and Meta 90 days for top chips; CFO calls it a deal structure for large investment-grade buyers. Watch as a vendor-financing signal.",
+    "source": "https://pro.thestreet.com/stock-market-today/nvidia-is-increasingly-financing-its-customers",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-18",
     "ticker": "MU",
     "headline": "Micron slides despite record quarter",
     "summary": "Fiscal Q1 revenue hit a record $63.6B and Q2 guide is $68B, but some investors wanted above $70B. Shares fell ~6-8% on Dec 18 on rising startup costs and doubts the pace can last. Buyback lifted by $36B.",
@@ -630,13 +638,5 @@
     "summary": "Announced alongside results and expanded supply-chain partner commitments, the first quarter under interim CEO Colette Kress.",
     "source": "https://nvidianews.nvidia.com/news",
     "impact": "neutral"
-  },
-  {
-    "date": "2026-11-17",
-    "ticker": "MU",
-    "headline": "Chip suppliers jump after hours on Nvidia beat",
-    "summary": "Micron +4.7%, TSMC +4.6% and Marvell +5.7% after hours, reversing session losses for Micron and TSMC.",
-    "source": "https://stockanalysis.com/stocks/mu/statistics/",
-    "impact": "positive"
   }
 ]
