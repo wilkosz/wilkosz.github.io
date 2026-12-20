@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-19T18:07",
+  "as_of": "2026-12-20T06:07",
   "market_summary": "US stocks rallied into the Dec 18 close (S&P 500 +1.5%, Nasdaq +1.9%), their best three days in a long while, despite Micron sliding after earnings. The Fed under Warsh hiked on Dec 9 and officials are still sounding hawkish; the 10-year Treasury yield sits near 4.98%, up about 10bp on the week, keeping pressure on growth valuations. AI capex demand is still strong (Micron sold out of HBM, Oracle signed big Google and Meta contracts) but investors are punishing anything short of perfect guidance. Oil rose about 6% on the week on tanker attacks, lifting energy shares. The end of the Trump-Xi meetings, with talks touching semiconductors, eased some China worries.",
   "takes": {
     "AMZN": {
       "take": "hold",
       "reason": "Weekend, no trading since Friday. Down 0.4% on quad-witching Friday; no new catalyst since re:Invent. Forward PE near 27 still fair for AWS growth.",
       "price_usd": 264.38,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "pe_forward": 26.71,
       "source": "https://stockanalysis.com/stocks/amzn/statistics/"
     },
@@ -14,7 +14,7 @@
       "take": "hold",
       "reason": "Weekend, no trading since Friday. Down 1.4%; no company news. Forward PE near 8 stays cheap for a growing bank.",
       "price_usd": 80.82,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "pe_forward": 8.01,
       "source": "https://stockanalysis.com/stocks/ax/statistics/"
     },
@@ -22,7 +22,7 @@
       "take": "hold",
       "reason": "Weekend, no trading since Friday. Down 0.4%, flat into year end. Forward PE under 10; waiting on cloud and AI monetisation proof.",
       "price_usd": 83.64,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "pe_forward": 9.94,
       "source": "https://stockanalysis.com/stocks/baba/statistics/"
     },
@@ -30,7 +30,7 @@
       "take": "watch",
       "reason": "Weekend, no trading since Friday. Up 1.4% but no fundamental change; residential solar demand still soft. Forward PE near 21.",
       "price_usd": 21.95,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "pe_forward": 20.86,
       "source": "https://stockanalysis.com/stocks/enph/statistics/"
     },
@@ -38,7 +38,7 @@
       "take": "hold",
       "reason": "Weekend, no trading since Friday. Down 1.9% with no news. Forward PE near 18.",
       "price_usd": 26.55,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "pe_forward": 17.6,
       "source": "https://stockanalysis.com/stocks/figr/statistics/"
     },
@@ -46,7 +46,7 @@
       "take": "hold",
       "reason": "Weekend, no trading since Friday. Flat on the day. Forward PE about 21, cheapest of the megacap AI names.",
       "price_usd": 282.49,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "pe_forward": 20.55,
       "source": "https://stockanalysis.com/stocks/googl/statistics/"
     },
@@ -54,14 +54,14 @@
       "take": "watch",
       "reason": "Weekend, no trading since Friday. Up 7% on the day, still a penny stock with no earnings; speculative position only.",
       "price_usd": 0.3457,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "source": "https://stockanalysis.com/stocks/ldi/statistics/"
     },
     "META": {
       "take": "hold",
       "reason": "Weekend, no trading since Friday. Down 0.3%, quiet session. Forward PE about 22.",
       "price_usd": 712.46,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "pe_forward": 21.92,
       "source": "https://stockanalysis.com/stocks/meta/statistics/"
     },
@@ -69,7 +69,7 @@
       "take": "hold",
       "reason": "Weekend, no trading since Friday. Up 0.5% as chips firmed this week. Forward PE about 23.",
       "price_usd": 175.2,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "pe_forward": 23.29,
       "source": "https://stockanalysis.com/stocks/mrvl/statistics/"
     },
@@ -77,7 +77,7 @@
       "take": "hold",
       "reason": "Weekend, no trading since Friday. Fell 6.2% Friday after a strong week; forward PE about 4 on peak-memory earnings. No trim yet.",
       "price_usd": 806.37,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "pe_forward": 4.2,
       "source": "https://stockanalysis.com/stocks/mu/statistics/"
     },
@@ -85,7 +85,7 @@
       "take": "hold",
       "reason": "Weekend, no trading since Friday. Down 0.4%, no news. Forward PE about 17.",
       "price_usd": 61.53,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "pe_forward": 17.19,
       "source": "https://stockanalysis.com/stocks/nflx/statistics/"
     },
@@ -93,7 +93,7 @@
       "take": "hold",
       "reason": "Weekend, no trading since Friday. Up 1.7% as the chip rebound continued. Forward PE under 10 looks low for the leader.",
       "price_usd": 141.22,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "pe_forward": 9.8,
       "source": "https://stockanalysis.com/stocks/nvda/statistics/"
     },
@@ -101,7 +101,7 @@
       "take": "hold",
       "reason": "Weekend, no trading since Friday. Up 0.6%, no news. Forward PE about 27 tied to mortgage rates.",
       "price_usd": 15.59,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "pe_forward": 26.96,
       "source": "https://stockanalysis.com/stocks/rkt/statistics/"
     },
@@ -109,7 +109,7 @@
       "take": "hold",
       "reason": "Weekend, no trading since Friday. Down 0.3%, flat. Forward PE about 17 for the foundry leader.",
       "price_usd": 355.06,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "pe_forward": 17.14,
       "source": "https://stockanalysis.com/stocks/tsm/statistics/"
     },
@@ -117,20 +117,21 @@
       "take": "hold",
       "reason": "No new round or tender reported since the last mark.",
       "price_usd": null,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "mark_multiple": 2.27
     },
     "OPENAI": {
       "take": "hold",
       "reason": "No new round or tender reported since the last mark.",
       "price_usd": null,
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "mark_multiple": 7.96
     }
   },
   "headlines": [
     "Weekend: no US trading since the Friday Dec 18 close; takes unchanged.",
-    "Next: RBA minutes Tue Dec 22 11:30am AEDT; US PCE and GDP Thu Dec 24 12:30am AEDT.",
+    "Week ended Dec 18 roughly flat for US stocks (Morningstar US index +0.06%).",
+    "Next: RBA minutes Tue Dec 22 11:30am AEDT; US GDP and PCE Thu Dec 24 12:30am AEDT.",
     "US early close Thu Dec 24 (Fri 5am AEDT); markets shut for Christmas."
   ]
 }
