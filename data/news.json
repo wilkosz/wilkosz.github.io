@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-21",
+    "ticker": "MARKET",
+    "headline": "Asian shares rise to start the week",
+    "summary": "In Monday trade the Nikkei was up about 1.5%, Kospi nearly 2% and Hang Seng close to 1%. China held its loan prime rates for a 19th month.",
+    "source": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-20",
+    "ticker": "NVDA",
+    "headline": "Senate passes chip export package; House vote expected Monday",
+    "summary": "Passed by unanimous consent. It would bar the most powerful AI chips to China, require location checks on advanced chips and block chip-tool sales to adversary-country firms.",
+    "source": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-20",
+    "ticker": "MACRO",
+    "headline": "Chip export package needs two-thirds in the House",
+    "summary": "The House takes it up under suspension of the rules, so a simple majority is not enough. If passed it goes to President Trump.",
+    "source": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-20",
+    "ticker": "NVDA",
+    "headline": "Singapore may take further action against Nvidia customer Megaspeed",
+    "summary": "An announcement could come within days. The US blacklisted Megaspeed's Indonesian unit on Dec 18 over chip diversion risk. Megaspeed denies diversion.",
+    "source": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+    "impact": "negative"
+  },
+  {
     "date": "2026-12-18",
     "ticker": "NVDA",
     "headline": "Nvidia extends long payment terms to Amazon and Meta",
@@ -24,12 +56,36 @@
     "impact": "positive"
   },
   {
+    "date": "2026-12-17",
+    "ticker": "TSM",
+    "headline": "TSMC to build a $22.6B 2nm fab in Texas",
+    "summary": "Site is Brazos County. Land purchases and long-lead equipment orders have started; no production date given.",
+    "source": "https://pr.tsmc.com/english/news/3364",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-16",
+    "ticker": "MU",
+    "headline": "Apple commits $8.5B to Micron memory made in Virginia",
+    "summary": "Part of a wider set of supply agreements between the two companies.",
+    "source": "https://www.tipranks.com/news/the-fly/midday-fly-by-micron-and-apple-ink-big-memory-deal-thefly-news",
+    "impact": "positive"
+  },
+  {
     "date": "2026-12-15",
     "ticker": "LDI",
     "headline": "loanDepot slides further below NYSE minimum price",
     "summary": "The stock is down about a third since late November with no specific news; it got an NYSE noncompliance notice in August. It named a new chief mortgage officer.",
     "source": "https://stockanalysis.com/stocks/ldi/",
     "impact": "negative"
+  },
+  {
+    "date": "2026-12-12",
+    "ticker": "ANTHROPIC",
+    "headline": "Anthropic set to join the Nasdaq-100 on Dec 21; CoreWeave drops out",
+    "summary": "Nasdaq named it under fast-entry rules, effective before Monday's open. GM, Hilton, Kimberly-Clark and Medline also join.",
+    "source": "https://newsable.asianetnews.com/business/anthropic-set-to-join-nasdaq-100-index-effective-december-21-2026-articleshow-dcmal0a",
+    "impact": "positive"
   },
   {
     "date": "2026-12-11",
@@ -133,6 +189,14 @@
     "headline": "Asia rebounds on chips; Bank of Korea hikes to 3.25%",
     "summary": "Nikkei, Kospi, Hang Seng up 1-2% after Wednesday's rout; ASX flat.",
     "source": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-11-25",
+    "ticker": "STRIPE",
+    "headline": "Stripe in talks for a tender above $200B",
+    "summary": "WSJ report: at least 26% above the last $159B tender. Likely to complete early 2027; terms could change.",
+    "source": "https://sg.finance.yahoo.com/news/stripe-could-reach-200-billion-150706370.html",
     "impact": "positive"
   },
   {
@@ -574,69 +638,5 @@
     "summary": "Anthropic priced its Nasdaq IPO at $83 a share, above the $70-78 range; trading as ANT expected to start Nov 19. Final share count and proceeds pending the prospectus.",
     "source": "https://www.stocktitan.net/articles/anthropic-ipo-live-ant-first-trading-day-2026",
     "impact": "positive"
-  },
-  {
-    "date": "2026-11-18",
-    "ticker": "MARKET",
-    "headline": "Dow down 1.1%, Nasdaq up 0.4% on Nov 18",
-    "summary": "S&P 500 -0.2%, Dow -1.1%, Nasdaq +0.4%, Russell 2000 +0.5%.",
-    "source": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-11182026-nid18112026/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-11-18",
-    "ticker": "CRWV",
-    "headline": "Neocloud CDS spreads widen; CoreWeave -4.1%",
-    "summary": "CNBC: debt worries push neocloud CDS higher; short-credit ETFs may list.",
-    "source": "https://stockanalysis.com/stocks/crwv/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-11-18",
-    "ticker": "GEV",
-    "headline": "Erste cuts GE Vernova to Hold",
-    "summary": "Cites slower pace of new customer orders despite strong backlog. GEV -1.0%.",
-    "source": "https://stockanalysis.com/stocks/gev/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-11-18",
-    "ticker": "NVDA",
-    "headline": "Nvidia falls about 2% despite beat as board rules out Huang return",
-    "summary": "Shares reversed an early gain after board chair Harvey Jones said Huang will not be reinstated; Colette Kress stays interim CEO and the outlook assumes no China data center revenue.",
-    "source": "https://www.cnbc.com/2026/11/18/nvidia-stock-earnings.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-11-17",
-    "ticker": "NVDA",
-    "headline": "Nvidia beats in first report without Huang, guides Q4 to $130B",
-    "summary": "Q3 revenue $115.8B (+103%), data center $107.6B; Q4 guide $130B vs $124.9B consensus; interim CEO Kress lifted FY28 growth outlook to 75%. Shares still fell 2.9% on Nov 18.",
-    "source": "https://pro.thestreet.com/stock-market-today/nvidia-shares-rise-as-kress-raises-growth-outlook",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-11-17",
-    "ticker": "NVDA",
-    "headline": "Nvidia Q3 FY27 revenue $115.8B, up 103%; guides Q4 to $130B",
-    "summary": "Data centre revenue $107.6B (+110% y/y), non-GAAP gross margin 74.9%. Q4 outlook $130B ±3% assumes no China data centre compute.",
-    "source": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-11-17",
-    "ticker": "NVDA",
-    "headline": "Nvidia adds $150B to buyback, returned $28.1B in Q3",
-    "summary": "About $227.3B remains under the authorization; quarterly dividend held at $0.25. Shares rose about 4.8% after hours.",
-    "source": "https://stockanalysis.com/stocks/nvda/statistics/",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-11-17",
-    "ticker": "NVDA",
-    "headline": "Nvidia board forms national security and export control oversight committee",
-    "summary": "Announced alongside results and expanded supply-chain partner commitments, the first quarter under interim CEO Colette Kress.",
-    "source": "https://nvidianews.nvidia.com/news",
-    "impact": "neutral"
   }
 ]

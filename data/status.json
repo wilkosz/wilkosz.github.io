@@ -1,136 +1,139 @@
 {
-  "as_of": "2026-12-20T18:07",
-  "market_summary": "US stocks rallied into the Dec 18 close (S&P 500 +1.5%, Nasdaq +1.9%), their best three days in a long while, despite Micron sliding after earnings. The Fed under Warsh hiked on Dec 9 and officials are still sounding hawkish; the 10-year Treasury yield sits near 4.98%, up about 10bp on the week, keeping pressure on growth valuations. AI capex demand is still strong (Micron sold out of HBM, Oracle signed big Google and Meta contracts) but investors are punishing anything short of perfect guidance. Oil rose about 6% on the week on tanker attacks, lifting energy shares. The end of the Trump-Xi meetings, with talks touching semiconductors, eased some China worries.",
+  "as_of": "2026-12-21T06:07",
+  "market_summary": "Asia opened the week higher, following Friday's 1.5% gain in the S&P 500 and 1.9% in the Nasdaq. The main risk is Washington: the Senate passed a chip export package on Sunday, and the House is expected to vote Monday US time, needing two-thirds. The Fed is still a headwind, with the 10-year yield near 4.98% and about 83% odds of a January hike. PCE inflation on Wednesday is the week's key data. AI demand signals are mixed: GPU rents are holding near highs while DRAM spot prices keep slipping.",
   "takes": {
     "AMZN": {
       "take": "hold",
-      "reason": "Weekend, no trading since Friday. Down 0.4% on quad-witching Friday; no new catalyst since re:Invent. Forward PE near 27 still fair for AWS growth.",
+      "reason": "Up 1.9% Friday; no weekend company news. Forward PE near 27 still fair for AWS growth.",
       "price_usd": 264.38,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "pe_forward": 26.71,
       "source": "https://stockanalysis.com/stocks/amzn/statistics/"
     },
     "AXOS": {
       "take": "hold",
-      "reason": "Weekend, no trading since Friday. Down 1.4%; no company news. Forward PE near 8 stays cheap for a growing bank.",
+      "reason": "Up 2.5% Friday; no company news. Forward PE near 8 stays cheap for a growing bank.",
       "price_usd": 80.82,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "pe_forward": 8.01,
       "source": "https://stockanalysis.com/stocks/ax/statistics/"
     },
     "BABA": {
       "take": "hold",
-      "reason": "Weekend, no trading since Friday. Down 0.4%, flat into year end. Forward PE under 10; waiting on cloud and AI monetisation proof.",
+      "reason": "Flat Friday; Hong Kong market up about 1% Monday. Chip bill may bring China retaliation. Forward PE under 10.",
       "price_usd": 83.64,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "pe_forward": 9.94,
       "source": "https://stockanalysis.com/stocks/baba/statistics/"
     },
     "ENPH": {
       "take": "watch",
-      "reason": "Weekend, no trading since Friday. Up 1.4% but no fundamental change; residential solar demand still soft. Forward PE near 21.",
+      "reason": "Up 1.9% Friday, no fundamental change; residential solar demand still soft. Forward PE near 21.",
       "price_usd": 21.95,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "pe_forward": 20.86,
       "source": "https://stockanalysis.com/stocks/enph/statistics/"
     },
     "FIGR": {
       "take": "hold",
-      "reason": "Weekend, no trading since Friday. Down 1.9% with no news. Forward PE near 18.",
+      "reason": "Down 0.9% Friday with no news. Forward PE near 18.",
       "price_usd": 26.55,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "pe_forward": 17.6,
       "source": "https://stockanalysis.com/stocks/figr/statistics/"
     },
     "GOOGL": {
       "take": "hold",
-      "reason": "Weekend, no trading since Friday. Flat on the day. Forward PE about 21, cheapest of the megacap AI names.",
+      "reason": "Up 0.9% Friday; no material weekend news. Forward PE about 21, cheaper than Amazon and Meta.",
       "price_usd": 282.49,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "pe_forward": 20.55,
       "source": "https://stockanalysis.com/stocks/googl/statistics/"
     },
     "LDI": {
       "take": "watch",
-      "reason": "Weekend, no trading since Friday. Up 7% on the day, still a penny stock with no earnings; speculative position only.",
+      "reason": "Up 6.9% Friday but still under the NYSE minimum price, with no earnings. Speculative position only.",
       "price_usd": 0.3457,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "source": "https://stockanalysis.com/stocks/ldi/statistics/"
     },
     "META": {
       "take": "hold",
-      "reason": "Weekend, no trading since Friday. Down 0.3%, quiet session. Forward PE about 22.",
+      "reason": "Up 1.2% Friday; no material weekend news. Forward PE about 22.",
       "price_usd": 712.46,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "pe_forward": 21.92,
       "source": "https://stockanalysis.com/stocks/meta/statistics/"
     },
     "MRVL": {
       "take": "hold",
-      "reason": "Weekend, no trading since Friday. Up 0.5% as chips firmed this week. Forward PE about 23.",
+      "reason": "Down 0.8% Friday. Chip bill is a sentiment risk if the House passes it. Forward PE about 23.",
       "price_usd": 175.2,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "pe_forward": 23.29,
       "source": "https://stockanalysis.com/stocks/mrvl/statistics/"
     },
     "MU": {
       "take": "hold",
-      "reason": "Weekend, no trading since Friday. Fell 6.2% Friday after a strong week; forward PE about 4 on peak-memory earnings. No trim yet.",
+      "reason": "Fell 6.2% Friday after earnings. 2027 HBM is sold out, but DRAM spot is still slipping. Forward PE about 4 on peak earnings.",
       "price_usd": 806.37,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "pe_forward": 4.2,
       "source": "https://stockanalysis.com/stocks/mu/statistics/"
     },
     "NFLX": {
       "take": "hold",
-      "reason": "Weekend, no trading since Friday. Down 0.4%, no news. Forward PE about 17.",
+      "reason": "Up 1.7% Friday, no news. Forward PE about 17.",
       "price_usd": 61.53,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "pe_forward": 17.19,
       "source": "https://stockanalysis.com/stocks/nflx/statistics/"
     },
     "NVDA": {
       "take": "hold",
-      "reason": "Weekend, no trading since Friday. Up 1.7% as the chip rebound continued. Forward PE under 10 looks low for the leader.",
+      "reason": "Up 2.5% Friday. House votes Monday on a bill barring top AI chips to China; Megaspeed probe widening. Forward PE under 10 prices in some of this.",
       "price_usd": 141.22,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "pe_forward": 9.8,
       "source": "https://stockanalysis.com/stocks/nvda/statistics/"
     },
     "RKT": {
       "take": "hold",
-      "reason": "Weekend, no trading since Friday. Up 0.6%, no news. Forward PE about 27 tied to mortgage rates.",
+      "reason": "Up 2.6% Friday, no news. Forward PE about 27, tied to mortgage rates; January Fed hike odds near 83%.",
       "price_usd": 15.59,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "pe_forward": 26.96,
       "source": "https://stockanalysis.com/stocks/rkt/statistics/"
     },
     "TSM": {
       "take": "hold",
-      "reason": "Weekend, no trading since Friday. Down 0.3%, flat. Forward PE about 17 for the foundry leader.",
+      "reason": "Down 0.6% Friday. Confirmed a $22.6B 2nm fab in Texas: more capex, less tariff risk. Forward PE about 17.",
       "price_usd": 355.06,
-      "updated": "2026-12-20",
-      "pe_forward": 17.14,
+      "updated": "2026-12-21",
+      "pe_forward": 17.1,
       "source": "https://stockanalysis.com/stocks/tsm/statistics/"
     },
     "STRIPE": {
       "take": "hold",
-      "reason": "No new round or tender reported since the last mark.",
+      "reason": "Mark unchanged. WSJ (Nov) reported tender talks above $200B vs $159B in February; expected to close early 2027, not final.",
       "price_usd": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "mark_multiple": 2.27
     },
     "OPENAI": {
       "take": "hold",
-      "reason": "No new round or tender reported since the last mark.",
+      "reason": "No completed new round or tender found since the last mark.",
       "price_usd": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "mark_multiple": 7.96
     }
   },
   "headlines": [
-    "Weekend: US markets shut since Friday; no new holding news found.",
-    "FT: Nvidia is giving Amazon up to a year and Meta 90 days to pay for chips, a vendor-financing flag for the AI trade.",
-    "Next: US trading resumes Mon night AEST; holiday-shortened week with Christmas Day closed."
+    "US House is expected to vote Monday on barring top AI chips to China; the Senate has passed it. Risk for NVDA, AMD and ASML.",
+    "Singapore says further action against Nvidia customer Megaspeed could come within days; the US blacklisted its Indonesian unit Friday.",
+    "Asia rose Monday: Nikkei up about 1.5%, Kospi nearly 2%, Hang Seng close to 1%.",
+    "DRAM spot prices slipped again Monday, with DDR5 down 0.65%. Nvidia H100 rents are flat at $3.19 an hour.",
+    "No take changes. Correction: several Friday moves shown last run were wrong; Amazon rose 1.9% and Meta rose 1.2%.",
+    "Next: US PCE inflation and Q3 GDP, Wed 11:30pm AEST. US stocks close early Thursday and shut Friday."
   ]
 }

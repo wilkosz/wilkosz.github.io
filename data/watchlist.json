@@ -22,12 +22,12 @@
     "status": "watch",
     "conviction": "medium",
     "thesis": "Second-source AI GPU supplier; OpenAI capacity via TensorWave 450MW deal.",
-    "risks": "Hunterbrook China-ties report; China export policy still unannounced.",
+    "risks": "AI Overwatch Act would bar top AI chips to China; Hunterbrook China-ties report.",
     "price_usd": 512.84,
-    "catalyst": "$512.84 Dec 18 close (+1.1% d/d); thesis intact.",
-    "source": "https://stockanalysis.com/stocks/amd/history/",
+    "catalyst": "House vote on the chip export package, Mon Dec 21 US time. No trading since Dec 18.",
+    "source": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
     "added": "2026-11-04",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   {
     "ticker": "AVGO",
@@ -203,12 +203,12 @@
     "status": "buy",
     "conviction": "high",
     "thesis": "EUV lithography monopoly.",
-    "risks": "Export curbs; chip capex pause if AI trade unwinds.",
+    "risks": "MATCH Act would block chip-tool sales to firms in adversary countries and press allies to follow; House vote Dec 21. Chip capex pause if AI trade unwinds.",
     "price_usd": 1434.43,
-    "catalyst": "$1,434.43 Dec 18 close (+2.7% d/d); thesis intact.",
-    "source": "https://stockanalysis.com/stocks/asml/history/",
+    "catalyst": "House vote on the chip export package, Mon Dec 21 US time. No trading since Dec 18.",
+    "source": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
     "added": "2026-08-24",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   {
     "ticker": "TER",

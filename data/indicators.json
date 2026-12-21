@@ -1,66 +1,66 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-21",
   "explainer": "The single best AI-bubble bellwether is the rental price of an installed Nvidia GPU, measured in dollars per GPU-hour, and specifically the H100: it is the daily marginal clearing price for AI compute, it is published by independent indexes (Silicon Data's SDH100RT, SemiAnalysis's one-year contract index), and a CME futures contract on it is pending: the CFTC extended its review to November 9, 2026, so a forward curve is coming but not yet listed. Right now it is saying the opposite of discounting: the Silicon Data index sits at $2.75/hr (Sep 30), a new high, one-year contract rates rose about 40% from $1.70 to $2.35 between October 2025 and March 2026, spot has run at roughly twice contract, and a four-year-old chip is renting for more than it did a year ago while CoreWeave says it has contracted 2020-vintage GPUs out to 2029 at full price. Pair it with three things: neocloud credit spreads (CoreWeave's July loan cleared at SOFR+550 for a 10.44% yield with maintenance covenants, and its CDS implies roughly a coin-flip default probability), which is the financing leg and the one signal already flashing red; server DRAM and HBM contract-price momentum (+13-18% QoQ in 3Q26 after +93-98% in 1Q26, with 4Q26 guided to only +3-8%), because memory is the first physical input that will roll over; and hyperscaler backlog growth versus capex growth (Microsoft commercial RPO +84%, Oracle RPO +363%, roughly $2.4 trillion of committed cloud backlog against about $1 trillion of 2026 capex), because the bubble only deflates if the buyers stop signing. Over the next one to two quarters watch Nvidia's August 26 print for gross margin and customer concentration (three direct customers were already 54% of revenue), the shape of the CME H100/B200 curve if the CFTC clears it in November (a steep backwardation would be the first public forecast of discounting), whether 4Q26 memory contract talks and 2027 HBM4 pricing turn negative, and what ERCOT's December audit says about how much of Texas's 474 GW interconnection queue is phantom demand. The threshold that would flip the call is simple: the H100 index sustained below about $2.00/hr, or spot trading below the one-year contract rate, while Blackwell and Rubin volumes keep arriving; until then compute is being sold at a premium, not a discount, and the risk lives in who is borrowing to build it rather than in the price of the product.",
   "indicators": [
     {
       "key": "h100_rental",
       "name": "H100 rental price, $/GPU-hour (Silicon Data SDH100RT)",
-      "value": "$3.19/hr Dec 18 (+2.6% 7d)",
-      "trend": "up",
+      "value": "$3.19/hr Dec 20 (flat 7d)",
+      "trend": "flat",
       "signal": "bullish",
-      "why": "New high; rents rose through the December selloff.",
+      "why": "Holding at its high; no discounting.",
       "watch": "Below $2.00 flips call.",
-      "note": "Flat at 3.19 since Dec 10; FAQ stale $2.53.",
+      "note": "7d change from the daily table; the page's summary card says +3.2%.",
       "source": "https://www.silicondata.com/products/silicon-index/h100",
-      "updated": "2026-12-19"
+      "updated": "2026-12-21"
     },
     {
       "key": "b200_rental",
       "name": "B200 rental price, $/GPU-hour (Silicon Data) and B200/H100 ratio",
-      "value": "$7.54/hr (+8.6% 7d); ratio ~2.4x",
-      "trend": "up",
+      "value": "$7.54/hr Dec 20 (+0.5% 7d); ratio ~2.4x",
+      "trend": "flat",
       "signal": "bullish",
-      "why": "Blackwell rents still climbing faster than Hopper.",
+      "why": "Blackwell rents holding near highs; the climb has slowed.",
       "watch": "Ratio vs H100.",
-      "note": "Flat vs $7.55 prior read; card undated.",
-      "source": "https://www.silicondata.com/products/silicon-index/h100",
-      "updated": "2026-12-19"
+      "note": "7d change from the daily table; the page's summary card says +8.6%.",
+      "source": "https://www.silicondata.com/products/silicon-index/b200",
+      "updated": "2026-12-21"
     },
     {
       "key": "hopper_residual",
       "name": "Hopper residual value: A100 floor, H200 rents",
-      "value": "A100 $1.76 (+7.3% 7d), H200 $3.72 (+0.5% 7d)",
-      "trend": "up",
+      "value": "A100 $1.76 (+0.6% 7d), H200 $3.69 (-0.8% 7d), Dec 20",
+      "trend": "flat",
       "signal": "bullish",
-      "why": "Old GPUs still earn more; supports depreciation lives.",
-      "watch": "H200 stalling (flat vs $3.71).",
-      "note": "H200 flat since Nov 27.",
-      "source": "https://www.silicondata.com/products/silicon-index/h100",
-      "updated": "2026-12-19"
+      "why": "Old GPUs still hold value; supports depreciation lives.",
+      "watch": "H200 slipping from $3.72.",
+      "note": "7d changes from the daily tables.",
+      "source": "https://www.silicondata.com/products/silicon-index/h200",
+      "updated": "2026-12-21"
     },
     {
       "key": "dc_cost_per_gw",
       "name": "Data-centre cost of capital and build cost (10-yr, oil, $/GW)",
-      "value": "10-yr ~4.85% (Dec 14); Fed funds 4.00-4.25% after Dec 9 hike",
-      "trend": "flat",
+      "value": "10-yr ~4.98% (Dec 21); Fed funds 4.00-4.25%",
+      "trend": "up",
       "signal": "neutral",
-      "why": "Fed hiked 25bp, dots show two more in 2027; long end steady.",
-      "watch": "Above 5% or below 4.8%.",
-      "note": "No Dec 15-18 10-yr print found; last 4.85% Dec 14.",
-      "source": "https://www.advisorperspectives.com/dshort/updates/2026/12/11/treasury-yields-snapshot-december-11-2026",
-      "updated": "2026-12-19"
+      "why": "Yield is close to 5% and markets price about 83% odds of a January hike.",
+      "watch": "10-yr above 5%.",
+      "note": "Yield from a Yahoo market widget; exact time not shown.",
+      "source": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+      "updated": "2026-12-21"
     },
     {
       "key": "memory_prices",
       "name": "Memory prices: DRAM spot (TrendForce), contract, HBM",
-      "value": "DDR5 16Gb 51.33 (-1.28%); DDR5 eTT 30.15; DDR4 16Gb 67.00; DDR4 eTT 10.50 (Dec 18)",
+      "value": "DDR5 16Gb 51.00 (-0.65%); DDR5 eTT 30.00; DDR4 16Gb 66.50; DDR4 eTT 10.40 (Dec 21)",
       "trend": "down",
       "signal": "bearish",
-      "why": "DDR5 spot -15% since Nov 27, broke 60; first input rolling over.",
+      "why": "All four spot prices fell again Monday; DDR5 is down about 15% since late November.",
       "watch": "Q1 contract talks; DDR5 below 50.",
-      "note": "TrendForce update Dec 18 18:10 GMT+8; unchanged from prior read; all four down.",
+      "note": "TrendForce update Dec 21 11:00 GMT+8. Micron says its 2027 HBM is sold out.",
       "source": "https://www.trendforce.com/price/dram/dram_spot",
-      "updated": "2026-12-19"
+      "updated": "2026-12-21"
     },
     {
       "key": "power_bottleneck",
@@ -101,14 +101,14 @@
     {
       "key": "nvidia_dc",
       "name": "Nvidia data-centre momentum",
-      "value": "Q3 DC $107.6B +110% YoY; SOX +6% Dec 16 on China export hopes",
+      "value": "Q3 DC $107.6B +110% YoY; China chip-export bill in House Dec 21",
       "trend": "up",
       "signal": "neutral",
-      "why": "China access would add demand; policy details not yet out.",
-      "watch": "Export rule detail; late-Feb print.",
-      "note": "No new company data; AVGO beat supports AI demand.",
-      "source": "https://www.tradingkey.com/analysis/stocks/us-stocks/262351752-nasdaq-rebounds-chip-stocks-rally-amd-micron-nvidia-tradingkey",
-      "updated": "2026-12-19"
+      "why": "Demand is strong, but the bill would close off China for top chips.",
+      "watch": "House vote (two-thirds needed); late-Feb print.",
+      "note": "No new company data.",
+      "source": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "updated": "2026-12-21"
     }
   ]
 }
