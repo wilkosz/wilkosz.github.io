@@ -1,14 +1,39 @@
 {
-  "as_of": "2026-12-21T00:07",
-  "summary": "Quiet pre-Christmas market. Every listed find is still up at the same price. Grays has only two ag lots and Slattery one, and nothing new within 400km of Darlington Point clears the tractor must list under $80k. The closest misses are Kioti RX8030s at 80hp and a 2021 NH TD5.100 at Pickles Bowral, which is too far.",
+  "as_of": "2026-12-21T12:37",
+  "summary": "Best run for tractors in a while: two used loader tractors under 3,000 hours turned up, a Kubota M108S at $60,000 and a 2021 Deutz-Fahr at $70,000 plus GST. Nothing on the list sold since the last run and no asking price moved. Cheap diesel tanks and single-tyne rippers are plentiful; offset discs were quiet.",
   "headlines": [
-    "No new finds today. All 30 live listings rechecked, prices unchanged.",
-    "Young container home (2010, $15,000, toilet and shower) now shows sale pending on Facebook.",
-    "Case JX100 with loader, 1,860 hours, still on AuctionsPlus. Closes 7 Jan, no buyer premium.",
-    "Near miss: 2021 NH TD5.100 with loader, 2,086 hours, Pickles Bowral auction 12 Jan. About 480km, so over range.",
-    "Grays and Slattery are thin over the holidays: 2 and 1 ag lots, none relevant."
+    "Kubota M108S with loader, forks and bucket: 2,832 hours, $60,000, Mildura, about 400km. Listed 13 weeks.",
+    "2021 Deutz-Fahr 115hp with loader: 2,272 hours, $70,000 plus GST, Cohuna, about 300km.",
+    "Two 430 L diesel tanks on stands, $50 each, Tocumwal, 190km.",
+    "1,000 L fuel trailer cut from $1,500 to $600, Morangarell, about 200km. No pump.",
+    "3-bedroom furnished cabin with bathroom, $15,000, was $25,000, Lake Charm, about 320km. Buyer removes.",
+    "Single-tyne rippers: $100 at Talgarno, $250 at Benalla, $500 for the heaviest-looking one at Maryborough."
   ],
   "finds": [
+    {
+      "key": "fb-1468928385353538",
+      "want": "deep-ripper",
+      "title": "Single-tyne 3PL ripper",
+      "price_aud": 100,
+      "price_note": null,
+      "location": "Talgarno, VIC",
+      "distance_km": 290,
+      "detail": [
+        "single tyne on 3PL frame (photo)",
+        "surface rust",
+        "no hp, shank size or depth stated",
+        "listed 3 days"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1468928385353538/",
+      "verdict": "decent",
+      "why": "Cheapest single tyne on the list at $100; ask for shank thickness before driving.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-21",
+      "updated": "2026-12-21",
+      "photo": "img/finds/fb-1468928385353538.jpg"
+    },
     {
       "key": "gumtree-1325743618",
       "want": "deep-ripper",
@@ -58,71 +83,55 @@
       "photo": "img/finds/fb-1529309308826340.jpg"
     },
     {
-      "key": "fb-1794651221505734",
+      "key": "fb-1037189516096349",
       "want": "deep-ripper",
-      "title": "Massey Ferguson single-tine ripper, 3PL",
-      "price_aud": 350,
-      "price_note": "$350 firm",
-      "location": "Bendigo, VIC",
-      "distance_km": 310,
+      "title": "Single-tine 3PL ripper",
+      "price_aud": 250,
+      "price_note": null,
+      "location": "Benalla, VIC",
+      "distance_km": 300,
       "detail": [
         "single tine",
         "3-point linkage",
-        "heavy A-frame with cross-bar",
-        "used, good working condition",
-        "no hp or depth stated",
-        "listed 16 weeks ago"
+        "used, good",
+        "no hp, shank size or depth stated",
+        "new listing 21 Dec"
       ],
       "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/1794651221505734/",
+      "url": "https://www.facebook.com/marketplace/item/1037189516096349/",
       "verdict": "decent",
-      "why": "Undamaged MF single tine at $350 firm, but no hp or depth stated; unchanged after 16 weeks.",
+      "why": "Undamaged single tine for $250, listed today; ask for shank thickness.",
       "status": "live",
-      "first_seen": "2026-10-10",
+      "ends": null,
+      "first_seen": "2026-12-21",
       "updated": "2026-12-21",
-      "photo": "img/finds/fb-1794651221505734.jpg"
+      "photo": "img/finds/fb-1037189516096349.jpg"
     },
     {
-      "key": "fb-1491086204083124",
+      "key": "fb-1092320053284936",
       "want": "deep-ripper",
-      "title": "Heavy duty single-tyne ripper",
-      "price_aud": 450,
-      "location": "Heathcote, VIC",
-      "distance_km": 330,
-      "detail": [
-        "single tyne",
-        "used, good condition",
-        "hitch and protection not stated"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/1491086204083124/",
-      "verdict": "decent",
-      "why": "Cheap heavy single tyne; confirm 3PL category and point condition before the drive.",
-      "status": "live",
-      "first_seen": "2026-11-12",
-      "updated": "2026-12-21"
-    },
-    {
-      "key": "fb-1798730004673593",
-      "want": "deep-ripper",
-      "title": "Single-tyne 3PL tractor ripper, Young",
+      "title": "Single-tyne 3PL ripper, braced frame",
       "price_aud": 500,
-      "location": "Young, NSW",
-      "distance_km": 280,
+      "price_note": "was $700",
+      "location": "Maryborough, VIC",
+      "distance_km": 380,
       "detail": [
-        "single tyne on 3PL frame (photo)",
-        "seller says works well",
-        "no shear bolt or spring release visible",
-        "hp rating not stated"
+        "single tyne, wide shank (photo)",
+        "3-point linkage",
+        "adjustable, extra braces",
+        "excellent condition per seller",
+        "no hp or depth stated",
+        "listed 14 weeks"
       ],
       "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/1798730004673593/",
+      "url": "https://www.facebook.com/marketplace/item/1092320053284936/",
       "verdict": "decent",
-      "why": "Right format at $500 and 280km, but the frame looks light for root work; check shank section before driving over.",
+      "why": "Looks the best built of the rippers listed, for root work; $200 off already, but 380km away.",
       "status": "live",
-      "first_seen": "2026-11-26",
+      "ends": null,
+      "first_seen": "2026-12-21",
       "updated": "2026-12-21",
-      "photo": "img/finds/fb-1798730004673593.jpg"
+      "photo": "img/finds/fb-1092320053284936.jpg"
     },
     {
       "key": "fb-1376645941299287",
@@ -137,7 +146,7 @@
         "pipe layer attachment per title",
         "used, good",
         "no hp, shank size or depth stated",
-        "listed 4 weeks ago, pick-up Bywong"
+        "listed 14 weeks ago, pick-up Bywong"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1376645941299287/",
@@ -147,6 +156,32 @@
       "first_seen": "2026-10-14",
       "updated": "2026-12-21",
       "photo": "img/finds/fb-1376645941299287.jpg"
+    },
+    {
+      "key": "fb-1032322419300052",
+      "want": "diesel-storage",
+      "title": "Two 430 L tanks on stands, $50 each",
+      "price_aud": 50,
+      "price_note": "each",
+      "location": "Tocumwal, NSW",
+      "distance_km": 190,
+      "detail": [
+        "about 430 L each (1200 x 900 x 400mm)",
+        "on stands",
+        "for diesel or heating oil",
+        "no pump mentioned",
+        "used, good",
+        "same seller has a 240 L stainless drum tank for $50"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1032322419300052/",
+      "verdict": "strong",
+      "why": "860 L across two tanks on stands for $100; check inside for rust and ask about outlets.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-21",
+      "updated": "2026-12-21",
+      "photo": "img/finds/fb-1032322419300052.jpg"
     },
     {
       "key": "fb-2603503066789216",
@@ -172,6 +207,31 @@
       "photo": "img/finds/fb-2603503066789216.jpg"
     },
     {
+      "key": "fb-1095393676546465",
+      "want": "diesel-storage",
+      "title": "1,000 L fuel trailer, no pump",
+      "price_aud": 600,
+      "price_note": "was $1,500",
+      "location": "Morangarell, NSW",
+      "distance_km": 200,
+      "detail": [
+        "1,000 L",
+        "towable trailer",
+        "no pump",
+        "used, good",
+        "listed 11 weeks"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1095393676546465/",
+      "verdict": "strong",
+      "why": "Towable 1,000 L cart cut from $1,500 to $600; add a 12V pump.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-21",
+      "updated": "2026-12-21",
+      "photo": "img/finds/fb-1095393676546465.jpg"
+    },
+    {
       "key": "farmtender-131044",
       "want": "diesel-storage",
       "title": "Mobile fuel trailer, 1000 L, 12V pump",
@@ -195,28 +255,6 @@
       "updated": "2026-12-21",
       "photo": "img/finds/farmtender-131044.jpg",
       "photo_url": "https://media.farmtender.com.au/listings/6a1e4a4435776/large/f868ee7c47b91b576f64d7284c0e5140.jpg"
-    },
-    {
-      "key": "fb-2394443605918468",
-      "want": "diesel-storage",
-      "title": "Stainless steel diesel drum tank, about 240 L",
-      "price_aud": 50,
-      "location": "Tocumwal, NSW",
-      "distance_km": 190,
-      "detail": [
-        "925mm long, 580mm diameter (about 240 L by size)",
-        "was a ute-tray diesel tank",
-        "on steel skid",
-        "used - fair"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/2394443605918468/",
-      "verdict": "decent",
-      "why": "$50 stainless diesel tank just inside the 200 L floor; needs a pump and stand.",
-      "status": "live",
-      "first_seen": "2026-12-19",
-      "updated": "2026-12-21",
-      "photo": "img/finds/fb-2394443605918468.jpg"
     },
     {
       "key": "fb-2298515717597896",
@@ -264,28 +302,6 @@
       "photo_url": "https://images.gumtree.com.au/image/private/t_$_58/gumtree/bbb6e096-b6db-4020-abe4-763393c9b389.jpg"
     },
     {
-      "key": "fb-1680015046874285",
-      "want": "diesel-storage",
-      "title": "850 L diesel tank",
-      "price_aud": 400,
-      "location": "Lockhart, NSW",
-      "distance_km": 190,
-      "detail": [
-        "about 850 L",
-        "in diesel use until a month ago",
-        "used - good",
-        "no pump or stand stated"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/1680015046874285/",
-      "verdict": "decent",
-      "why": "Cheapest working diesel tank found, in use until last month, but rusty, bare and 190km away.",
-      "status": "live",
-      "first_seen": "2026-10-22",
-      "updated": "2026-12-21",
-      "photo": "img/finds/fb-1680015046874285.jpg"
-    },
-    {
       "key": "pickles-62515233",
       "want": "diesel-storage",
       "title": "400 L diesel fuel pod, council surplus",
@@ -309,24 +325,29 @@
       "photo_url": "https://www.pickles.com.au/images/transform/w_detail/3dffdb59-8bb3-4f92-a384-9b16680378d3/4d18b036-aafb-49c3-8b01-00fab699d9c6.jpeg"
     },
     {
-      "key": "fb-3683899755111345",
+      "key": "auctionsplus-deniliquin-lot52",
       "want": "diesel-storage",
-      "title": "Ex-Isuzu truck fuel tank, about 380 L",
-      "price_aud": 200,
-      "location": "Wagga Wagga, NSW",
-      "distance_km": 170,
+      "title": "1,000 L overhead diesel tank and stand",
+      "price_aud": null,
+      "price_note": "no bids; open to offers",
+      "location": "Deniliquin, NSW",
+      "distance_km": 190,
       "detail": [
-        "950 x 670 x 600 mm, about 380 L by volume",
-        "no leaks, a couple of dents",
-        "truck saddle tank: no stand or pump"
+        "1,000 L",
+        "overhead tank with bottom fill",
+        "lying on its side in the photo, surface rust",
+        "ladder not safety compliant",
+        "GST registered seller; premium not stated"
       ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/3683899755111345/",
-      "verdict": "stretch",
-      "why": "Cheap and close, but it is a truck tank that needs a stand and pump to be useful.",
+      "source": "AuctionsPlus",
+      "url": "https://auctionsplus.com.au/browse/machinery?categoryMachinery=Spare%20Parts&categoryType=Liquid%2FGas%20Storage",
+      "verdict": "decent",
+      "why": "Drew no bids at auction, so a low offer may take it; check for scale and leaks.",
       "status": "live",
-      "first_seen": "2026-12-18",
-      "updated": "2026-12-21"
+      "ends": null,
+      "first_seen": "2026-12-21",
+      "updated": "2026-12-21",
+      "photo": "img/finds/auctionsplus-deniliquin-lot52.jpg"
     },
     {
       "key": "fb-1605224174739541",
@@ -386,12 +407,13 @@
         "24 plates",
         "trailing, hydraulic ram fitted",
         "width not stated",
-        "used, good"
+        "used, good",
+        "seller in vacation mode 21 Dec, cannot receive messages"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/881842591013684/",
       "verdict": "decent",
-      "why": "Australian-made 24-plate set complete with ram at $5,000; width needs confirming.",
+      "why": "Australian-made 24-plate set complete with ram at $5,000; seller is not taking messages right now, and width needs confirming.",
       "status": "live",
       "first_seen": "2026-12-18",
       "updated": "2026-12-21",
@@ -417,14 +439,15 @@
       "why": "Right plate count at the cheap end, but the width is not stated and it needs tyres.",
       "status": "live",
       "first_seen": "2026-12-18",
-      "updated": "2026-12-21"
+      "updated": "2026-12-21",
+      "photo": "img/finds/fb-1125242527170602.jpg"
     },
     {
       "key": "fb-1096043223368086",
       "want": "offset-discs",
       "title": "Blue Line 28-plate offset disc, new bearings and ram seals, width not stated",
       "price_aud": 5800,
-      "price_note": "dropped from $7,500",
+      "price_note": "was $13,500 per the listing",
       "location": "Griffith, NSW",
       "distance_km": 40,
       "detail": [
@@ -434,7 +457,7 @@
         "disc gang bearings replaced as required",
         "width and model not stated; no Blue Line maker spec found online to cite",
         "hp rating not stated",
-        "listed 6 weeks"
+        "listed 15 weeks"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1096043223368086/",
@@ -451,7 +474,7 @@
       "want": "offset-discs",
       "title": "Baldan CRSG28 28-plate trailing offset disc",
       "price_aud": 7000,
-      "price_note": "cash on pickup only",
+      "price_note": "was $8,000; cash on pickup only",
       "location": "Myrtleford, VIC",
       "distance_km": 320,
       "detail": [
@@ -550,7 +573,7 @@
       "status": "live",
       "first_seen": "2026-09-28",
       "updated": "2026-12-21",
-      "price_note": "up from $22,990",
+      "price_note": "plus GST if applicable",
       "ends": null,
       "photo": "img/finds/fb-1729183591520678.jpg"
     },
@@ -575,6 +598,32 @@
       "first_seen": "2026-12-19",
       "updated": "2026-12-21",
       "photo": "img/finds/fb-1380957247340183.jpg"
+    },
+    {
+      "key": "fb-1087970224119007",
+      "want": "portable-home",
+      "title": "3-bedroom furnished cabin with bathroom, buyer to remove",
+      "price_aud": 15000,
+      "price_note": "was $25,000",
+      "location": "Lake Charm, VIC",
+      "distance_km": 320,
+      "detail": [
+        "3 bedrooms, fully furnished",
+        "bathroom 3 years old",
+        "flyover roof 3 years old",
+        "instant gas hot water",
+        "size and how it moves not stated",
+        "buyer removes; listed 11 weeks"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1087970224119007/",
+      "verdict": "decent",
+      "why": "Three bedrooms and a newer bathroom for $15,000, down $10,000; get a transport quote first, because the size is not stated.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-21",
+      "updated": "2026-12-21",
+      "photo": "img/finds/fb-1087970224119007.jpg"
     },
     {
       "key": "gumtree-1344906821",
@@ -625,34 +674,11 @@
       "photo": "img/finds/fb-1416522520374898.jpg"
     },
     {
-      "key": "fb-1002626859060841",
-      "want": "portable-home",
-      "title": "Used 20ft expandable container home, Quandialla",
-      "price_aud": 12500,
-      "price_note": "reduced from $15,000",
-      "location": "Quandialla, NSW",
-      "distance_km": 230,
-      "detail": [
-        "6m x 3m closed, expands to 6.5m x 6m (38 sqm)",
-        "used, like new per seller",
-        "bathroom and room layout not stated",
-        "buyer arranges tilt tray"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/1002626859060841/",
-      "verdict": "stretch",
-      "why": "Cheapest expandable in range by $7k, but ask whether it has the bathroom and two rooms before driving out.",
-      "status": "live",
-      "first_seen": "2026-12-20",
-      "updated": "2026-12-21",
-      "photo": "img/finds/fb-1002626859060841.jpg"
-    },
-    {
       "key": "fb-4498847773713057",
       "want": "portable-home",
       "title": "2010 homemade container home, bunk room, kitchenette, lounge, toilet and shower",
       "price_aud": 15000,
-      "price_note": "still marked Pending on Facebook 20 Dec - likely under offer",
+      "price_note": "still marked Pending on Facebook 21 Dec - likely under offer",
       "location": "Young, NSW",
       "distance_km": 250,
       "detail": [
@@ -661,8 +687,7 @@
         "kitchenette with lounge and dining",
         "toilet and shower",
         "sold as transportable",
-        "size not stated",
-        "marked sale pending on Facebook, 21 Dec"
+        "size not stated"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/4498847773713057/",
@@ -722,6 +747,32 @@
       "photo": "img/finds/fb-1888747405455848.jpg"
     },
     {
+      "key": "fb-1060714440107954",
+      "want": "tractor",
+      "title": "Kubota M108S 4WD cab tractor with loader, 2,832 hours",
+      "price_aud": 60000,
+      "price_note": null,
+      "location": "Mildura, VIC",
+      "distance_km": 400,
+      "detail": [
+        "2,832 hours",
+        "loader with forks and bucket",
+        "enclosed cab (photo)",
+        "hp and year not stated; model badge M108S",
+        "used, like new per seller",
+        "listed 13 weeks"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1060714440107954/",
+      "verdict": "strong",
+      "why": "Kubota loader tractor under 3,000 hours at $60,000 and 13 weeks unsold, so there is room to talk; right at the 400km limit.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-21",
+      "updated": "2026-12-21",
+      "photo": "img/finds/fb-1060714440107954.jpg"
+    },
+    {
       "key": "fb-1027921470152750",
       "want": "tractor",
       "title": "2022 McCormick S-Max 90hp 4WD cab tractor with loader and 4-in-1 bucket, 251 hours",
@@ -777,7 +828,7 @@
       "want": "tractor",
       "title": "2013 John Deere 5093E with H240 loader, 1,748 hours",
       "price_aud": 70000,
-      "price_note": "ONO, private seller",
+      "price_note": "ONO, was $79,000; private seller",
       "location": "Culcairn, NSW",
       "distance_km": 260,
       "detail": [
@@ -795,6 +846,32 @@
       "first_seen": "2026-11-15",
       "updated": "2026-12-21",
       "photo": "img/finds/fb-1450344739854512.jpg"
+    },
+    {
+      "key": "fb-1351387397039734",
+      "want": "tractor",
+      "title": "2021 Deutz-Fahr AF 115GS with loader, 2,272 hours",
+      "price_aud": 70000,
+      "price_note": "plus GST ($77,000 inc)",
+      "location": "Cohuna, VIC",
+      "distance_km": 300,
+      "detail": [
+        "2,272 hours",
+        "115hp",
+        "loader with forks and bucket",
+        "enclosed cab (photo)",
+        "used, good; retired dairy farmer",
+        "listed 2 weeks"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1351387397039734/",
+      "verdict": "strong",
+      "why": "2021 model, 115hp and 2,272 hours with a loader; clears every must, near the top of the band once GST is added.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-21",
+      "updated": "2026-12-21",
+      "photo": "img/finds/fb-1351387397039734.jpg"
     },
     {
       "key": "rbauction-16312203",
@@ -847,55 +924,6 @@
       "updated": "2026-12-21",
       "photo": "img/finds/auctionsplus-case-jx100-jindera.jpg",
       "photo_url": "https://auctionsplusblob.blob.core.windows.net/apmediaprod/Thumbnails/1639330306296244033_f01b83d3-784d-48ed-b7af-6b31e835ba6f.webp"
-    },
-    {
-      "key": "fb-1019671460703890",
-      "want": "tractor",
-      "title": "2017 Deutz-Fahr 5120C 4WD with Agro-Lift loader, 3,890 hours",
-      "price_aud": 63900,
-      "price_note": "inc GST",
-      "location": "Colac, VIC",
-      "distance_km": 530,
-      "detail": [
-        "3,890 hours",
-        "113hp rated",
-        "Agro-Lift 3820 FEL with bucket and forks",
-        "4cyl Deutz 3.6L turbo",
-        "cab not stated",
-        "transport can be arranged"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/1019671460703890/",
-      "verdict": "decent",
-      "why": "Clears hp, hours and loader at $63,900, but it is about 130km past the 400km limit.",
-      "status": "live",
-      "first_seen": "2026-12-18",
-      "updated": "2026-12-21"
-    },
-    {
-      "key": "m4u-1022255",
-      "want": "tractor",
-      "title": "New Lovol 110hp powershift 4WD cab tractor with loader and 4-in-1 bucket",
-      "price_aud": 67990,
-      "price_note": "inc GST ($61,809 ex GST); dealer delivers nationally, freight not stated",
-      "location": "Nicola's Machinery, delivers nationally",
-      "distance_km": null,
-      "detail": [
-        "new, 0 hours",
-        "110hp",
-        "4WD, A/C cab, powershift",
-        "FEL with 4-in-1 bucket",
-        "5-year parts and labour warranty"
-      ],
-      "source": "Machines4u",
-      "url": "https://www.machines4u.com.au/view/advert/LOVOL-110HP-POWERSHIFT-4WD-A-C-CABIN-TRACTOR-WITH-4IN1-BUCKET-COMBO-DEAL-5-YEARS-WARRANTY/1022255/",
-      "verdict": "decent",
-      "why": "Same dealer as the 90hp package; $16k more buys 20hp and powershift, and it is $2k under the used Dubbo P4110.",
-      "status": "live",
-      "first_seen": "2026-12-20",
-      "updated": "2026-12-21",
-      "photo": "img/finds/m4u-1022255.jpg",
-      "photo_url": "https://media.machines4u.com.au/machinery/55/1022255/LOVOL-110HP-POWERSHIFT-4WD-A-C-CABIN-TRACTOR-WITH-4IN1-BUCKET-COMBO-DEAL-5-YEARS-WARRANTY_72855555.h.jpg"
     }
   ]
 }
