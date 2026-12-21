@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-20T12:07",
-  "summary": "Quiet pre-Christmas market. All 27 live finds re-checked and still listed at the same prices. Auction yards are near empty: Grays has 3 ag lots, Slattery 1, and nothing fits. The only new find worth listing is a new Lovol 110hp loader package; used loader tractors under 4,500 hours inside 400km are still scarce.",
+  "as_of": "2026-12-21T00:07",
+  "summary": "Quiet pre-Christmas market. Every listed find is still up at the same price. Grays has only two ag lots and Slattery one, and nothing new within 400km of Darlington Point clears the tractor must list under $80k. The closest misses are Kioti RX8030s at 80hp and a 2021 NH TD5.100 at Pickles Bowral, which is too far.",
   "headlines": [
-    "New: Lovol 110hp powershift cab tractor with loader and 4-in-1, $67,990 inc GST, 0 hours, 5-year warranty.",
-    "No sales or price moves: every live find re-checked and still listed.",
-    "JD 5093E at Culcairn still $70,000 ONO, 1,748 hours, 260km.",
-    "Young container home still marked Pending; Cobram 2-bed units still in stock at $19,990 and $24,000.",
-    "Auction yards near empty: Grays 3 ag lots, Slattery 1, none fit."
+    "No new finds today. All 30 live listings rechecked, prices unchanged.",
+    "Young container home (2010, $15,000, toilet and shower) now shows sale pending on Facebook.",
+    "Case JX100 with loader, 1,860 hours, still on AuctionsPlus. Closes 7 Jan, no buyer premium.",
+    "Near miss: 2021 NH TD5.100 with loader, 2,086 hours, Pickles Bowral auction 12 Jan. About 480km, so over range.",
+    "Grays and Slattery are thin over the holidays: 2 and 1 ag lots, none relevant."
   ],
   "finds": [
     {
@@ -27,7 +27,7 @@
       "why": "Cheapest single-tyne on the list; pair it with a trip to Young.",
       "status": "live",
       "first_seen": "2026-11-18",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/gumtree-1325743618.jpg",
       "photo_url": "https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/b82c8503-83fc-44b0-a0fe-e0b325ddbcbf.jpg"
     },
@@ -54,7 +54,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-10-02",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-1529309308826340.jpg"
     },
     {
@@ -79,7 +79,7 @@
       "why": "Undamaged MF single tine at $350 firm, but no hp or depth stated; unchanged after 16 weeks.",
       "status": "live",
       "first_seen": "2026-10-10",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-1794651221505734.jpg"
     },
     {
@@ -100,7 +100,7 @@
       "why": "Cheap heavy single tyne; confirm 3PL category and point condition before the drive.",
       "status": "live",
       "first_seen": "2026-11-12",
-      "updated": "2026-12-20"
+      "updated": "2026-12-21"
     },
     {
       "key": "fb-1798730004673593",
@@ -121,7 +121,7 @@
       "why": "Right format at $500 and 280km, but the frame looks light for root work; check shank section before driving over.",
       "status": "live",
       "first_seen": "2026-11-26",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-1798730004673593.jpg"
     },
     {
@@ -145,7 +145,7 @@
       "why": "A proper single-tyne build from a known Australian maker at under half the new price, still $600; no hp rating and about 380 km away.",
       "status": "live",
       "first_seen": "2026-10-14",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-1376645941299287.jpg"
     },
     {
@@ -168,7 +168,7 @@
       "why": "The tank-and-stand option for $500: gravity feeds a tractor with no pump, but it's rusty, so check inside for scale and leaks.",
       "status": "live",
       "first_seen": "2026-10-22",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-2603503066789216.jpg"
     },
     {
@@ -192,7 +192,7 @@
       "why": "1000 L towable cart with a 12V pump, 30km away, at under half the price of the Coleambally cart; listed in June, so ring to check it's still there.",
       "status": "live",
       "first_seen": "2026-10-22",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/farmtender-131044.jpg",
       "photo_url": "https://media.farmtender.com.au/listings/6a1e4a4435776/large/f868ee7c47b91b576f64d7284c0e5140.jpg"
     },
@@ -215,7 +215,7 @@
       "why": "$50 stainless diesel tank just inside the 200 L floor; needs a pump and stand.",
       "status": "live",
       "first_seen": "2026-12-19",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-2394443605918468.jpg"
     },
     {
@@ -282,7 +282,7 @@
       "why": "Cheapest working diesel tank found, in use until last month, but rusty, bare and 190km away.",
       "status": "live",
       "first_seen": "2026-10-22",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-1680015046874285.jpg"
     },
     {
@@ -304,7 +304,7 @@
       "why": "Purpose-built 400 L diesel pod at Wagga; ex-council pods usually go cheap, price unknown until January.",
       "status": "live",
       "first_seen": "2026-12-19",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/pickles-62515233.jpg",
       "photo_url": "https://www.pickles.com.au/images/transform/w_detail/3dffdb59-8bb3-4f92-a384-9b16680378d3/4d18b036-aafb-49c3-8b01-00fab699d9c6.jpeg"
     },
@@ -326,7 +326,7 @@
       "why": "Cheap and close, but it is a truck tank that needs a stand and pump to be useful.",
       "status": "live",
       "first_seen": "2026-12-18",
-      "updated": "2026-12-20"
+      "updated": "2026-12-21"
     },
     {
       "key": "fb-1605224174739541",
@@ -347,7 +347,7 @@
       "why": "A third of the price of the next-cheapest disc; budget a lift ram and check width is under 3.5 m.",
       "status": "live",
       "first_seen": "2026-11-08",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-1605224174739541.jpg"
     },
     {
@@ -371,7 +371,7 @@
       "why": "Known maker, stated width inside the limit, fresh front discs, and cheaper than every other ram-fitted set on the list.",
       "status": "live",
       "first_seen": "2026-12-20",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/gumtree-1344159827.jpg",
       "photo_url": "https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/ff0aafda-8553-4816-9aa4-732e3743a256.jpg"
     },
@@ -394,7 +394,7 @@
       "why": "Australian-made 24-plate set complete with ram at $5,000; width needs confirming.",
       "status": "live",
       "first_seen": "2026-12-18",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-881842591013684.jpg"
     },
     {
@@ -417,7 +417,7 @@
       "why": "Right plate count at the cheap end, but the width is not stated and it needs tyres.",
       "status": "live",
       "first_seen": "2026-12-18",
-      "updated": "2026-12-20"
+      "updated": "2026-12-21"
     },
     {
       "key": "fb-1096043223368086",
@@ -442,7 +442,7 @@
       "why": "Closest used 28-plate, with the bearing work done. Measure the width and check plate wear in person.",
       "status": "live",
       "first_seen": "2026-09-28",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "ends": null,
       "photo": "img/finds/fb-1096043223368086.jpg"
     },
@@ -469,7 +469,7 @@
       "why": "A proper heavy Brazilian 28-plate at a third of new, but it sits at the top of the hp range and needs about $3,800 in plates to bite like new.",
       "status": "live",
       "first_seen": "2026-10-13",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-1730861284788002.jpg"
     },
     {
@@ -523,7 +523,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-09-30",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-1117657974131225.jpg"
     },
     {
@@ -549,7 +549,7 @@
       "why": "Premium model from the same Cobram dealer with the kitchen fitted; it clears every must and every prefer at 180km.",
       "status": "live",
       "first_seen": "2026-09-28",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "price_note": "up from $22,990",
       "ends": null,
       "photo": "img/finds/fb-1729183591520678.jpg"
@@ -573,7 +573,7 @@
       "why": "Same 2-bed-plus-bathroom spec as the Cobram units at $24,000, and 210km closer to home than Dubbo.",
       "status": "live",
       "first_seen": "2026-12-19",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-1380957247340183.jpg"
     },
     {
@@ -621,7 +621,7 @@
       "why": "2 bedrooms and an ensuite for $23,500, cut by $5,000, but it is right at the 400km limit.",
       "status": "live",
       "first_seen": "2026-11-12",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-1416522520374898.jpg"
     },
     {
@@ -644,7 +644,7 @@
       "why": "Cheapest expandable in range by $7k, but ask whether it has the bathroom and two rooms before driving out.",
       "status": "live",
       "first_seen": "2026-12-20",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-1002626859060841.jpg"
     },
     {
@@ -662,7 +662,7 @@
         "toilet and shower",
         "sold as transportable",
         "size not stated",
-        "listing marked Pending on 27 Nov"
+        "marked sale pending on Facebook, 21 Dec"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/4498847773713057/",
@@ -670,7 +670,7 @@
       "why": "Listing now shows Pending - likely to go; only worth a call if the sale falls through.",
       "status": "live",
       "first_seen": "2026-10-27",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-4498847773713057.jpg"
     },
     {
@@ -694,7 +694,7 @@
       "why": "Cheapest loader tractor on the list and the only one with no hours and a warranty; only unknown is freight.",
       "status": "live",
       "first_seen": "2026-11-27",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/m4u-1022254.jpg",
       "photo_url": "https://media.machines4u.com.au/machinery/54/1022254/LOVOL-90HP-4WD-A-C-Cabin-Tractor-with-4-in-1-Bucket-Shuttle-Shift-1-300kg_73310205.i.jpg"
     },
@@ -793,7 +793,7 @@
       "why": "Clears every must at the top of the band: JD loader tractor under 2,000 hours, 260km away, and the price is ONO.",
       "status": "live",
       "first_seen": "2026-11-15",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/fb-1450344739854512.jpg"
     },
     {
@@ -818,7 +818,7 @@
       "why": "Nearly new 110hp cab loader tractor with implements thrown in, at the top of the band but under the new-dealer price.",
       "status": "live",
       "first_seen": "2026-11-25",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/rbauction-16312203.jpg",
       "photo_url": "https://cdn.ironpla.net/i/23579/540/b1c7b3be-ee44-3e96-b3ed-16cf0a7e540a-med.jpg"
     },
@@ -844,7 +844,7 @@
       "status": "live",
       "ends": "2027-01-28",
       "first_seen": "2026-12-18",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/auctionsplus-case-jx100-jindera.jpg",
       "photo_url": "https://auctionsplusblob.blob.core.windows.net/apmediaprod/Thumbnails/1639330306296244033_f01b83d3-784d-48ed-b7af-6b31e835ba6f.webp"
     },
@@ -870,7 +870,7 @@
       "why": "Clears hp, hours and loader at $63,900, but it is about 130km past the 400km limit.",
       "status": "live",
       "first_seen": "2026-12-18",
-      "updated": "2026-12-20"
+      "updated": "2026-12-21"
     },
     {
       "key": "m4u-1022255",
@@ -893,7 +893,7 @@
       "why": "Same dealer as the 90hp package; $16k more buys 20hp and powershift, and it is $2k under the used Dubbo P4110.",
       "status": "live",
       "first_seen": "2026-12-20",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "photo": "img/finds/m4u-1022255.jpg",
       "photo_url": "https://media.machines4u.com.au/machinery/55/1022255/LOVOL-110HP-POWERSHIFT-4WD-A-C-CABIN-TRACTOR-WITH-4IN1-BUCKET-COMBO-DEAL-5-YEARS-WARRANTY_72855555.h.jpg"
     }
