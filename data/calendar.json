@@ -4,18 +4,18 @@
     {
       "key": "2026-12-21-house-chip-vote",
       "date": "2026-12-21",
-      "time": "US Mon; result likely Tue AEST",
+      "time": "Votes from 4pm ET Mon = 7am AEST Tue",
       "ticker": "NVDA",
-      "title": "US House vote expected on chip export package",
+      "title": "US House vote on chip export package",
       "type": "other",
       "why": "Needs two-thirds; hits NVDA, AMD and chip-tool makers",
-      "link": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+      "link": "https://thehill.com/newsletters/this-week-on-the-hill/6292446-house-scheduled-ai-chip-votes/"
     },
     {
       "key": "2026-12-22-rba-minutes",
       "date": "2026-12-22",
-      "time": "11:30am AEDT",
-      "ticker": null,
+      "time": "10:30am AEST",
+      "ticker": "MACRO",
       "title": "RBA December meeting minutes",
       "type": "central_bank",
       "why": "Read on next RBA move with global yields near 5%",
@@ -24,18 +24,18 @@
     {
       "key": "2026-12-22-us-consumer-confidence",
       "date": "2026-12-22",
-      "time": "10:00am ET = 2:00am AEDT Wed",
-      "ticker": null,
+      "time": "10:00am ET = 1:00am AEST Wed",
+      "ticker": "MACRO",
       "title": "US Conference Board consumer confidence (Dec)",
       "type": "macro",
       "why": "Consumer read after Dec 9 Fed hike",
-      "link": "https://www.conference-board.org/topics/consumer-confidence"
+      "link": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
     },
     {
       "key": "2026-12-23-us-gdp",
       "date": "2026-12-23",
-      "time": "8:30am ET (Thu 12:30am AEDT)",
-      "ticker": null,
+      "time": "8:30am ET = 11:30pm AEST Wed",
+      "ticker": "MACRO",
       "title": "US Q3 GDP, third estimate",
       "type": "macro",
       "why": "4.3% annualised expected; usually a small market mover",
@@ -44,18 +44,18 @@
     {
       "key": "2026-12-23-us-pce",
       "date": "2026-12-23",
-      "time": "8:30am ET (Thu 12:30am AEDT)",
-      "ticker": null,
+      "time": "8:30am ET = 11:30pm AEST Wed",
+      "ticker": "MACRO",
       "title": "US PCE inflation (Nov)",
       "type": "macro",
-      "why": "Core seen +0.2% m/m; feeds straight into January hike odds",
+      "why": "Core seen +0.2% m/m, 3.2% y/y; feeds January hike odds",
       "link": "https://www.bea.gov/news/schedule"
     },
     {
       "key": "2026-12-23-us-durables",
       "date": "2026-12-23",
-      "time": "8:30am ET (Thu 12:30am AEDT)",
-      "ticker": null,
+      "time": "8:30am ET = 11:30pm AEST Wed",
+      "ticker": "MACRO",
       "title": "US durable goods orders (Nov)",
       "type": "macro",
       "why": "-0.5% expected; read on factory and equipment demand",
@@ -64,8 +64,8 @@
     {
       "key": "2026-12-24-us-early-close",
       "date": "2026-12-24",
-      "time": "1:00pm ET = 5:00am AEDT Fri",
-      "ticker": null,
+      "time": "1:00pm ET = 4:00am AEST Fri",
+      "ticker": "MACRO",
       "title": "US stocks close early (Christmas Eve)",
       "type": "other",
       "why": "Thin trading",
@@ -75,7 +75,7 @@
       "key": "2026-12-25-holiday",
       "date": "2026-12-25",
       "time": "All day",
-      "ticker": null,
+      "ticker": "MACRO",
       "title": "Christmas - US and ASX closed",
       "type": "other",
       "why": "No trading; ASX also shut Dec 28 (Boxing Day observed)",
@@ -84,22 +84,72 @@
     {
       "key": "2026-12-30-fomc-minutes",
       "date": "2026-12-30",
-      "time": "2:00pm ET (Thu 6:00am AEDT)",
-      "ticker": null,
+      "time": "2:00pm ET = 5:00am AEST Thu",
+      "ticker": "MACRO",
       "title": "FOMC minutes from Dec 8-9 hike",
       "type": "central_bank",
-      "why": "How many more hikes; dot-plot overhaul talk under Warsh",
+      "why": "How many more hikes officials expect",
       "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
       "key": "2027-01-01-holiday",
       "date": "2027-01-01",
       "time": "All day",
-      "ticker": null,
+      "ticker": "MACRO",
       "title": "New Year's Day - US and ASX closed",
       "type": "other",
       "why": "No trading",
       "link": "https://www.nyse.com/markets/hours-calendars"
+    },
+    {
+      "key": "2027-01-05-ism-manufacturing",
+      "date": "2027-01-05",
+      "time": "10:00am ET = 1:00am AEST Wed",
+      "ticker": "MACRO",
+      "title": "US ISM manufacturing PMI (Dec)",
+      "type": "macro",
+      "why": "Factory demand; moved to Jan 5 for the holiday",
+      "link": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+    },
+    {
+      "key": "2027-01-05-us-jolts",
+      "date": "2027-01-05",
+      "time": "10:00am ET = 1:00am AEST Wed",
+      "ticker": "MACRO",
+      "title": "US job openings, JOLTS (Nov)",
+      "type": "macro",
+      "why": "Labour demand ahead of the jobs report",
+      "link": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    },
+    {
+      "key": "2027-01-05-nvda-ces",
+      "date": "2027-01-05",
+      "time": "TBC",
+      "ticker": "NVDA",
+      "title": "Nvidia at CES: Jensen Huang keynote (reported, not confirmed)",
+      "type": "product",
+      "why": "Expected focus: open-source AI, robots, self-driving",
+      "link": "https://mbiz.heraldcorp.com/article/10970793"
+    },
+    {
+      "key": "2027-01-07-ism-services",
+      "date": "2027-01-07",
+      "time": "10:00am ET = 1:00am AEST Fri",
+      "ticker": "MACRO",
+      "title": "US ISM services PMI (Dec)",
+      "type": "macro",
+      "why": "Biggest part of the US economy",
+      "link": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+    },
+    {
+      "key": "2027-01-08-us-jobs",
+      "date": "2027-01-08",
+      "time": "8:30am ET = 11:30pm AEST Fri",
+      "ticker": "MACRO",
+      "title": "US jobs report (Dec)",
+      "type": "macro",
+      "why": "Last big labour read before the Jan 27 Fed decision",
+      "link": "https://www.bls.gov/schedule/2027/01_sched.htm"
     }
   ]
 }

@@ -7,12 +7,12 @@
     "status": "watch",
     "conviction": "medium",
     "thesis": "AI connectivity (PCIe/CXL retimers, Scorpio switches) riding rack-scale buildouts.",
-    "risks": "Rich multiple; +31% in 3 days may fade.",
-    "price_usd": 240.62,
-    "catalyst": "$240.62 Dec 18 close (+1.2% d/d); thesis intact.",
-    "source": "https://stockanalysis.com/stocks/alab/history/",
+    "risks": "Rich multiple; very volatile (+28% Dec 16-18, then -8% Dec 21).",
+    "price_usd": 220.5,
+    "catalyst": "$220.50 at 1:08pm ET Dec 21 (-8.4%), giving back part of last week's rebound. No company news found.",
+    "source": "https://stockanalysis.com/stocks/alab/",
     "added": "2026-08-24",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   {
     "ticker": "AMD",
@@ -22,10 +22,10 @@
     "status": "watch",
     "conviction": "medium",
     "thesis": "Second-source AI GPU supplier; OpenAI capacity via TensorWave 450MW deal.",
-    "risks": "AI Overwatch Act would bar top AI chips to China; Hunterbrook China-ties report.",
-    "price_usd": 512.84,
-    "catalyst": "House vote on the chip export package, Mon Dec 21 US time. No trading since Dec 18.",
-    "source": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "risks": "Senate-passed export bill would bar top AI chips to China; Hunterbrook China-ties report.",
+    "price_usd": 498.91,
+    "catalyst": "$498.91 at 1:08pm ET Dec 21 (-2.7%) ahead of the House chip-export vote, due about 4pm ET.",
+    "source": "https://stockanalysis.com/stocks/amd/",
     "added": "2026-11-04",
     "updated": "2026-12-21"
   },
@@ -38,11 +38,11 @@
     "conviction": "medium",
     "thesis": "Custom AI accelerators and networking; Q4 FY26 AI revenue $22.3B (+245%), FY27 AI target raised to $125B.",
     "risks": "Customer concentration; gross-margin dilution from rack-level pass-through.",
-    "price_usd": 391.05,
-    "catalyst": "$391.05 Dec 18 close (+0.5%). Dec 9 Q4 beat ($35.4B rev, Q1 guide $38.7B, $20B buyback); stock +11% Dec 9-11, +11% more since.",
-    "source": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+    "price_usd": 393.28,
+    "catalyst": "$393.28 at 1:08pm ET Dec 21 (+0.8%, adjusted for the dividend). Holding gains since the Dec 9 Q4 beat.",
+    "source": "https://stockanalysis.com/stocks/avgo/",
     "added": "2026-08-24",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   {
     "ticker": "CLS",
@@ -53,11 +53,11 @@
     "conviction": "high",
     "thesis": "Hyperscaler switch and server assembly; 800G/1.6T ramp.",
     "risks": "Customer concentration; volatile.",
-    "price_usd": 243.8,
-    "catalyst": "$243.80 Dec 18 close (+1.9% d/d); thesis intact.",
-    "source": "https://stockanalysis.com/stocks/cls/history/",
+    "price_usd": 241.78,
+    "catalyst": "$241.78 at 1:06pm ET Dec 21 (-0.8%). No new catalyst; thesis intact.",
+    "source": "https://stockanalysis.com/stocks/cls/",
     "added": "2026-10-10",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   {
     "ticker": "SKHY",
@@ -67,12 +67,12 @@
     "status": "accumulate",
     "conviction": "medium",
     "thesis": "HBM leader supplying Nvidia/AMD.",
-    "risks": "DRAM price-fixing suit; DRAM spot falling (DDR5 51.3, -15% since Nov 27).",
-    "price_usd": 132.26,
-    "catalyst": "$132.26 Dec 18 close (-3.3% d/d); thesis intact.",
-    "source": "https://stockanalysis.com/stocks/skhy/history/",
+    "risks": "DRAM price-fixing suit; DRAM spot still falling (DDR5 16Gb 50.83 on Dec 21).",
+    "price_usd": 129.41,
+    "catalyst": "$129.41 at 1:08pm ET Dec 21 (-2.2%). DRAM spot fell again Dec 21.",
+    "source": "https://stockanalysis.com/stocks/skhy/",
     "added": "2026-08-24",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   {
     "ticker": "VRT",
@@ -83,11 +83,11 @@
     "conviction": "medium",
     "thesis": "Power and liquid cooling for AI data centres.",
     "risks": "Data-centre backlash in some states.",
-    "price_usd": 191.81,
-    "catalyst": "$191.81 Dec 18 close (+0.8% d/d); thesis intact.",
-    "source": "https://stockanalysis.com/stocks/vrt/history/",
+    "price_usd": 195.37,
+    "catalyst": "$195.37 at 1:06pm ET Dec 21 (+1.9%). No new catalyst; thesis intact.",
+    "source": "https://stockanalysis.com/stocks/vrt/",
     "added": "2026-09-29",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   {
     "ticker": "BE",
@@ -97,12 +97,12 @@
     "status": "watch",
     "conviction": "medium",
     "thesis": "On-site fuel-cell power for data centres short on grid.",
-    "risks": "Kahn Swick & Foti probe; stretched after +30% in 3 weeks.",
-    "price_usd": 212.87,
-    "catalyst": "$212.87 Dec 18 close (+0.3% d/d); thesis intact.",
-    "source": "https://stockanalysis.com/stocks/be/history/",
+    "risks": "State air permit for Oracle's New Mexico fuel cells still pending, review runs into 2027; volatile.",
+    "price_usd": 208.23,
+    "catalyst": "$208.23 at 1:08pm ET Dec 21 (-2.2%). Regulators approved the gas pipeline for Oracle's New Mexico campus Dec 17, planned for up to 2.45 GW of Bloom cells.",
+    "source": "https://finance.yahoo.com/technology/ai/articles/ferc-clears-gas-pipeline-oracle-104235462.html",
     "added": "2026-08-24",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   {
     "ticker": "GEV",
@@ -113,11 +113,11 @@
     "conviction": "high",
     "thesis": "Gas turbines and grid gear sold out years ahead.",
     "risks": "Slower new-order pace flagged by Erste.",
-    "price_usd": 817.66,
-    "catalyst": "$817.66 Dec 18 close (+1.5% d/d); thesis intact.",
-    "source": "https://stockanalysis.com/stocks/gev/history/",
+    "price_usd": 817.29,
+    "catalyst": "$817.29 at 1:08pm ET Dec 21 (flat). Dividend doubled to $1.00 a quarter last week.",
+    "source": "https://stockanalysis.com/stocks/gev/",
     "added": "2026-08-24",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   {
     "ticker": "HOOD",
@@ -128,11 +128,11 @@
     "conviction": "medium",
     "thesis": "Retail brokerage and crypto platform expanding abroad.",
     "risks": "Kalshi competition; crypto slump.",
-    "price_usd": 73.14,
-    "catalyst": "$73.14 Dec 18 close (+1.0% d/d); thesis intact.",
-    "source": "https://stockanalysis.com/stocks/hood/history/",
+    "price_usd": 75.48,
+    "catalyst": "$75.48 at 1:08pm ET Dec 21 (+3.2%). Applied for a US national trust bank charter; added agentic trading in Muse, ChatGPT and Grok.",
+    "source": "https://stockanalysis.com/stocks/hood/",
     "added": "2026-08-24",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   {
     "ticker": "MELI",
@@ -142,12 +142,12 @@
     "status": "accumulate",
     "conviction": "medium",
     "thesis": "LatAm e-commerce and fintech compounder.",
-    "risks": "Brazil fears; lagged the rally.",
-    "price_usd": 1456.64,
-    "catalyst": "$1,456.64 Dec 18 close (+0.8% d/d); thesis intact.",
-    "source": "https://stockanalysis.com/stocks/meli/history/",
+    "risks": "Proposed 5% Brazil tax on digital platforms could cut 2028 EPS 7-14% (Itau BBA).",
+    "price_usd": 1483.91,
+    "catalyst": "$1,483.91 at 1:08pm ET Dec 21 (+1.9%). No new catalyst; thesis intact.",
+    "source": "https://stockanalysis.com/stocks/meli/",
     "added": "2026-08-24",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   {
     "ticker": "NET",
@@ -156,13 +156,13 @@
     "sector": "Internet",
     "status": "accumulate",
     "conviction": "high",
-    "thesis": "Edge network and Workers AI inference platform.",
-    "risks": "Valuation after +26% in 3 weeks.",
-    "price_usd": 374.83,
-    "catalyst": "$374.83 Dec 18 close (+2.4% d/d); thesis intact.",
-    "source": "https://stockanalysis.com/stocks/net/history/",
+    "thesis": "Edge network and AI inference platform; $8.6B+ seven-year compute deal with a US AI company signed Dec 14.",
+    "risks": "Valuation; about $2.3B extra capex and one large customer from the new deal.",
+    "price_usd": 392.63,
+    "catalyst": "$392.63 at 1:08pm ET Dec 21 (+4.8%), near its 52-week high of $393.80. First ~45% of the $8.6B deal's capacity due end of Q2 2027.",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
     "added": "2026-08-24",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   {
     "ticker": "SE",
@@ -172,12 +172,12 @@
     "status": "watch",
     "conviction": "low",
     "thesis": "SE Asia e-commerce, gaming, fintech.",
-    "risks": "Run of PT cuts; weakest growth case on list.",
-    "price_usd": 74.94,
-    "catalyst": "$74.94 Dec 18 close (+4.2% d/d); thesis intact.",
-    "source": "https://stockanalysis.com/stocks/se/history/",
+    "risks": "Run of price-target cuts after Q3; heavy investment phase.",
+    "price_usd": 76.07,
+    "catalyst": "$76.07 at 1:07pm ET Dec 21 (+1.5%). No new catalyst; thesis intact.",
+    "source": "https://stockanalysis.com/stocks/se/",
     "added": "2026-08-24",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   },
   {
     "ticker": "6861",
@@ -188,12 +188,12 @@
     "conviction": "high",
     "thesis": "Factory automation sensors with very high margins.",
     "risks": "Manufacturing cycle (US flash PMI 9-month low); yen.",
-    "price_usd": 100.65,
-    "catalyst": "JPY 15,380 Dec 18 close (+1.8%); USD at ~152.8 JPY, FX not re-checked; thesis intact.",
-    "source": "https://stockanalysis.com/quote/tyo/6861/history/",
+    "price_usd": 96.55,
+    "catalyst": "JPY 15,605 Dec 21 Tokyo close (+1.5%), $96.55 at 161.63 JPY. Thesis intact.",
+    "source": "https://stockanalysis.com/quote/tyo/6861/",
     "added": "2026-08-24",
-    "updated": "2026-12-19",
-    "note": "USD at ~152.8 JPY, carried from prior entry; FX not re-checked."
+    "updated": "2026-12-21",
+    "note": "FX corrected: earlier entries used 152.8 JPY. The lower USD price is that fix, not a fall in the shares."
   },
   {
     "ticker": "ASML",
@@ -203,10 +203,10 @@
     "status": "buy",
     "conviction": "high",
     "thesis": "EUV lithography monopoly.",
-    "risks": "MATCH Act would block chip-tool sales to firms in adversary countries and press allies to follow; House vote Dec 21. Chip capex pause if AI trade unwinds.",
-    "price_usd": 1434.43,
-    "catalyst": "House vote on the chip export package, Mon Dec 21 US time. No trading since Dec 18.",
-    "source": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "risks": "Senate-passed MATCH Act targets older DUV tools and servicing in China; needs two-thirds in the House. China was 29% of 2025 sales.",
+    "price_usd": 1391.0,
+    "catalyst": "$1,391.00 at 1:08pm ET Dec 21 (-3.0%) as chip-tool makers slid before the House vote, due about 4pm ET.",
+    "source": "https://www.investing.com/news/stock-market-news/chipequipment-stocks-slide-as-house-readies-vote-on-senates-china-chip-bill-5098550",
     "added": "2026-08-24",
     "updated": "2026-12-21"
   },
@@ -219,10 +219,10 @@
     "conviction": "medium",
     "thesis": "Semi test gaining AI compute share.",
     "risks": "Nvidia dependence.",
-    "price_usd": 245.48,
-    "catalyst": "$245.48 Dec 18 close (-3.8% d/d); thesis intact.",
-    "source": "https://stockanalysis.com/stocks/ter/history/",
+    "price_usd": 238.92,
+    "catalyst": "$238.92 at 1:08pm ET Dec 21 (-2.7%), down with chip equipment. No company news found.",
+    "source": "https://stockanalysis.com/stocks/ter/",
     "added": "2026-08-24",
-    "updated": "2026-12-19"
+    "updated": "2026-12-21"
   }
 ]
