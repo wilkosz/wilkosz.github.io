@@ -24,11 +24,11 @@
     {
       "key": "2026-12-22-us-consumer-confidence",
       "date": "2026-12-22",
-      "time": "10:00am ET = 1:00am AEST Wed",
+      "time": "10:00am ET = 1:00am AEST Wed (released)",
       "ticker": "MACRO",
       "title": "US Conference Board consumer confidence (Dec)",
       "type": "macro",
-      "why": "Consumer read after Dec 9 Fed hike",
+      "why": "92.2 vs 102 expected; November revised to 102.4",
       "link": "https://www.conference-board.org/topics/consumer-confidence"
     },
     {
@@ -48,7 +48,7 @@
       "ticker": "MACRO",
       "title": "US PCE inflation (Nov)",
       "type": "macro",
-      "why": "Core seen +0.2% m/m, 3.2% y/y; feeds January hike odds",
+      "why": "Core seen +0.2% m/m, 3.2% y/y; headline flat m/m. Feeds January hike odds",
       "link": "https://www.bea.gov/news/schedule"
     },
     {
@@ -62,14 +62,24 @@
       "link": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
     },
     {
+      "key": "2026-12-23-boj-minutes",
+      "date": "2026-12-23",
+      "time": "8:50am Tokyo = 9:50am AEST",
+      "ticker": "MACRO",
+      "title": "BoJ minutes from Oct 29-30 meeting",
+      "type": "central_bank",
+      "why": "Older meeting; the Dec 28 summary matters more",
+      "link": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
       "key": "2026-12-23-us-new-home-sales",
       "date": "2026-12-23",
       "time": "10:00am ET = 1:00am AEST Thu",
       "ticker": "RKT",
       "title": "US new home sales (Nov)",
       "type": "macro",
-      "why": "Housing demand; read for RKT and LDI",
-      "link": "https://macrobullseye.com/calendar/2026/12/"
+      "why": "Fall of almost 6% expected after +14.2%; read for RKT and LDI",
+      "link": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
     },
     {
       "key": "2026-12-24-us-early-close",
@@ -100,6 +110,36 @@
       "type": "other",
       "why": "No trading; ASX also shut Mon Dec 28",
       "link": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
+    },
+    {
+      "key": "2026-12-25-tokyo-cpi",
+      "date": "2026-12-25",
+      "time": "Morning Tokyo, time TBC",
+      "ticker": "MACRO",
+      "title": "Tokyo CPI (Dec)",
+      "type": "macro",
+      "why": "Early read on Japan inflation before the BoJ's January meeting",
+      "link": "https://www.stat.go.jp/english/data/cpi/1582.htm"
+    },
+    {
+      "key": "2026-12-27-china-industrial-profits",
+      "date": "2026-12-27",
+      "time": "9:30am Beijing = 11:30am AEST",
+      "ticker": "MACRO",
+      "title": "China industrial profits (Nov)",
+      "type": "macro",
+      "why": "Health of Chinese manufacturers",
+      "link": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+    },
+    {
+      "key": "2026-12-28-boj-summary-of-opinions",
+      "date": "2026-12-28",
+      "time": "8:50am Tokyo = 9:50am AEST",
+      "ticker": "MACRO",
+      "title": "BoJ summary of opinions, Dec 17-18 meeting",
+      "type": "central_bank",
+      "why": "Clues on the next rate move; yen is near 162 per dollar",
+      "link": "https://www.boj.or.jp/en/about/calendar/index.htm"
     },
     {
       "key": "2026-12-30-fomc-minutes",
@@ -156,10 +196,10 @@
       "date": "2027-01-03",
       "time": "Noon ET Sun = 3:00am AEST Mon",
       "ticker": "ASML",
-      "title": "Congress ends: chip export bill signed or likely dead",
+      "title": "Congress ends: chip export bill could lapse if unsigned",
       "type": "other",
-      "why": "Trump has 10 days from receipt, Sundays excluded; receipt date not confirmed",
-      "link": "https://mishtalk.com/economics/house-votes-331-0-to-restrict-chip-exports-will-trump-sign-or-veto/"
+      "why": "Trump has 10 days from receipt, Sundays excluded. Received Dec 22: due Jan 2. Later: it may die unsigned, though that is disputed",
+      "link": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
     },
     {
       "key": "2027-01-05-amd-ces",
@@ -202,6 +242,26 @@
       "link": "https://www.nvidia.com/en-us/events/ces/"
     },
     {
+      "key": "2027-01-06-au-cpi",
+      "date": "2027-01-06",
+      "time": "11:30am Canberra = 10:30am AEST",
+      "ticker": "MACRO",
+      "title": "Australia CPI (Nov)",
+      "type": "macro",
+      "why": "Inflation read before the RBA's Feb 8-9 meeting",
+      "link": "https://www.abs.gov.au/release-calendar/future-releases/202701"
+    },
+    {
+      "key": "2027-01-06-lenovo-ces-keynote",
+      "date": "2027-01-06",
+      "time": "5:00pm PT = 11:00am AEST Thu",
+      "ticker": "NVDA",
+      "title": "CES: Lenovo Tech World keynote, Nvidia taking part",
+      "type": "product",
+      "why": "Only keynote on Nvidia's CES page; Nvidia's Nick Parker is listed, not Huang",
+      "link": "https://www.ces.tech/attend/keynotes/"
+    },
+    {
       "key": "2027-01-07-ism-services",
       "date": "2027-01-07",
       "time": "10:00am ET = 1:00am AEST Fri",
@@ -238,8 +298,8 @@
       "ticker": "MACRO",
       "title": "US-China trade truce due to expire",
       "type": "other",
-      "why": "Both sides say it will be extended; China could use it to answer the chip bill",
-      "link": "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/"
+      "why": "China says both sides will work on extending it; its rare earth pause ends the same day",
+      "link": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/"
     },
     {
       "key": "2027-01-13-us-cpi",
@@ -249,6 +309,16 @@
       "title": "US CPI (Dec)",
       "type": "macro",
       "why": "Last CPI before the Jan 27 Fed decision",
+      "link": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    },
+    {
+      "key": "2027-01-14-us-ppi",
+      "date": "2027-01-14",
+      "time": "8:30am ET = 11:30pm AEST Thu",
+      "ticker": "MACRO",
+      "title": "US producer prices (Dec)",
+      "type": "macro",
+      "why": "Feeds the Fed's preferred inflation gauge",
       "link": "https://www.bls.gov/schedule/2027/01_sched.htm"
     }
   ]
