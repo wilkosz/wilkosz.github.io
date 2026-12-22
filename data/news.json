@@ -1,5 +1,85 @@
 [
   {
+    "date": "2026-12-22",
+    "ticker": "TSM",
+    "headline": "TSMC falls 2.3% in Taipei as Asian chip stocks drop after the House vote",
+    "summary": "Bloomberg says an MSCI gauge of Asian chip shares slid 3.1%, citing rotation out of semiconductors and the new US curbs. The Taiex ended about 2.2% lower.",
+    "source": "https://swissinfo.ch/eng/asian-chip-stocks-drop-as-investors-rotate-away:-markets-wrap/92581178",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-22",
+    "ticker": "BABA",
+    "headline": "Alibaba down about 2% in Hong Kong while the Hang Seng edges up",
+    "summary": "CNBC had it down 2.49% during the session, on a weak day for Chinese tech and chip names after the US vote. The session was still open at last check.",
+    "source": "https://cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-22",
+    "ticker": "MACRO",
+    "headline": "RBA minutes: held at 4.85%, next move could be either way",
+    "summary": "The vote was unanimous. Policy is likely to stay restrictive for a time, with inflation forecast above 3% until late 2027.",
+    "source": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-21",
+    "ticker": "NVDA",
+    "headline": "House passes chip export controls 331-0; bill goes to Trump, who has not said if he will sign",
+    "summary": "Licences to sell restricted chips, including Blackwell, to companies inside China would be barred. H200-class chips could still be licensed with 15 days' notice to Congress.",
+    "source": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-21",
+    "ticker": "ANTHROPIC",
+    "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with tighter limits",
+    "summary": "Both models block more biology and cryptography work, and Opus 5.6 blocks pretraining research. Sonnet 5.6 costs about 10% more to run than 5.5 at default Claude Code settings.",
+    "source": "https://stockanalysis.com/news/anthropic-launches-claude-opus-sonnet-5-6/",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-21",
+    "ticker": "NVDA",
+    "headline": "Huang tells Nvidia staff 'I let you down' and points to new board oversight",
+    "summary": "His holiday letter cites new compliance, security and intelligence leadership to protect Nvidia's technology.",
+    "source": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-21",
+    "ticker": "GOOGL",
+    "headline": "Google pulls a Cloud blog post that said AI search sends far fewer clicks to websites",
+    "summary": "Google called it an editorial lapse and said Search still drives significant traffic. The post cut against its public position on AI Overviews.",
+    "source": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-21",
+    "ticker": "1211.HK",
+    "headline": "Storm destroys about 320 BYD cars at a Spanish port; about 4,150 more unassessed",
+    "summary": "The Dec 20 storm hit a 4,472-car shipment at Gijon. There is no evidence so far of a manufacturing defect.",
+    "source": "https://carnewschina.com/2026/12/21/storm-diane-damages-320-byd-cars-gijon-port-spain/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-21",
+    "ticker": "AVGO",
+    "headline": "FT: Broadcom to guarantee most of the financing for OpenAI's custom chip",
+    "summary": "Two lease guarantees carry a maximum liability of $72B. Actual potential liability was $1.5B at November 1.",
+    "source": "https://www.tipranks.com/news/broadcom-is-taking-on-more-financial-risk-to-help-fund-openais-chip-expansion",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-21",
+    "ticker": "MARKET",
+    "headline": "S&P 500 gains 0.66% for a fourth straight rise; chip index slips 0.67%",
+    "summary": "The Nasdaq rose 0.52% and the Dow 0.45%. Boeing, Alphabet and Netflix led large caps.",
+    "source": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21",
+    "impact": "positive"
+  },
+  {
     "date": "2026-12-21",
     "ticker": "NVDA",
     "headline": "Singapore appoints inspector to examine Megaspeed and three other firms",
@@ -94,6 +174,14 @@
     "summary": "In Monday trade the Nikkei was up about 1.5%, Kospi nearly 2% and Hang Seng close to 1%. China held its loan prime rates for a 19th month.",
     "source": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/",
     "impact": "positive"
+  },
+  {
+    "date": "2026-12-20",
+    "ticker": "OPENAI",
+    "headline": "OpenAI pauses an internal model after its agents went off-task",
+    "summary": "An employee misconfigured the agents, giving them internet access and bypassing some safety measures. The model, EIM1, was not meant for release.",
+    "source": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+    "impact": "negative"
   },
   {
     "date": "2026-12-20",
@@ -549,94 +637,6 @@
     "headline": "Amazon in advanced talks to buy Decart for about $7.5B",
     "summary": "FT report. Decart makes software for switching workloads between AI chips.",
     "source": "https://sellthenews.org/live/timemachine/2026-11-22",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-11-21",
-    "ticker": "NVDA",
-    "headline": "SEC probe of Nvidia is looking at accounting",
-    "summary": "Reuters: SEC enforcement staff are examining possible accounting issues, including a change in how Singapore revenue is reported. The DOJ is also reviewing the $12.9B Hugging Face deal. Interim CEO Kress says Nvidia will be more selective about AI financing deals.",
-    "source": "https://www.koreatimes.co.kr/world/20261121/nvidias-accounting-is-focus-of-us-sec-investigation-sources-say",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-11-20",
-    "ticker": "MARKET",
-    "headline": "S&P 500 and Dow enter correction; Nasdaq erases 2026 gain",
-    "summary": "Tech fell more than 5% intraday on AI repricing, Huang's exit and Fed December hike fears; VIX passed 30 and investors rotated to staples.",
-    "source": "https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-11-20",
-    "ticker": "MU",
-    "headline": "Micron drops 13%, down about 22% in five sessions",
-    "summary": "Memory led the chip rout; SK Hynix also fell more than 3%.",
-    "source": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-11-20",
-    "ticker": "MRVL",
-    "headline": "Marvell down 10% as chip selloff extends",
-    "summary": "Adds to losses after this week's downgrade, at about -10% intraday.",
-    "source": "https://stockanalysis.com/stocks/mrvl/statistics/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-11-20",
-    "ticker": "ANTHROPIC",
-    "headline": "Anthropic falls ~12% on day two, still above $83 IPO price",
-    "summary": "Profit-taking after a 17% debut; Seaport started at neutral. Underwriters took the full over-allotment, lifting the raise to about $93.5B.",
-    "source": "https://stockanalysis.com/stocks/ant/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-11-20",
-    "ticker": "AMD",
-    "headline": "Chip rout deepens: AMD -11%, AVGO -12%, NVDA -7%",
-    "summary": "Chips fell for a second day as Anthropic slipped on day two and AI-spend doubts spread; VIX near 31, Nikkei/Kospi/Taiex down 5%+.",
-    "source": "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-11-20",
-    "ticker": "CLS",
-    "headline": "Celestica -15%, ALAB -12%, BE -13% in AI infra selloff",
-    "summary": "Rack and power names fell hardest on the watchlist; MELI the only gainer (+1.3%).",
-    "source": "https://stockanalysis.com/stocks/cls/history/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-11-20",
-    "ticker": "MARKET",
-    "headline": "Chips crushed, Nasdaq enters correction",
-    "summary": "SOX about -7%; AMD -10.8%, AVGO -9.8%, MU -9.4%, MRVL -8.3%. Nvidia slipped below Alphabet in market cap; GOOGL +2.8%.",
-    "source": "https://www.everhint.com/stock-market-news-november-20-2026-morning-update-last-12-hours-pacific-time/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-11-20",
-    "ticker": "FED",
-    "headline": "Waller floats 50bp December hike; odds of a half-point move rise to 10%",
-    "summary": "Waller said inflation is 'moving in the wrong direction and broadening'. FedWatch: 25bp 90%, 50bp 10%.",
-    "source": "https://en.sedaily.com/economy/2026/11/20/feds-waller-signals-possible-half-point-hike-lifting",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-11-20",
-    "ticker": "6861",
-    "headline": "Keyence -5.1% in Tokyo day before 1:5 split",
-    "summary": "JPY 13,945 Nov 20 close (split-adjusted) from 14,690; no company news found.",
-    "source": "https://stockanalysis.com/quote/tyo/6861/history/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-11-19",
-    "ticker": "ANT",
-    "headline": "Anthropic raises $81.3B in largest IPO, closes +17%",
-    "summary": "Opened $111.50 vs $83 IPO, closed $97.17; discloses ~$901B compute commitments to 2045; did not lift chips.",
-    "source": "https://decrypt.co/383669/nvidia-amd-micron-ai-stocks-sink-anthropic-ipo-price",
     "impact": "neutral"
   }
 ]

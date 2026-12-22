@@ -1,141 +1,141 @@
 {
-  "as_of": "2026-12-21T18:10",
-  "market_summary": "US stocks edged higher in Monday's session: the S&P 500 was up about 0.6% and the Nasdaq about 0.4% around midday. Big tech led, but chip stocks fell about 2% ahead of a House vote on China export curbs, due from 7am AEST Tuesday. It needs two-thirds. The 10-year yield is back above 5% and markets price about 83% odds of a January Fed hike. PCE inflation on Wednesday night AEST is the next big test. AI power demand still looks strong, while DRAM spot prices keep falling.",
+  "as_of": "2026-12-22T06:13",
+  "market_summary": "US stocks rose for a fourth day on Monday: the S&P 500 gained 0.66% and the Nasdaq 0.52%, while the chip index fell 0.67%. The House then passed the China chip curbs 331-0, and Trump has not said if he will sign. Asian chip stocks fell on Tuesday, with TSMC down 2.3% and the Kospi down about 2%. The US 10-year yield is holding near 5.01% and markets price about 83% odds of a January Fed hike. The next big test is PCE inflation, Wednesday 11:30pm AEST.",
   "takes": {
     "AMZN": {
       "take": "hold",
-      "reason": "Up 1.5% today. Signed a 20-year deal for nearly 1,900 MW of Vistra nuclear power. Forward PE about 27.",
-      "price_usd": 268.38,
-      "updated": "2026-12-21",
-      "pe_forward": 27.1,
+      "reason": "Up 2.0% Monday after its 20-year Vistra nuclear power deal. No newer company news. Forward PE about 27.",
+      "price_usd": 269.62,
+      "updated": "2026-12-22",
+      "pe_forward": 27.24,
       "source": "https://stockanalysis.com/stocks/amzn/statistics/"
     },
     "AXOS": {
       "take": "hold",
-      "reason": "Down 0.8% today with no new company news. Forward PE near 8 stays cheap for a growing bank.",
-      "price_usd": 80.19,
-      "updated": "2026-12-21",
-      "pe_forward": 7.95,
+      "reason": "Down 1.6% Monday with no company news. Forward PE near 8 stays cheap for a growing bank.",
+      "price_usd": 79.56,
+      "updated": "2026-12-22",
+      "pe_forward": 7.9,
       "source": "https://stockanalysis.com/stocks/ax/statistics/"
     },
     "BABA": {
       "take": "hold",
-      "reason": "Up 1.9% today despite a chip bill that would tighten its access to US AI chips. Forward PE under 10.",
-      "price_usd": 85.19,
-      "updated": "2026-12-21",
-      "pe_forward": 9.94,
+      "reason": "Up 1.3% in New York Monday, then down about 2% in Hong Kong Tuesday after the US chip vote. Forward PE about 10.",
+      "price_usd": 84.72,
+      "updated": "2026-12-22",
+      "pe_forward": 10.07,
       "source": "https://stockanalysis.com/stocks/baba/statistics/"
     },
     "ENPH": {
       "take": "watch",
-      "reason": "Down 1.2% today; no company news. Residential solar demand still soft. Forward PE near 21.",
-      "price_usd": 21.69,
-      "updated": "2026-12-21",
-      "pe_forward": 20.56,
+      "reason": "Down 0.4% Monday; no company news. Residential solar demand still soft. Forward PE near 21.",
+      "price_usd": 21.87,
+      "updated": "2026-12-22",
+      "pe_forward": 20.78,
       "source": "https://stockanalysis.com/stocks/enph/statistics/"
     },
     "FIGR": {
       "take": "hold",
-      "reason": "Up 1.7% today. New CFO from Pagaya starts January 1; Q4 guidance reaffirmed. Forward PE near 18.",
-      "price_usd": 27.0,
-      "updated": "2026-12-21",
-      "pe_forward": 17.75,
+      "reason": "Down 1.8% Monday, reversing an early gain. No news beyond the new CFO; Q4 guidance was reaffirmed. Forward PE near 17.",
+      "price_usd": 26.06,
+      "updated": "2026-12-22",
+      "pe_forward": 17.27,
       "source": "https://stockanalysis.com/stocks/figr/statistics/"
     },
     "GOOGL": {
       "take": "hold",
-      "reason": "Up 2.7% today on good early reviews of the Gemini Helium model. Forward PE about 21, still below Amazon and Meta.",
-      "price_usd": 290.24,
-      "updated": "2026-12-21",
+      "reason": "Up 2.7% Monday on good early reviews of Gemini Helium. Forward PE about 21, still below Amazon and Meta.",
+      "price_usd": 290.16,
+      "updated": "2026-12-22",
       "pe_forward": 21.05,
       "source": "https://stockanalysis.com/stocks/googl/statistics/"
     },
     "LDI": {
       "take": "watch",
-      "reason": "Flat today, no news. Still under the NYSE minimum price with no earnings. Speculative position only.",
-      "price_usd": 0.3451,
-      "updated": "2026-12-21",
+      "reason": "Down 5.6% Monday with no news found. Still under the NYSE minimum price with no earnings. Speculative position only.",
+      "price_usd": 0.3265,
+      "updated": "2026-12-22",
       "source": "https://stockanalysis.com/stocks/ldi/statistics/"
     },
     "META": {
       "take": "hold",
-      "reason": "Up 1.7% today with large tech; no material company news. Forward PE about 22.",
-      "price_usd": 724.21,
-      "updated": "2026-12-21",
-      "pe_forward": 22.29,
+      "reason": "Up 1.4% Monday with large tech; no material company news. Forward PE about 22.",
+      "price_usd": 722.49,
+      "updated": "2026-12-22",
+      "pe_forward": 22.23,
       "source": "https://stockanalysis.com/stocks/meta/statistics/"
     },
     "MRVL": {
       "take": "hold",
-      "reason": "Down 1.8% today as chip stocks fell before the House export vote. Forward PE about 23.",
-      "price_usd": 172.08,
-      "updated": "2026-12-21",
-      "pe_forward": 22.87,
+      "reason": "Down 0.2% Monday, recovering most of an early fall. No company news. Forward PE about 23.",
+      "price_usd": 174.9,
+      "updated": "2026-12-22",
+      "pe_forward": 23.25,
       "source": "https://stockanalysis.com/stocks/mrvl/statistics/"
     },
     "MU": {
       "take": "hold",
-      "reason": "Down 1.3% today, extending Friday's 6.2% post-earnings fall as memory stocks stay weak. Forward PE about 4 on peak earnings.",
-      "price_usd": 795.72,
-      "updated": "2026-12-21",
-      "pe_forward": 4.14,
+      "reason": "Down 0.8% Monday, after Friday's 6.2% post-earnings fall. DRAM spot prices slipped again Tuesday. Forward PE about 4 on peak earnings.",
+      "price_usd": 800.0,
+      "updated": "2026-12-22",
+      "pe_forward": 4.16,
       "source": "https://stockanalysis.com/stocks/mu/statistics/"
     },
     "NFLX": {
       "take": "hold",
-      "reason": "Up 1.8% today, no new company news. Forward PE about 17.5.",
-      "price_usd": 62.64,
-      "updated": "2026-12-21",
-      "pe_forward": 17.5,
+      "reason": "Up 2.5% Monday with no clear catalyst. Q4 results are due January 21. Forward PE about 18.",
+      "price_usd": 63.07,
+      "updated": "2026-12-22",
+      "pe_forward": 17.62,
       "source": "https://stockanalysis.com/stocks/nflx/statistics/"
     },
     "NVDA": {
       "take": "hold",
-      "reason": "Up 0.6% today despite the pending House vote, a formal Singapore inspection of Megaspeed and a WSJ compliance report. Forward PE under 10.",
-      "price_usd": 142.13,
-      "updated": "2026-12-21",
-      "pe_forward": 9.86,
+      "reason": "Up 0.2% Monday. Congress has passed a ban on selling its top chips to China; Trump has not said if he will sign. Forward PE under 10.",
+      "price_usd": 141.44,
+      "updated": "2026-12-22",
+      "pe_forward": 9.81,
       "source": "https://stockanalysis.com/stocks/nvda/statistics/"
     },
     "RKT": {
       "take": "hold",
-      "reason": "Up 1.4% today, no material news. Forward PE about 28, tied to mortgage rates.",
-      "price_usd": 15.81,
-      "updated": "2026-12-21",
-      "pe_forward": 27.53,
+      "reason": "Up 1.3% Monday, no material news. Forward PE about 27, tied to mortgage rates.",
+      "price_usd": 15.79,
+      "updated": "2026-12-22",
+      "pe_forward": 27.47,
       "source": "https://stockanalysis.com/stocks/rkt/statistics/"
     },
     "TSM": {
       "take": "hold",
-      "reason": "Up 0.3% today while the chip index fell about 2%. Forward PE about 17.",
-      "price_usd": 356.0,
-      "updated": "2026-12-21",
-      "pe_forward": 17.11,
+      "reason": "Up 0.8% in New York Monday, then down 2.3% in Taipei Tuesday as Asian chip stocks fell. Forward PE about 17.",
+      "price_usd": 358.04,
+      "updated": "2026-12-22",
+      "pe_forward": 17.25,
       "source": "https://stockanalysis.com/stocks/tsm/statistics/"
     },
     "STRIPE": {
       "take": "hold",
       "reason": "No new tender or round found. WSJ-reported talks above $200B (November) are not confirmed as closed.",
       "price_usd": null,
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "mark_multiple": 2.27,
       "source": "https://sg.finance.yahoo.com/news/stripe-could-reach-200-billion-150706370.html"
     },
     "OPENAI": {
       "take": "hold",
-      "reason": "No new round since November's $1.25T valuation. Launched Voyager, paid early access to unreleased models.",
+      "reason": "No new round since November's $1.25T valuation. Paused an internal model after misconfigured agents went off-task; it reported no harm outside the company.",
       "price_usd": null,
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "mark_multiple": 7.96,
       "source": "https://stockanalysis.com/news/openai-voyager-gpt-ada-select-partners/"
     }
   },
   "headlines": [
-    "House votes on China chip curbs from 7am AEST Tuesday, two-thirds needed. Chip stocks fell about 2% beforehand; Nvidia still rose 0.6%.",
-    "Alphabet is up 2.7% on good early reviews of Gemini Helium, the biggest gain among holdings.",
-    "Singapore appointed an inspector to examine Nvidia customer Megaspeed and three other firms.",
-    "Amazon signed a 20-year deal for nearly 1,900 MW of Vistra nuclear power; its shares are up 1.5%.",
-    "Anthropic is down about 7% on its first day in the Nasdaq-100. Cloudflare is up 4.8%.",
-    "US 10-year yield is back above 5%. Next: PCE inflation, Wed 11:30pm AEST. No take changes."
+    "The House passed the China chip curbs 331-0. The bill is with Trump, who has not said if he will sign.",
+    "Asian chip stocks fell Tuesday: TSMC lost 2.3% in Taipei and Alibaba was down about 2% in Hong Kong.",
+    "US stocks rose for a fourth day. Alphabet gained 2.7%, Netflix 2.5% and Amazon 2.0%; loanDepot fell 5.6%.",
+    "ASML cut to medium conviction, still a buy: the bill would largely shut its immersion tools out of China.",
+    "Anthropic closed down 4.2% on its Nasdaq-100 debut. Cloudflare rose 6.2% to a new high.",
+    "Next: US power auction results Wed 7am AEST, then PCE inflation Wed 11:30pm AEST. No holding take changes."
   ]
 }

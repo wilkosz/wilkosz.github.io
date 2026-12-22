@@ -1,25 +1,25 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "events": [
     {
-      "key": "2026-12-21-house-chip-vote",
-      "date": "2026-12-21",
-      "time": "Votes from 4pm ET Mon = 7am AEST Tue",
-      "ticker": "NVDA",
-      "title": "US House vote on chip export package",
+      "key": "2026-12-22-pjm-capacity-auction",
+      "date": "2026-12-22",
+      "time": "After 4:00pm ET = 7:00am AEST Wed",
+      "ticker": "GEV",
+      "title": "PJM 2029/30 power capacity auction results",
       "type": "other",
-      "why": "Needs two-thirds; hits NVDA, AMD and chip-tool makers",
-      "link": "https://thehill.com/newsletters/this-week-on-the-hill/6292446-house-scheduled-ai-chip-votes/"
+      "why": "Data-centre power squeeze; cap $337.83 per MW-day. Matters for GEV, BE",
+      "link": "https://www.chargeduppro.com/p/pjm-closes-its-auction-under-a-33783"
     },
     {
       "key": "2026-12-22-rba-minutes",
       "date": "2026-12-22",
-      "time": "10:30am AEST",
+      "time": "10:30am AEST (released)",
       "ticker": "MACRO",
       "title": "RBA December meeting minutes",
       "type": "central_bank",
-      "why": "Read on next RBA move with global yields near 5%",
-      "link": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/"
+      "why": "Held at 4.85%; could move either way in 2027",
+      "link": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
     },
     {
       "key": "2026-12-22-us-consumer-confidence",
@@ -29,7 +29,7 @@
       "title": "US Conference Board consumer confidence (Dec)",
       "type": "macro",
       "why": "Consumer read after Dec 9 Fed hike",
-      "link": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
+      "link": "https://www.conference-board.org/topics/consumer-confidence"
     },
     {
       "key": "2026-12-23-us-gdp",
@@ -62,6 +62,16 @@
       "link": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
     },
     {
+      "key": "2026-12-23-us-new-home-sales",
+      "date": "2026-12-23",
+      "time": "10:00am ET = 1:00am AEST Thu",
+      "ticker": "RKT",
+      "title": "US new home sales (Nov)",
+      "type": "macro",
+      "why": "Housing demand; read for RKT and LDI",
+      "link": "https://macrobullseye.com/calendar/2026/12/"
+    },
+    {
       "key": "2026-12-24-us-early-close",
       "date": "2026-12-24",
       "time": "1:00pm ET = 4:00am AEST Fri",
@@ -72,14 +82,24 @@
       "link": "https://www.nyse.com/markets/hours-calendars"
     },
     {
+      "key": "2026-12-24-asx-early-close",
+      "date": "2026-12-24",
+      "time": "2:10pm Sydney = 1:10pm AEST",
+      "ticker": "MACRO",
+      "title": "ASX closes early (Christmas Eve)",
+      "type": "other",
+      "why": "Shut Dec 25 and 28; reopens Tue Dec 29",
+      "link": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
+    },
+    {
       "key": "2026-12-25-holiday",
       "date": "2026-12-25",
       "time": "All day",
       "ticker": "MACRO",
       "title": "Christmas - US and ASX closed",
       "type": "other",
-      "why": "No trading; ASX also shut Dec 28 (Boxing Day observed)",
-      "link": "https://www.nyse.com/markets/hours-calendars"
+      "why": "No trading; ASX also shut Mon Dec 28",
+      "link": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
     },
     {
       "key": "2026-12-30-fomc-minutes",
@@ -89,7 +109,37 @@
       "title": "FOMC minutes from Dec 8-9 hike",
       "type": "central_bank",
       "why": "How many more hikes officials expect",
-      "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      "link": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "key": "2026-12-31-china-pmi",
+      "date": "2026-12-31",
+      "time": "9:30am Beijing = 11:30am AEST",
+      "ticker": "MACRO",
+      "title": "China official PMI (Dec)",
+      "type": "macro",
+      "why": "China factory demand; read for BABA, BYD",
+      "link": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+    },
+    {
+      "key": "2026-12-31-asx-early-close",
+      "date": "2026-12-31",
+      "time": "2:10pm Sydney = 1:10pm AEST",
+      "ticker": "MACRO",
+      "title": "ASX closes early (New Year's Eve)",
+      "type": "other",
+      "why": "Shut Jan 1; reopens Mon Jan 4",
+      "link": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
+    },
+    {
+      "key": "2027-01-01-byd-deliveries",
+      "date": "2027-01-01",
+      "time": "TBC (expected, not confirmed)",
+      "ticker": "BYD",
+      "title": "BYD December and full-year sales",
+      "type": "other",
+      "why": "Needs 480,522 in December to match 2025",
+      "link": "https://cnevpost.com/2026/12/01/byd-nev-sales-nov-2026/"
     },
     {
       "key": "2027-01-01-holiday",
@@ -100,6 +150,26 @@
       "type": "other",
       "why": "No trading",
       "link": "https://www.nyse.com/markets/hours-calendars"
+    },
+    {
+      "key": "2027-01-03-chip-bill-deadline",
+      "date": "2027-01-03",
+      "time": "Noon ET Sun = 3:00am AEST Mon",
+      "ticker": "ASML",
+      "title": "Congress ends: chip export bill signed or likely dead",
+      "type": "other",
+      "why": "Trump has 10 days from receipt, Sundays excluded; receipt date not confirmed",
+      "link": "https://mishtalk.com/economics/house-votes-331-0-to-restrict-chip-exports-will-trump-sign-or-veto/"
+    },
+    {
+      "key": "2027-01-05-amd-ces",
+      "date": "2027-01-05",
+      "time": "10:00am PT = 4:00am AEST Wed",
+      "ticker": "AMD",
+      "title": "AMD press conference at CES",
+      "type": "product",
+      "why": "Led by PC and graphics chief Jack Huynh",
+      "link": "https://www.amd.com/en/corporate/events/ces.html"
     },
     {
       "key": "2027-01-05-ism-manufacturing",
@@ -124,12 +194,12 @@
     {
       "key": "2027-01-05-nvda-ces",
       "date": "2027-01-05",
-      "time": "TBC",
+      "time": "Jan 5-9, no keynote time listed",
       "ticker": "NVDA",
-      "title": "Nvidia at CES: Jensen Huang keynote (reported, not confirmed)",
+      "title": "Nvidia at CES (no Huang keynote listed)",
       "type": "product",
-      "why": "Expected focus: open-source AI, robots, self-driving",
-      "link": "https://mbiz.heraldcorp.com/article/10970793"
+      "why": "Nvidia's page lists showcases and talks; a Huang keynote is only reported",
+      "link": "https://www.nvidia.com/en-us/events/ces/"
     },
     {
       "key": "2027-01-07-ism-services",
@@ -149,6 +219,36 @@
       "title": "US jobs report (Dec)",
       "type": "macro",
       "why": "Last big labour read before the Jan 27 Fed decision",
+      "link": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    },
+    {
+      "key": "2027-01-08-tsm-december-sales",
+      "date": "2027-01-08",
+      "time": "1:30pm Taipei = 3:30pm AEST",
+      "ticker": "TSM",
+      "title": "TSMC December sales",
+      "type": "earnings",
+      "why": "Completes the Q4 revenue picture",
+      "link": "https://investor.tsmc.com/english/financial-calendar"
+    },
+    {
+      "key": "2027-01-10-us-china-truce",
+      "date": "2027-01-10",
+      "time": "TBC",
+      "ticker": "MACRO",
+      "title": "US-China trade truce due to expire",
+      "type": "other",
+      "why": "Both sides say it will be extended; China could use it to answer the chip bill",
+      "link": "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/"
+    },
+    {
+      "key": "2027-01-13-us-cpi",
+      "date": "2027-01-13",
+      "time": "8:30am ET = 11:30pm AEST Wed",
+      "ticker": "MACRO",
+      "title": "US CPI (Dec)",
+      "type": "macro",
+      "why": "Last CPI before the Jan 27 Fed decision",
       "link": "https://www.bls.gov/schedule/2027/01_sched.htm"
     }
   ]
