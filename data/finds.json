@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-22T01:30",
-  "summary": "Holiday lull: Slattery has two agriculture lots and Grays three, none relevant. Private listings dominate. No new tractor inside 400km clears all four musts; the closest new lead is a 2021 NH TD5.100 with loader at Pickles Mittagong, opening 12 Jan.",
+  "as_of": "2026-12-22T12:36",
+  "summary": "Christmas lull at the auction houses: nothing suitable at Slattery or Grays, and most Pickles sales start in January. Private and dealer ads are where the choice is. One near-new loader tractor turned up at the top of the budget. No live find has sold or changed price since this morning.",
   "headlines": [
-    "Pickles: 2021 NH TD5.100 with loader, 2,086 hours, Mittagong (520km), auction opens 12 Jan.",
-    "New 2-bed, 1-bath steel portable house $19,500 at Harkness VIC, about 460km.",
-    "Polymaster 400 L diesel tank with pump $250, Eppalock VIC, 330km; needs hoses.",
-    "Sold: Napier 28-plate offset discs ($5,500). Sale pending: 2010 contractor container home ($15,000).",
-    "All other live finds re-checked: still listed, no price changes."
+    "New: 2024 Deutz-Fahr 4100E, 102hp, about 150 hours, loader, forks and slasher, $79,999 in Victoria. Town not stated.",
+    "New: International single-tyne ripper with pipe layer, $500, Wangaratta, 290km. Seller says it is a little stressed.",
+    "New: 24-plate offset disc, $5,000, Picola, 210km. Shedded for years, probably needs tyres.",
+    "Off the list but still for sale: Kubota M108S at Mildura ($60,000) and the Jarrett ripper at Bywong ($600).",
+    "No sales or price changes on the existing finds."
   ],
   "finds": [
     {
@@ -21,7 +21,7 @@
         "single tyne on 3PL frame (photo)",
         "surface rust",
         "no hp, shank size or depth stated",
-        "listed 3 days"
+        "listed 4 days"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1468928385353538/",
@@ -99,12 +99,38 @@
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1037189516096349/",
       "verdict": "decent",
-      "why": "Undamaged single tine for $250, listed today; ask for shank thickness.",
+      "why": "Undamaged single tine for $250, listed 21 Dec; ask for shank thickness.",
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
       "updated": "2026-12-22",
       "photo": "img/finds/fb-1037189516096349.jpg"
+    },
+    {
+      "key": "fb-2195826834341154",
+      "want": "deep-ripper",
+      "title": "International heavy-duty 3PL ripper with pipe layer",
+      "price_aud": 500,
+      "price_note": null,
+      "location": "Wangaratta, VIC",
+      "distance_km": 290,
+      "detail": [
+        "single tyne on a heavy gusseted frame (photo)",
+        "3-point linkage",
+        "pipe layer attachment",
+        "seller: very solid, but \"a little stressed\"",
+        "has been laying 1.5 to 2 inch poly",
+        "no hp, shank size or depth stated"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/2195826834341154/",
+      "verdict": "decent",
+      "why": "Heavy-looking frame, $100 cheaper and 90km closer than the Bywong Jarrett; check the frame for bends or cracks.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "photo": "img/finds/fb-2195826834341154.jpg"
     },
     {
       "key": "fb-1092320053284936",
@@ -120,7 +146,7 @@
         "adjustable, extra braces",
         "excellent condition per seller",
         "no hp or depth stated",
-        "listed 14 weeks"
+        "listed 15 weeks"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1092320053284936/",
@@ -131,30 +157,6 @@
       "first_seen": "2026-12-21",
       "updated": "2026-12-22",
       "photo": "img/finds/fb-1092320053284936.jpg"
-    },
-    {
-      "key": "fb-1376645941299287",
-      "want": "deep-ripper",
-      "title": "Jarrett single-tyne ripper with pipe layer, 3PL",
-      "price_aud": 600,
-      "location": "Bywong, NSW",
-      "distance_km": 380,
-      "detail": [
-        "Jarrett brand, part of an estate sale",
-        "single tyne on a tall gusseted A-frame (from photo)",
-        "pipe layer attachment per title",
-        "used, good",
-        "no hp, shank size or depth stated",
-        "listed 14 weeks ago, pick-up Bywong"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/1376645941299287/",
-      "verdict": "decent",
-      "why": "A proper single-tyne build from a known Australian maker at under half the new price, still $600; no hp rating and about 380 km away.",
-      "status": "live",
-      "first_seen": "2026-10-14",
-      "updated": "2026-12-22",
-      "photo": "img/finds/fb-1376645941299287.jpg"
     },
     {
       "key": "fb-1032322419300052",
@@ -318,7 +320,8 @@
       "why": "Cheap self-contained 400 L diesel tank with pump; budget for hoses and wiring.",
       "status": "live",
       "first_seen": "2026-12-22",
-      "updated": "2026-12-22"
+      "updated": "2026-12-22",
+      "photo": "img/finds/fb-4654417228126941.jpg"
     },
     {
       "key": "pickles-62515233",
@@ -389,6 +392,32 @@
       "updated": "2026-12-22",
       "photo": "img/finds/gumtree-1344159827.jpg",
       "photo_url": "https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/ff0aafda-8553-4816-9aa4-732e3743a256.jpg"
+    },
+    {
+      "key": "fb-1132205929441280",
+      "want": "offset-discs",
+      "title": "24-plate trailing offset disc, shedded",
+      "price_aud": 5000,
+      "price_note": null,
+      "location": "Picola, VIC",
+      "distance_km": 210,
+      "detail": [
+        "24 plates",
+        "stored in a shed for years",
+        "probably needs new tyres",
+        "seller might have a hydraulic cylinder for it",
+        "used, fair",
+        "width and maker not stated"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1132205929441280/",
+      "verdict": "decent",
+      "why": "Second-closest disc on the list, but it needs tyres and maybe a ram; the Echuca Shearer at $4,500 is the better-documented 24-plate.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "photo": "img/finds/fb-1132205929441280.jpg"
     },
     {
       "key": "fb-881842591013684",
@@ -711,7 +740,8 @@
       "why": "Meets bathroom and 2-room must at $19,500, but about 60km past the distance limit.",
       "status": "live",
       "first_seen": "2026-12-22",
-      "updated": "2026-12-22"
+      "updated": "2026-12-22",
+      "photo": "img/finds/fb-1988128075884740.jpg"
     },
     {
       "key": "m4u-1022254",
@@ -760,32 +790,6 @@
       "first_seen": "2026-11-24",
       "updated": "2026-12-18",
       "photo": "img/finds/fb-1888747405455848.jpg"
-    },
-    {
-      "key": "fb-1060714440107954",
-      "want": "tractor",
-      "title": "Kubota M108S 4WD cab tractor with loader, 2,832 hours",
-      "price_aud": 60000,
-      "price_note": null,
-      "location": "Mildura, VIC",
-      "distance_km": 400,
-      "detail": [
-        "2,832 hours",
-        "loader with forks and bucket",
-        "enclosed cab (photo)",
-        "hp and year not stated; model badge M108S",
-        "used, like new per seller",
-        "listed 13 weeks"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/1060714440107954/",
-      "verdict": "strong",
-      "why": "Kubota loader tractor under 3,000 hours at $60,000 and 13 weeks unsold, so there is room to talk; right at the 400km limit.",
-      "status": "live",
-      "ends": null,
-      "first_seen": "2026-12-21",
-      "updated": "2026-12-22",
-      "photo": "img/finds/fb-1060714440107954.jpg"
     },
     {
       "key": "fb-1027921470152750",
@@ -913,6 +917,33 @@
       "updated": "2026-12-22",
       "photo": "img/finds/rbauction-16312203.jpg",
       "photo_url": "https://cdn.ironpla.net/i/23579/540/b1c7b3be-ee44-3e96-b3ed-16cf0a7e540a-med.jpg"
+    },
+    {
+      "key": "fms-sse-ad-21148526",
+      "want": "tractor",
+      "title": "2024 Deutz-Fahr 4100E cab tractor with loader and 4-in-1 bucket, 151 hours",
+      "price_aud": 79999,
+      "price_note": "ad text says $80,000 inc GST; private seller",
+      "location": "Victoria (town not stated)",
+      "distance_km": null,
+      "detail": [
+        "151 hours in the listing, 146.4 in the ad text",
+        "102hp, 4WD, A/C cab",
+        "Solid 35-18 loader, Euro hitch, 4-in-1 bucket",
+        "pallet forks, hay forks and slasher included",
+        "rear wheel weights, water-filled tyres",
+        "town, service history and AdBlue not stated"
+      ],
+      "source": "Farmmachinerysales",
+      "url": "https://www.farmmachinerysales.com.au/items/details/2024-deutz-fahr-4100e/SSE-AD-21148526/",
+      "verdict": "strong",
+      "why": "Near-new 102hp cab tractor with loader, forks and slasher, right at the $80,000 ceiling; ask which town before anything else.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "photo": "img/finds/fms-sse-ad-21148526.jpg",
+      "photo_url": "https://farmmachinerysales.pxcrush.net/farmmachinerysales/farmmachinery/private/8bkqzudh90ift95kt83d4lusc.jpg"
     },
     {
       "key": "auctionsplus-case-jx100-jindera",
