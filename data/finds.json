@@ -1,13 +1,12 @@
 {
-  "as_of": "2026-12-28T00:33",
-  "summary": "Four new finds: a Kioti cab loader tractor, a 2-bedroom park cabin at auction, a 600 L fuel cart and an $80 ripper. The Echuca Shearer discs dropped $500 to $4,000. The Eppalock diesel tank sold and the Talgarno ripper is pending. The other 27 listings are still up at the same prices.",
+  "as_of": "2026-12-28T12:39",
+  "summary": "Quiet day. All 30 live finds were re-opened: one sold, the other 29 are unchanged in price. Two additions: a 12m building with bathroom at Cheshunt South for $12,500 and a 400 L diesel tank at Lalbert for $700 + GST. Nothing new beat the current tractors, discs or rippers.",
   "headlines": [
-    "Price cut: Shearer 24-plate offset discs, 2.4m, Echuca, $4,500 to $4,000 ONO, 290km.",
-    "New: 2023 Kioti PX1052, cab, loader and 4-in-1, 1,390 hours, one owner, $71,000 inc GST ONO, Swan Hill, about 350km.",
-    "New: 2-bedroom Springvale park cabin at Slattery, bid $101, closes 10 Jan. About 470km, so past the limit; transport is the real cost.",
-    "New: 600 L fuel cart with pump and counter, $2,200, Tatura, about 210km.",
-    "New: single-tine ripper, $80, Baddaginnie, about 330km.",
-    "Sold: Eppalock 400 L tank, $250. Pending: Talgarno ripper, $100, now off the list."
+    "New: 12m x 3m building, 2 rooms and bathroom, $12,500 (was $30,000), Cheshunt South, about 350km. Needs renovating.",
+    "Sold: the 600 L fuel cart at Tatura, $2,200.",
+    "New: Silvan 400 L diesel tank, $700 + GST, Lalbert, about 350km. The Warburn 1,000 L trailer is still better value at 30km.",
+    "Tractors, discs and rippers: no price changes and nothing better found.",
+    "Dropped the Springvale park cabin: 470km away and outranked. It is still for sale, bid $101, closing 10 Jan."
   ],
   "finds": [
     {
@@ -315,6 +314,32 @@
       "ends": null
     },
     {
+      "key": "farmtender-133946",
+      "want": "diesel-storage",
+      "title": "Silvan 400 L diesel transfer tank",
+      "price_aud": 700,
+      "price_note": "$700 + GST ($770 inc)",
+      "location": "Lalbert, VIC",
+      "distance_km": 350,
+      "detail": [
+        "400 L poly tank",
+        "hose and nozzle visible in the photo",
+        "pump type and working order not stated",
+        "condition: used, seller says good",
+        "listed 13 Oct 2026"
+      ],
+      "source": "Farm Tender",
+      "url": "https://www.farmtender.com.au/listing/machinery-equipment/fuel-tanks-trailers/silvan-400-litre-diesel-transfer-tank",
+      "verdict": "decent",
+      "why": "Portable poly tank for the back of a ute, but the Warburn 1,000 L trailer is the same price and 30km away.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-28",
+      "updated": "2026-12-28",
+      "photo": "img/finds/farmtender-133946.jpg",
+      "photo_url": "https://media.farmtender.com.au/listings/6ace01b776502/large/d1c1909a2c7b93ad310a18d6e3cb919e.jpg"
+    },
+    {
       "key": "fb-2263123111302406",
       "want": "diesel-storage",
       "title": "600 L fuel cart with pump and counter",
@@ -332,8 +357,8 @@
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/2263123111302406/",
       "verdict": "decent",
-      "why": "Ready to use with pump and counter, but three times the price of the Warburn 1,000 L trailer.",
-      "status": "live",
+      "why": "Shown out of stock on Facebook 28 Dec; $2,200 for a 600 L cart with pump and counter is a useful price guide.",
+      "status": "sold",
       "ends": null,
       "first_seen": "2026-12-28",
       "updated": "2026-12-28",
@@ -596,6 +621,32 @@
       "ends": null
     },
     {
+      "key": "fb-1455605906537369",
+      "want": "portable-home",
+      "title": "12m x 3m site building, 2 rooms, bathroom, laundry",
+      "price_aud": 12500,
+      "price_note": "was $30,000",
+      "location": "Cheshunt South, VIC",
+      "distance_km": 350,
+      "detail": [
+        "12m x 3m",
+        "2 rooms with central bathroom, laundry and toilet",
+        "new trim deck roof",
+        "seller calls it an easy renovator; toilet looks dirty in the photo",
+        "condition: used, good",
+        "no kitchen mentioned, transport not included in the ad"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1455605906537369/",
+      "verdict": "decent",
+      "why": "Cheapest building on the list with 2 rooms and a bathroom, down $17,500; it needs work and a 12m load moved about 350km.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-28",
+      "updated": "2026-12-28",
+      "photo": "img/finds/fb-1455605906537369.jpg"
+    },
+    {
       "key": "fb-1087970224119007",
       "want": "portable-home",
       "title": "3-bedroom furnished cabin with bathroom, buyer to remove",
@@ -609,7 +660,7 @@
         "flyover roof 3 years old",
         "instant gas hot water",
         "size and how it moves not stated",
-        "buyer removes; listed 11 weeks"
+        "buyer removes; listed 12 weeks"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1087970224119007/",
@@ -645,33 +696,6 @@
       "updated": "2026-12-28",
       "photo": "img/finds/fb-1416522520374898.jpg",
       "ends": null
-    },
-    {
-      "key": "slattery-154416",
-      "want": "portable-home",
-      "title": "2-bedroom park cabin with annex and ensuite (Cabin 77)",
-      "price_aud": 101,
-      "price_note": "current bid, 1 bid; buyer premium $75 under $300, 25% inc GST to $9,999, 16.5% inc GST from $10,000",
-      "location": "Springvale, VIC",
-      "distance_km": 470,
-      "detail": [
-        "2 bedrooms, bathroom, kitchen",
-        "gas oven and cooktop",
-        "5.5 x 7.67 m external",
-        "condition: fair, cladding peeling along the base",
-        "pickup only, must be gone by 22 Jan 2027",
-        "inspection from 24 Dec",
-        "at least 7 other cabins from the same park in the sale"
-      ],
-      "source": "Slattery",
-      "url": "https://slatteryauctions.com.au/assets/154416",
-      "verdict": "stretch",
-      "why": "Two bedrooms and a bathroom with bidding at $101, but about 70km past the limit; get a transport quote before bidding.",
-      "status": "live",
-      "ends": "2027-01-10",
-      "first_seen": "2026-12-28",
-      "updated": "2026-12-28",
-      "photo": "img/finds/slattery-154416.jpg"
     },
     {
       "key": "fb-4498847773713057",
