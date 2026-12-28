@@ -1,141 +1,141 @@
 {
-  "as_of": "2026-12-28T06:17",
-  "market_summary": "US stocks rose for a second week: by Thursday's early close the S&P 500 was up 1.8% and the Nasdaq 1.2%, but the chip index fell 4.4% on the China export bill. On Monday Asian chip stocks fell after Trump said he would let the bill become law, and around 4pm AEST Nasdaq 100 futures were down 0.8% and S&P 500 futures 0.4%. November core PCE inflation rose to 3.4% a year, and futures put a January Fed hike at about 85%. The US 10-year yield is 5.03%, US oil is near $81 and the dollar buys about 162 yen. Next up: Fed minutes, Thursday 5am AEST.",
+  "as_of": "2026-12-28T18:25",
+  "market_summary": "US stocks were lower at 4:12am AEST Tuesday (1:12pm in New York): the S&P 500 was down 0.4%, and the Nasdaq and the chip index 0.7% each. Three things weighed: the China chip bill heading into law, a US strike on Havana, and the Pentagon taking Chinese memory maker CXMT off its military list, which hit Micron and SK Hynix. The US goods trade deficit hit a record $162.7B in November, driven partly by AI equipment imports. The 10-year yield is 5.04%, US oil is down 1.5% to about $80, the dollar buys 162.7 yen, and a January Fed hike is about 85-88% priced in. Next up: Fed minutes, Thursday 5am AEST.",
   "takes": {
     "AMZN": {
       "take": "hold",
-      "reason": "Up 1.1% since Tuesday midday (US), and 3.7% last week. The FT says talks to let Meta and OpenAI shopping agents onto Amazon are moving slowly; forward PE about 28.",
-      "price_usd": 274.21,
+      "reason": "Down 0.1% since Thursday's close. The FT says its satellite network is falling further behind Starlink, with about half of 2026's planned launches done. Next results February 4.",
+      "price_usd": 273.84,
       "updated": "2026-12-28",
-      "pe_forward": 27.7,
-      "source": "https://stockanalysis.com/news/amazon-talks-meta-openai-ai-shopping-agents/"
+      "pe_forward": 27.66,
+      "source": "https://www.tipranks.com/news/elon-musks-spacex-spcx-widens-its-lead-over-amazon-amzn-as-rocket-delays-bite"
     },
     "AXOS": {
       "take": "hold",
-      "reason": "Up 2.8% since Tuesday midday (US), flat for the week. Next results are January 28 after the US close; forward PE about 8.",
-      "price_usd": 80.82,
+      "reason": "Flat since Thursday's close, with no new company news. Next results are January 28 after the US close; forward PE about 8.",
+      "price_usd": 80.79,
       "updated": "2026-12-28",
-      "pe_forward": 8.03,
-      "source": "https://stockanalysis.com/news/pr/376644-axos-financial-inc-to-announce-second-quarter-fiscal-2027-results-on-january-28-2027/"
+      "pe_forward": 8.02,
+      "source": "https://stockanalysis.com/stocks/ax/statistics/"
     },
     "BABA": {
       "take": "hold",
-      "reason": "Up 1.5% in New York since Tuesday midday (US), but down about 2% in Hong Kong at midday Monday. The chip law also targets China's remote use of advanced AI chips; forward PE about 10.",
-      "price_usd": 85.29,
+      "reason": "Down 2.3% in New York since Thursday's close, after closing down 3.1% in Hong Kong as the US chip bill nears law. Forward PE about 10.",
+      "price_usd": 83.35,
       "updated": "2026-12-28",
       "pe_forward": 10.09,
-      "source": "https://longbridge.com/en/news/309840976"
+      "source": "https://longbridge.com/en/news/309861212"
     },
     "ENPH": {
       "take": "watch",
-      "reason": "Up 2.4% since Tuesday midday (US) with no new company news found. Forward PE about 21.",
-      "price_usd": 21.76,
+      "reason": "Down 0.2% since Thursday's close, with no new company news. Next results are February 2 after the US close; forward PE about 21.",
+      "price_usd": 21.71,
       "updated": "2026-12-28",
-      "pe_forward": 20.67,
+      "pe_forward": 20.64,
       "source": "https://stockanalysis.com/stocks/enph/statistics/"
     },
     "FIGR": {
       "take": "hold",
-      "reason": "Up 8.9% since Tuesday midday (US), the biggest gain among the holdings, but only 1.3% for the week. No company news found to explain it; forward PE about 18.",
-      "price_usd": 26.9,
+      "reason": "Down 2.7% since Thursday's close, giving back part of last week's late jump. No company news found; forward PE about 17.",
+      "price_usd": 26.18,
       "updated": "2026-12-28",
-      "pe_forward": 17.83,
+      "pe_forward": 17.35,
       "source": "https://stockanalysis.com/stocks/figr/statistics/"
     },
     "GOOGL": {
       "take": "hold",
-      "reason": "Up 1.7% since Tuesday midday (US), and 3.7% last week. California staff proposed a small $2.5M Waymo penalty; forward PE about 21.",
-      "price_usd": 292.91,
+      "reason": "Down 1.0% since Thursday's close in a weaker market, with no material company news. Forward PE about 21.",
+      "price_usd": 289.86,
       "updated": "2026-12-28",
-      "pe_forward": 21.25,
-      "source": "https://stockanalysis.com/news/waymo-california-penalty-unaccompanied-minors/"
+      "pe_forward": 21.03,
+      "source": "https://stockanalysis.com/stocks/googl/statistics/"
     },
     "LDI": {
       "take": "watch",
-      "reason": "Down 1.8% since Tuesday midday (US). Still listed on the NYSE but far below its $1 minimum, with about eight weeks left of the six-month window; speculative only.",
-      "price_usd": 0.3397,
+      "reason": "Down 1.8% since Thursday's close, with no new company news. Still far below the NYSE's $1 minimum, with about eight weeks left to fix it; speculative only.",
+      "price_usd": 0.3337,
       "updated": "2026-12-28",
       "source": "https://stockanalysis.com/stocks/ldi/statistics/"
     },
     "META": {
       "take": "hold",
-      "reason": "Up 0.3% since Tuesday midday (US), and 3.4% last week. A Dutch court banned its camera glasses there; the market is small but other countries could follow. Forward PE about 23.",
-      "price_usd": 736.89,
+      "reason": "Down 1.0% since Thursday's close in a weaker market, with no material new company news. Next results are January 27 after the US close; forward PE about 22.",
+      "price_usd": 729.69,
       "updated": "2026-12-28",
-      "pe_forward": 22.67,
-      "source": "https://stockanalysis.com/news/dutch-court-bans-meta-smart-glasses-sales/"
+      "pe_forward": 22.44,
+      "source": "https://stockanalysis.com/stocks/meta/statistics/"
     },
     "MRVL": {
       "take": "hold",
-      "reason": "Up 1.2% since Tuesday midday (US), but down 8.3% for the week. China must still approve its Lumentum deal and has threatened to respond to the chip law; forward PE about 21.",
-      "price_usd": 160.61,
+      "reason": "Down 1.4% since Thursday's close as chip stocks fell on the China bill. Its Lumentum deal still needs China's approval; forward PE about 21.",
+      "price_usd": 158.35,
       "updated": "2026-12-28",
-      "pe_forward": 21.35,
-      "source": "https://finance.yahoo.com/markets/stocks/articles/lumentum-sinks-8-marvell-congress-194103906.html"
+      "pe_forward": 21.06,
+      "source": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
     },
     "MU": {
       "take": "hold",
-      "reason": "Down 0.9% since Tuesday midday (US), and 5.7% last week. It now owns 9.6% of chip materials maker Wolfspeed; forward PE about 4 on peak earnings.",
-      "price_usd": 760.19,
+      "reason": "Down 2.7% since Thursday's close, the largest fall among the chip holdings. The Pentagon is taking Chinese memory rival CXMT off its military list, which could add competition. Forward PE about 4 on peak earnings.",
+      "price_usd": 739.66,
       "updated": "2026-12-28",
-      "pe_forward": 3.95,
-      "source": "https://finance.yahoo.com/technology/ai/articles/micron-quietly-targets-one-ais-163013079.html"
+      "pe_forward": 3.84,
+      "source": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html"
     },
     "NFLX": {
       "take": "hold",
-      "reason": "Up 4.0% since Tuesday midday (US), and 6.6% last week, with no clear cause found. Q4 results are due January 21; forward PE about 18.",
-      "price_usd": 65.59,
+      "reason": "Down 1.1% since Thursday's close, with no new company announcement found. Q4 results are January 21 after the US close; forward PE about 18.",
+      "price_usd": 64.84,
       "updated": "2026-12-28",
-      "pe_forward": 18.32,
+      "pe_forward": 18.11,
       "source": "https://stockanalysis.com/stocks/nflx/statistics/"
     },
     "NVDA": {
       "take": "hold",
-      "reason": "Up 5.4% since Tuesday midday (US) on a report of large SpaceX orders for 2027. The China chip bill becomes law January 1, and shares were down about 2% in overnight trading; forward PE about 10.",
-      "price_usd": 141.83,
+      "reason": "Down 1.3% since Thursday's close, a smaller fall than the 2.5% seen before the open. The China chip bill becomes law January 1; forward PE about 10.",
+      "price_usd": 140.05,
       "updated": "2026-12-28",
-      "pe_forward": 9.83,
-      "source": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/"
+      "pe_forward": 9.7,
+      "source": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
     },
     "RKT": {
       "take": "hold",
-      "reason": "Down 0.4% since Tuesday midday (US). Redfin, which it owns, says US home prices slipped 0.1% in November, the first fall in 16 months; forward PE about 27.",
-      "price_usd": 15.64,
+      "reason": "Down 0.6% since Thursday's close, with no new company news. Forward PE about 27.",
+      "price_usd": 15.54,
       "updated": "2026-12-28",
-      "pe_forward": 27.21,
+      "pe_forward": 27.04,
       "source": "https://stockanalysis.com/stocks/rkt/statistics/"
     },
     "TSM": {
       "take": "hold",
-      "reason": "Up 1.6% in New York since Tuesday midday (US), but down 2.0% for the week. Shares were little changed in Taipei on Monday after Trump called Taiwan part of China; forward PE about 17.",
-      "price_usd": 348.11,
+      "reason": "Down 1.2% in New York since Thursday's close, with chip stocks down on the China bill; it ended flat in Taipei. Next results January 14; forward PE about 17.",
+      "price_usd": 343.98,
       "updated": "2026-12-28",
-      "pe_forward": 16.74,
-      "source": "https://thecompanychronicle.com/story/trump-calls-taiwan-part-of-china-taipei-taiwan-is-taiwan"
+      "pe_forward": 16.56,
+      "source": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
     },
     "STRIPE": {
       "take": "hold",
-      "reason": "No new tender or round found. Talks above $200B, reported in November, are not confirmed as closed.",
+      "reason": "No new tender or round found. Reported talks above $200B are not confirmed as closed; the last confirmed valuation is $159B, from February.",
       "price_usd": null,
       "updated": "2026-12-28",
       "mark_multiple": 2.27,
-      "source": "https://thepaypers.com/payments/news/stripe-reportedly-in-talks-over-tender-offer-valuing-it-above-usd-200-billion"
+      "source": "https://valueaddvc.com/pulse/sequoia-stripe-only-fund-159b-valuation-2026"
     },
     "OPENAI": {
       "take": "hold",
-      "reason": "The FT says revenue growth has slowed, Q4 missed internal targets and cash burn was $13.5B last quarter. No new valuation since November's $1.25T; a listing is targeted for the first half of 2027.",
+      "reason": "Most investors have resisted the $1.25T price of its current round, the FT says. The round is still open, and the multiple shown uses that price, so it could prove too high.",
       "price_usd": null,
       "updated": "2026-12-28",
       "mark_multiple": 7.96,
-      "source": "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html"
+      "source": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/"
     }
   },
   "headlines": [
-    "The China chip bill becomes law January 1; Trump will neither sign nor veto it. ASML moves from buy to accumulate on its China exposure.",
-    "The S&P 500 rose 1.8% last week but the chip index fell 4.4%. Nasdaq 100 futures were down 0.8% Monday afternoon AEST.",
-    "Nvidia is up 5.4% since last Tuesday midday (US), helped by a report of $250B in SpaceX orders. It slipped about 2% overnight.",
-    "OpenAI's growth has slowed and Q4 missed its own targets, the FT says. Cash burn was $13.5B last quarter. Take stays hold.",
-    "Anthropic rose 10.9% Wednesday and 2.7% Thursday to a record close. Up to 303M more shares can be sold from January 5.",
-    "US core inflation rose to 3.4%, and a January Fed hike is about 85% priced in. Next: Fed minutes, Thursday 5am AEST."
+    "US stocks slipped by midday Monday on the China chip bill and a US strike on Havana: S&P 500 down 0.4%, Nasdaq 0.7%.",
+    "Micron is down 2.7% and SK Hynix 4.0%: the Pentagon is taking Chinese memory rival CXMT off its military list.",
+    "Alibaba closed down 3.1% in Hong Kong and is down 2.3% in New York as the chip bill nears law.",
+    "Most investors have resisted OpenAI's $1.25T funding price, the FT says. The round is still open; take stays hold.",
+    "The US goods trade deficit hit a record $162.7B in November, driven partly by AI equipment imports.",
+    "No take or pick changes this run. Next: Fed minutes, Thursday 5am AEST; the chip bill becomes law January 1."
   ]
 }

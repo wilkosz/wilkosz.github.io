@@ -1,6 +1,102 @@
 [
   {
     "date": "2026-12-28",
+    "ticker": "BABA",
+    "headline": "Alibaba closes down 3.1% in Hong Kong",
+    "summary": "The Hang Seng fell 1.4% and its tech index 3.5% as the US chip bill moved closer to taking effect.",
+    "source": "https://longbridge.com/en/news/309861212",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "NVDA",
+    "headline": "Chip stocks fall before the US open as the China bill nears law",
+    "summary": "Before the open Nvidia was down 2.5%, and Micron and Marvell 3.3% each. The bill becomes law January 1.",
+    "source": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "AMZN",
+    "headline": "FT: Amazon's satellite network falls further behind Starlink",
+    "summary": "Amazon has about 451 active satellites against more than 11,180 for Starlink. It completed just over half of its 20 planned 2026 launches.",
+    "source": "https://www.tipranks.com/news/elon-musks-spacex-spcx-widens-its-lead-over-amazon-amzn-as-rocket-delays-bite",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "SKHY",
+    "headline": "Pentagon to drop Chinese memory maker CXMT from its military list; SK Hynix and Micron fall",
+    "summary": "Removal could let US companies buy CXMT chips, adding competition. The whole market was also weaker after a US strike on Cuba.",
+    "source": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "ASML",
+    "headline": "ASML's US shares rise about 2.7% as its Amsterdam shares fall",
+    "summary": "One report calls it a relief bounce after Trump declined to sign the China chip bill. The bill still becomes law January 1, and China is about 20% of sales.",
+    "source": "https://primexbt.com/news/asmls-u-s-shares-rally-as-trump-lets-match-act-proceed-without-his-signature/",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "HOOD",
+    "headline": "Robinhood falls with crypto stocks as bitcoin drops below $50,000",
+    "summary": "It was down more than 3% before the open. Bitcoin was near $48,400 after failing to hold $50,000 on Sunday and a US strike on Cuba.",
+    "source": "https://finance.yahoo.com/markets/crypto/articles/coinbase-robinhood-circle-stocks-back-094153899.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "BE",
+    "headline": "Mizuho's Jordan Klein names Bloom Energy his best long idea for 2027",
+    "summary": "He also calls Broadcom the safest of the largest chip stocks. This is one analyst's opinion, not company news.",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/mizuho-jordan-klein-shares-top-122404632.html",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "MACRO",
+    "headline": "US strikes a naval shipyard in Havana; Cuba cuts diplomatic ties",
+    "summary": "US F-35s hit a military site and shipyard that Trump said were part of a drone and missile program. No further strikes are planned for now, a US official told NBC, though Trump said there could be more.",
+    "source": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "MACRO",
+    "headline": "US goods trade deficit hits a record $162.7B in November",
+    "summary": "The gap widened 8.7% from October, against forecasts for a small narrowing. Capital goods imports rose 5.2%, partly AI equipment, while exports fell 3.0%; that weighs on Q4 growth estimates.",
+    "source": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "MARKET",
+    "headline": "US stocks slip at midday on the chip bill and Cuba strike",
+    "summary": "Around 12:11pm ET the S&P 500 was down 0.4% and the Nasdaq 0.7%. The chip index was down 0.7%, after falling as much as 1.8% early on.",
+    "source": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "ANTHROPIC",
+    "headline": "Michael Burry says shorting Anthropic is 'getting close'; shares slip about 1%",
+    "summary": "He made the comment to subscribers on December 21 and disclosed no short position. The stock was up 89% in a month at midday Monday (US).",
+    "source": "https://247wallst.com/investing/2026/12/28/right-it-would-be-a-short-and-it-is-getting-close-says-michael-burry-about-anthropic-the-stock-has-soared-89-in-a-month/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "1211.HK",
+    "headline": "BYD to invest about HK$390M more in driving-chip maker Horizon Robotics",
+    "summary": "The two also signed a five-year cooperation deal on chips and driver assistance. Warrants could lift BYD's total to about HK$780M.",
+    "source": "https://www.onvista.de/news/2026/12-28-eqs-news-byd-taetigt-weitere-investition-in-horizon-robotics-und-baut-die-strategische-zusammenarbeit-in-kernbereichen-wie-chips-intelligentes-fahren-lieferkette-und-expansion-ins-ausland-aus-0-37-26597689",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-28",
     "ticker": "OPENAI",
     "headline": "FT: OpenAI's growth slows and Q4 misses its own targets",
     "summary": "Cash burn was $13.5B in the latest quarter. It still aims to list in the first half of 2027.",
@@ -541,102 +637,6 @@
     "headline": "FT: Broadcom to guarantee most of the financing for OpenAI's custom chip",
     "summary": "Two lease guarantees carry a maximum liability of $72B. Actual potential liability was $1.5B at November 1.",
     "source": "https://www.tipranks.com/news/broadcom-is-taking-on-more-financial-risk-to-help-fund-openais-chip-expansion",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-21",
-    "ticker": "MARKET",
-    "headline": "S&P 500 gains 0.66% for a fourth straight rise; chip index slips 0.67%",
-    "summary": "The Nasdaq rose 0.52% and the Dow 0.45%. Boeing, Alphabet and Netflix led large caps.",
-    "source": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-21",
-    "ticker": "NVDA",
-    "headline": "Singapore appoints inspector to examine Megaspeed and three other firms",
-    "summary": "Nicky Tan will review their business, finances and management under the Companies Act and report to the second finance minister. Police and customs inquiries continue. Megaspeed denies smuggling.",
-    "source": "https://www.asiaone.com/singapore/megaspeed-inspection-singapore-mof-nicky-tan",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-21",
-    "ticker": "NVDA",
-    "headline": "EU to review Nvidia's $12.9B Hugging Face purchase",
-    "summary": "No member state objected to a single EU review, so the deal cannot close until Brussels clears it. Nvidia expects completion in the first half of 2027.",
-    "source": "https://stockanalysis.com/news/eu-to-review-nvidia-hugging-face-deal/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-21",
-    "ticker": "MU",
-    "headline": "Memory stocks slide again; Micron extends its post-earnings fall",
-    "summary": "SanDisk fell about 4% and Micron about 2% in morning trading. Investors want proof that AI data centre spending will last.",
-    "source": "https://finance.yahoo.com/markets/stocks/articles/guilty-until-proven-innocent-says-160819014.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-21",
-    "ticker": "MRVL",
-    "headline": "Chip stocks fall before House export vote",
-    "summary": "The Philadelphia Semiconductor Index was down 2.1% around midday. KLA fell 5.7%; Applied Materials and Lam Research fell 5.0%.",
-    "source": "https://pro.thestreet.com/stock-market-today/2026-12-21",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-21",
-    "ticker": "GOOGL",
-    "headline": "Alphabet rises almost 3% as Gemini Helium is well received",
-    "summary": "Investors responded to Friday's launch of the model, which promises better performance at lower cost.",
-    "source": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-21",
-    "ticker": "AMZN",
-    "headline": "Amazon opens its store to an outside AI shopping agent for the first time",
-    "summary": "Startup Instinct can show Alexa shopping recommendations, but customers still check out with Amazon.",
-    "source": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-21",
-    "ticker": "FIGR",
-    "headline": "Figure names Pagaya's Evangelos Perros as CFO and reaffirms Q4 outlook",
-    "summary": "He starts January 1. Macrina Kgil stays as an adviser through 2027.",
-    "source": "https://stockanalysis.com/news/pr/375060-figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-21",
-    "ticker": "OPENAI",
-    "headline": "OpenAI launches Voyager, paid early access to unreleased models",
-    "summary": "A small group of partners gets the GPT-Ada model. AMD, Shopify and Epic Games tested it before launch.",
-    "source": "https://stockanalysis.com/news/openai-voyager-gpt-ada-select-partners/",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-21",
-    "ticker": "ANTHROPIC",
-    "headline": "Anthropic falls as much as 12% on its first day in the Nasdaq-100",
-    "summary": "The stock had gained more than 30% in six sessions. It also faces criticism for restricting AI research uses of its next Opus model.",
-    "source": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-sink-first-day-161518755.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-21",
-    "ticker": "AMZN",
-    "headline": "Amazon signs 20-year nuclear power deal with Vistra",
-    "summary": "Amazon will buy nearly 1,900 MW from the Beaver Valley plant in Pennsylvania. It will also fund a feasibility study for 960 MW of new small reactors there. Vistra was up about 6.5% at 1:08pm ET.",
-    "source": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-21",
-    "ticker": "MACRO",
-    "headline": "10-year Treasury yield moves back above 5%",
-    "summary": "The yield was about 5.01% ahead of November PCE inflation on Wednesday. Traders price nearly an 83% chance of a January Fed hike.",
-    "source": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
     "impact": "negative"
   }
 ]

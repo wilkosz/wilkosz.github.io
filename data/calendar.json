@@ -24,12 +24,22 @@
     {
       "key": "2026-12-28-us-goods-trade",
       "date": "2026-12-28",
-      "time": "8:30am ET = 11:30pm AEST Mon",
+      "time": "8:30am ET = 11:30pm AEST Mon (released)",
       "ticker": "MACRO",
       "title": "US goods trade balance and inventories (Nov)",
       "type": "macro",
-      "why": "$145.8B deficit expected; feeds Q4 growth estimates",
-      "link": "https://pro.thestreet.com/market-commentary/the-week-ahead-santas-window-is-open-will-the-next-buyers-please-step-up"
+      "why": "Record $162.7B deficit, from $149.7B; about $146B was expected",
+      "link": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
+    },
+    {
+      "key": "2026-12-29-cxmt-delisting-notice",
+      "date": "2026-12-29",
+      "time": "Publication day; no market-moving time",
+      "ticker": "MU",
+      "title": "Pentagon notice taking CXMT off its military list is published",
+      "type": "other",
+      "why": "China's biggest memory chipmaker; a rival to Micron and SK Hynix",
+      "link": "https://www.federalregister.gov/public-inspection/2026-26493/removal-of-designated-chinese-military-company"
     },
     {
       "key": "2026-12-29-us-case-shiller",
@@ -90,6 +100,16 @@
       "type": "macro",
       "why": "About 185,000 expected, from 181,000",
       "link": "https://pro.thestreet.com/market-commentary/the-week-ahead-santas-window-is-open-will-the-next-buyers-please-step-up"
+    },
+    {
+      "key": "2026-12-31-us-bond-early-close",
+      "date": "2026-12-31",
+      "time": "2:00pm ET = 5:00am AEST Fri",
+      "ticker": "MACRO",
+      "title": "US bond market closes early (New Year's Eve)",
+      "type": "other",
+      "why": "Thin trading; shut Jan 1",
+      "link": "https://www.sifma.org/resources/guides-playbooks/holiday-schedule"
     },
     {
       "key": "2027-01-01-byd-deliveries",
@@ -192,6 +212,16 @@
       "link": "https://www.abs.gov.au/release-calendar/future-releases/202701"
     },
     {
+      "key": "2027-01-06-us-adp",
+      "date": "2027-01-06",
+      "time": "8:15am ET = 11:15pm AEST Wed",
+      "ticker": "MACRO",
+      "title": "US ADP private payrolls (Dec)",
+      "type": "macro",
+      "why": "Early read on hiring before Friday's jobs report",
+      "link": "https://www.webull.com/news/16024231053501440"
+    },
+    {
       "key": "2027-01-06-lenovo-ces-keynote",
       "date": "2027-01-06",
       "time": "5:00pm PT = 11:00am AEST Thu",
@@ -210,6 +240,16 @@
       "type": "macro",
       "why": "Biggest part of the US economy",
       "link": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+    },
+    {
+      "key": "2027-01-07-us-trade-balance",
+      "date": "2027-01-07",
+      "time": "8:30am ET = 11:30pm AEST Thu",
+      "ticker": "MACRO",
+      "title": "US trade balance, goods and services (Nov)",
+      "type": "macro",
+      "why": "Full version of November's record goods deficit",
+      "link": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
     },
     {
       "key": "2027-01-08-us-jobs",
@@ -240,6 +280,16 @@
       "type": "earnings",
       "why": "Completes the Q4 revenue picture",
       "link": "https://investor.tsmc.com/english/financial-calendar"
+    },
+    {
+      "key": "2027-01-09-china-cpi",
+      "date": "2027-01-09",
+      "time": "9:30am Beijing = 11:30am AEST Sat (expected)",
+      "ticker": "MACRO",
+      "title": "China consumer and producer prices (Dec)",
+      "type": "macro",
+      "why": "Read on Chinese demand; matters for BABA and BYD",
+      "link": "https://www.financecalendar.com/event/china-cpi-january-2027/"
     },
     {
       "key": "2027-01-13-us-cpi",
