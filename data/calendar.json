@@ -1,126 +1,6 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-28",
   "events": [
-    {
-      "key": "2026-12-22-pjm-capacity-auction",
-      "date": "2026-12-22",
-      "time": "After 4:00pm ET = 7:00am AEST Wed",
-      "ticker": "GEV",
-      "title": "PJM 2029/30 power capacity auction results",
-      "type": "other",
-      "why": "Data-centre power squeeze; cap $337.83 per MW-day. Matters for GEV, BE",
-      "link": "https://www.chargeduppro.com/p/pjm-closes-its-auction-under-a-33783"
-    },
-    {
-      "key": "2026-12-22-rba-minutes",
-      "date": "2026-12-22",
-      "time": "10:30am AEST (released)",
-      "ticker": "MACRO",
-      "title": "RBA December meeting minutes",
-      "type": "central_bank",
-      "why": "Held at 4.85%; could move either way in 2027",
-      "link": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
-    },
-    {
-      "key": "2026-12-22-us-consumer-confidence",
-      "date": "2026-12-22",
-      "time": "10:00am ET = 1:00am AEST Wed (released)",
-      "ticker": "MACRO",
-      "title": "US Conference Board consumer confidence (Dec)",
-      "type": "macro",
-      "why": "92.2 vs 102 expected; November revised to 102.4",
-      "link": "https://www.conference-board.org/topics/consumer-confidence"
-    },
-    {
-      "key": "2026-12-23-us-gdp",
-      "date": "2026-12-23",
-      "time": "8:30am ET = 11:30pm AEST Wed",
-      "ticker": "MACRO",
-      "title": "US Q3 GDP, third estimate",
-      "type": "macro",
-      "why": "4.3% annualised expected; usually a small market mover",
-      "link": "https://www.bea.gov/news/schedule"
-    },
-    {
-      "key": "2026-12-23-us-pce",
-      "date": "2026-12-23",
-      "time": "8:30am ET = 11:30pm AEST Wed",
-      "ticker": "MACRO",
-      "title": "US PCE inflation (Nov)",
-      "type": "macro",
-      "why": "Core seen +0.2% m/m, 3.2% y/y; headline flat m/m. Feeds January hike odds",
-      "link": "https://www.bea.gov/news/schedule"
-    },
-    {
-      "key": "2026-12-23-us-durables",
-      "date": "2026-12-23",
-      "time": "8:30am ET = 11:30pm AEST Wed",
-      "ticker": "MACRO",
-      "title": "US durable goods orders (Nov)",
-      "type": "macro",
-      "why": "-0.5% expected; read on factory and equipment demand",
-      "link": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
-    },
-    {
-      "key": "2026-12-23-boj-minutes",
-      "date": "2026-12-23",
-      "time": "8:50am Tokyo = 9:50am AEST",
-      "ticker": "MACRO",
-      "title": "BoJ minutes from Oct 29-30 meeting",
-      "type": "central_bank",
-      "why": "Older meeting; the Dec 28 summary matters more",
-      "link": "https://www.boj.or.jp/en/about/calendar/index.htm"
-    },
-    {
-      "key": "2026-12-23-us-new-home-sales",
-      "date": "2026-12-23",
-      "time": "10:00am ET = 1:00am AEST Thu",
-      "ticker": "RKT",
-      "title": "US new home sales (Nov)",
-      "type": "macro",
-      "why": "Fall of almost 6% expected after +14.2%; read for RKT and LDI",
-      "link": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
-    },
-    {
-      "key": "2026-12-24-us-early-close",
-      "date": "2026-12-24",
-      "time": "1:00pm ET = 4:00am AEST Fri",
-      "ticker": "MACRO",
-      "title": "US stocks close early (Christmas Eve)",
-      "type": "other",
-      "why": "Thin trading",
-      "link": "https://www.nyse.com/markets/hours-calendars"
-    },
-    {
-      "key": "2026-12-24-asx-early-close",
-      "date": "2026-12-24",
-      "time": "2:10pm Sydney = 1:10pm AEST",
-      "ticker": "MACRO",
-      "title": "ASX closes early (Christmas Eve)",
-      "type": "other",
-      "why": "Shut Dec 25 and 28; reopens Tue Dec 29",
-      "link": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
-    },
-    {
-      "key": "2026-12-25-holiday",
-      "date": "2026-12-25",
-      "time": "All day",
-      "ticker": "MACRO",
-      "title": "Christmas - US and ASX closed",
-      "type": "other",
-      "why": "No trading; ASX also shut Mon Dec 28",
-      "link": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
-    },
-    {
-      "key": "2026-12-25-tokyo-cpi",
-      "date": "2026-12-25",
-      "time": "Morning Tokyo, time TBC",
-      "ticker": "MACRO",
-      "title": "Tokyo CPI (Dec)",
-      "type": "macro",
-      "why": "Early read on Japan inflation before the BoJ's January meeting",
-      "link": "https://www.stat.go.jp/english/data/cpi/1582.htm"
-    },
     {
       "key": "2026-12-27-china-industrial-profits",
       "date": "2026-12-27",
@@ -134,12 +14,32 @@
     {
       "key": "2026-12-28-boj-summary-of-opinions",
       "date": "2026-12-28",
-      "time": "8:50am Tokyo = 9:50am AEST",
+      "time": "9:50am AEST (released)",
       "ticker": "MACRO",
       "title": "BoJ summary of opinions, Dec 17-18 meeting",
       "type": "central_bank",
-      "why": "Clues on the next rate move; yen is near 162 per dollar",
-      "link": "https://www.boj.or.jp/en/about/calendar/index.htm"
+      "why": "Leans towards more hikes, no timetable; yen is near 162 per dollar",
+      "link": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/"
+    },
+    {
+      "key": "2026-12-28-us-goods-trade",
+      "date": "2026-12-28",
+      "time": "8:30am ET = 11:30pm AEST Mon",
+      "ticker": "MACRO",
+      "title": "US goods trade balance and inventories (Nov)",
+      "type": "macro",
+      "why": "$145.8B deficit expected; feeds Q4 growth estimates",
+      "link": "https://pro.thestreet.com/market-commentary/the-week-ahead-santas-window-is-open-will-the-next-buyers-please-step-up"
+    },
+    {
+      "key": "2026-12-29-us-case-shiller",
+      "date": "2026-12-29",
+      "time": "9:00am ET = 12:00am AEST Wed",
+      "ticker": "RKT",
+      "title": "US Case-Shiller home prices (Oct)",
+      "type": "macro",
+      "why": "2.4% y/y expected, from 2.6%; read for RKT and LDI",
+      "link": "https://pro.thestreet.com/market-commentary/the-week-ahead-santas-window-is-open-will-the-next-buyers-please-step-up"
     },
     {
       "key": "2026-12-30-fomc-minutes",
@@ -150,6 +50,16 @@
       "type": "central_bank",
       "why": "How many more hikes officials expect",
       "link": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "key": "2026-12-30-chicago-pmi",
+      "date": "2026-12-30",
+      "time": "9:45am ET = 12:45am AEST Thu",
+      "ticker": "MACRO",
+      "title": "Chicago PMI (Dec)",
+      "type": "macro",
+      "why": "About 56.6 expected, from 57.4",
+      "link": "https://pro.thestreet.com/market-commentary/the-week-ahead-santas-window-is-open-will-the-next-buyers-please-step-up"
     },
     {
       "key": "2026-12-31-china-pmi",
@@ -172,6 +82,16 @@
       "link": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
     },
     {
+      "key": "2026-12-31-us-jobless-claims",
+      "date": "2026-12-31",
+      "time": "8:30am ET = 11:30pm AEST Thu",
+      "ticker": "MACRO",
+      "title": "US weekly jobless claims",
+      "type": "macro",
+      "why": "About 185,000 expected, from 181,000",
+      "link": "https://pro.thestreet.com/market-commentary/the-week-ahead-santas-window-is-open-will-the-next-buyers-please-step-up"
+    },
+    {
       "key": "2027-01-01-byd-deliveries",
       "date": "2027-01-01",
       "time": "TBC (expected, not confirmed)",
@@ -192,14 +112,14 @@
       "link": "https://www.nyse.com/markets/hours-calendars"
     },
     {
-      "key": "2027-01-03-chip-bill-deadline",
-      "date": "2027-01-03",
-      "time": "Noon ET Sun = 3:00am AEST Mon",
-      "ticker": "ASML",
-      "title": "Congress ends: chip export bill could lapse if unsigned",
+      "key": "2027-01-01-chip-bill-law",
+      "date": "2027-01-01",
+      "time": "By end of day (US), unless vetoed",
+      "ticker": "NVDA",
+      "title": "China chip export bill becomes law without Trump's signature",
       "type": "other",
-      "why": "Trump has 10 days from receipt, Sundays excluded. Received Dec 22: due Jan 2. Later: it may die unsigned, though that is disputed",
-      "link": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
+      "why": "Bars sales of Nvidia's best chips to China; Beijing has threatened to respond",
+      "link": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
     },
     {
       "key": "2027-01-05-amd-ces",
@@ -210,6 +130,26 @@
       "type": "product",
       "why": "Led by PC and graphics chief Jack Huynh",
       "link": "https://www.amd.com/en/corporate/events/ces.html"
+    },
+    {
+      "key": "2027-01-05-anthropic-lockup",
+      "date": "2027-01-05",
+      "time": "TBC",
+      "ticker": "ANTHROPIC",
+      "title": "Anthropic: more pre-IPO shares can be sold",
+      "type": "other",
+      "why": "Reported at up to 303M shares, a ceiling; next steps Jan 19 and Feb 2",
+      "link": "https://admiralmarkets.com/analytics/traders-blog/anthropic-stock-lock-up-expiry-january-february-2027"
+    },
+    {
+      "key": "2027-01-05-waymo-ces-keynote",
+      "date": "2027-01-05",
+      "time": "6:30pm PT = 12:30pm AEST Wed",
+      "ticker": "GOOGL",
+      "title": "CES: Waymo keynote, co-CEO Tekedra Mawakana",
+      "type": "product",
+      "why": "Possible update on Alphabet's robotaxi plans",
+      "link": "https://www.ces.tech/attend/keynotes/"
     },
     {
       "key": "2027-01-05-ism-manufacturing",
@@ -234,12 +174,12 @@
     {
       "key": "2027-01-05-nvda-ces",
       "date": "2027-01-05",
-      "time": "Jan 5-9, no keynote time listed",
+      "time": "Reported 12:00pm PT = 6:00am AEST Wed (unconfirmed)",
       "ticker": "NVDA",
-      "title": "Nvidia at CES (no Huang keynote listed)",
+      "title": "Nvidia at CES; invite-only Huang session reported",
       "type": "product",
-      "why": "Nvidia's page lists showcases and talks; a Huang keynote is only reported",
-      "link": "https://www.nvidia.com/en-us/events/ces/"
+      "why": "Nvidia's own page does not list Huang; showcases run Jan 5-9",
+      "link": "https://fpsgen.com/news/ces-2027-schedule-nvidia-amd-intel-keynote-times"
     },
     {
       "key": "2027-01-06-au-cpi",
@@ -282,6 +222,16 @@
       "link": "https://www.bls.gov/schedule/2027/01_sched.htm"
     },
     {
+      "key": "2027-01-08-cftc-gpu-futures",
+      "date": "2027-01-08",
+      "time": "TBC",
+      "ticker": "MACRO",
+      "title": "CFTC review deadline for CME's GPU rental futures",
+      "type": "other",
+      "why": "Would add a public forward price for AI compute; approval still pending",
+      "link": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizationProducts/62544"
+    },
+    {
       "key": "2027-01-08-tsm-december-sales",
       "date": "2027-01-08",
       "time": "1:30pm Taipei = 3:30pm AEST",
@@ -290,16 +240,6 @@
       "type": "earnings",
       "why": "Completes the Q4 revenue picture",
       "link": "https://investor.tsmc.com/english/financial-calendar"
-    },
-    {
-      "key": "2027-01-10-us-china-truce",
-      "date": "2027-01-10",
-      "time": "TBC",
-      "ticker": "MACRO",
-      "title": "US-China trade truce due to expire",
-      "type": "other",
-      "why": "China says both sides will work on extending it; its rare earth pause ends the same day",
-      "link": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/"
     },
     {
       "key": "2027-01-13-us-cpi",
@@ -320,6 +260,16 @@
       "type": "macro",
       "why": "Feeds the Fed's preferred inflation gauge",
       "link": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    },
+    {
+      "key": "2027-01-14-tsm-earnings",
+      "date": "2027-01-14",
+      "time": "2:00pm Taipei = 4:00pm AEST",
+      "ticker": "TSM",
+      "title": "TSMC Q4 results and call",
+      "type": "earnings",
+      "why": "2027 spending plan is an early read on AI chip demand",
+      "link": "https://investor.tsmc.com/english/financial-calendar"
     }
   ]
 }
