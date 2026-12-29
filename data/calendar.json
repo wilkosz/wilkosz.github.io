@@ -1,16 +1,6 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "events": [
-    {
-      "key": "2026-12-27-china-industrial-profits",
-      "date": "2026-12-27",
-      "time": "9:30am Beijing = 11:30am AEST",
-      "ticker": "MACRO",
-      "title": "China industrial profits (Nov)",
-      "type": "macro",
-      "why": "Health of Chinese manufacturers",
-      "link": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-    },
     {
       "key": "2026-12-28-boj-summary-of-opinions",
       "date": "2026-12-28",
@@ -32,14 +22,24 @@
       "link": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
     },
     {
+      "key": "2026-12-29-us-7yr-auction",
+      "date": "2026-12-29",
+      "time": "1:00pm ET = 4:00am AEST Wed",
+      "ticker": "MACRO",
+      "title": "US Treasury sells $44B of 7-year notes",
+      "type": "macro",
+      "why": "Monday's 2-year and 5-year sales both drew weak demand",
+      "link": "https://pro.thestreet.com/market-commentary/the-us-day-ahead-home-prices-and-the-7-year-auction-headline-another-quiet-calendar"
+    },
+    {
       "key": "2026-12-29-cxmt-delisting-notice",
       "date": "2026-12-29",
-      "time": "Publication day; no market-moving time",
+      "time": "Due today, US time; not yet posted at 4:13pm AEST",
       "ticker": "MU",
-      "title": "Pentagon notice taking CXMT off its military list is published",
+      "title": "Pentagon notice taking CXMT off its military list is due to be published",
       "type": "other",
-      "why": "China's biggest memory chipmaker; a rival to Micron and SK Hynix",
-      "link": "https://www.federalregister.gov/public-inspection/2026-26493/removal-of-designated-chinese-military-company"
+      "why": "Filed Dec 28 and cites a court ruling; CXMT rivals Micron and SK Hynix",
+      "link": "https://www.federalregister.gov/public-inspection/raw_text/202/626/493.txt"
     },
     {
       "key": "2026-12-29-us-case-shiller",
@@ -78,8 +78,8 @@
       "ticker": "MACRO",
       "title": "China official PMI (Dec)",
       "type": "macro",
-      "why": "China factory demand; read for BABA, BYD",
-      "link": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+      "why": "Factory index expected at 49.5, from 49.4; read for BABA, BYD",
+      "link": "https://pro.thestreet.com/market-commentary/the-week-ahead-santas-window-is-open-will-the-next-buyers-please-step-up"
     },
     {
       "key": "2026-12-31-asx-early-close",
@@ -140,6 +140,16 @@
       "type": "other",
       "why": "Bars sales of Nvidia's best chips to China; Beijing has threatened to respond",
       "link": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+      "key": "2027-01-01-korea-exports",
+      "date": "2027-01-01",
+      "time": "9:00am Seoul = 10:00am AEST",
+      "ticker": "SKHY",
+      "title": "South Korea exports (Dec)",
+      "type": "macro",
+      "why": "Up 87.9% expected, after 100.3%; chips are the driver",
+      "link": "https://wifc.com/2026/12/28/south-korea-december-exports-seen-rising-87-9-as-chip-boom-endures-reuters-poll/"
     },
     {
       "key": "2027-01-05-amd-ces",
@@ -249,7 +259,7 @@
       "title": "US trade balance, goods and services (Nov)",
       "type": "macro",
       "why": "Full version of November's record goods deficit",
-      "link": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
+      "link": "https://www.census.gov/economic-indicators/calendar-listview.html"
     },
     {
       "key": "2027-01-08-us-jobs",
@@ -270,6 +280,16 @@
       "type": "other",
       "why": "Would add a public forward price for AI compute; approval still pending",
       "link": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizationProducts/62544"
+    },
+    {
+      "key": "2027-01-08-samsung-guidance",
+      "date": "2027-01-08",
+      "time": "TBC (date from a third-party calendar)",
+      "ticker": "SKHY",
+      "title": "Samsung Q4 profit guidance (expected)",
+      "type": "earnings",
+      "why": "First big read on Q4 memory profits; matters for MU and SK Hynix",
+      "link": "https://quartr.com/companies/samsung-electronics-co-ltd_4754"
     },
     {
       "key": "2027-01-08-tsm-december-sales",
