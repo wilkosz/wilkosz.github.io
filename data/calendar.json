@@ -24,32 +24,32 @@
     {
       "key": "2026-12-29-us-7yr-auction",
       "date": "2026-12-29",
-      "time": "1:00pm ET = 4:00am AEST Wed",
+      "time": "1:00pm ET = 4:00am AEST Wed (released)",
       "ticker": "MACRO",
       "title": "US Treasury sells $44B of 7-year notes",
       "type": "macro",
-      "why": "Monday's 2-year and 5-year sales both drew weak demand",
-      "link": "https://pro.thestreet.com/market-commentary/the-us-day-ahead-home-prices-and-the-7-year-auction-headline-another-quiet-calendar"
+      "why": "Sold at 4.985%; bids were 2.30 times the amount, down from 2.43 in November",
+      "link": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=3&type=Note"
     },
     {
       "key": "2026-12-29-cxmt-delisting-notice",
       "date": "2026-12-29",
-      "time": "Due today, US time; not yet posted at 4:13pm AEST",
+      "time": "US time (published)",
       "ticker": "MU",
-      "title": "Pentagon notice taking CXMT off its military list is due to be published",
+      "title": "Pentagon notice taking CXMT off its military list",
       "type": "other",
-      "why": "Filed Dec 28 and cites a court ruling; CXMT rivals Micron and SK Hynix",
-      "link": "https://www.federalregister.gov/public-inspection/raw_text/202/626/493.txt"
+      "why": "CXMT rivals Micron and SK Hynix; it can still be listed again",
+      "link": "https://stockanalysis.com/news/pentagon-removes-cxmt-chinese-military-list/"
     },
     {
       "key": "2026-12-29-us-case-shiller",
       "date": "2026-12-29",
-      "time": "9:00am ET = 12:00am AEST Wed",
+      "time": "9:00am ET = 12:00am AEST Wed (released)",
       "ticker": "RKT",
       "title": "US Case-Shiller home prices (Oct)",
       "type": "macro",
-      "why": "2.4% y/y expected, from 2.6%; read for RKT and LDI",
-      "link": "https://pro.thestreet.com/market-commentary/the-week-ahead-santas-window-is-open-will-the-next-buyers-please-step-up"
+      "why": "20-city index +2.4% y/y as expected, from 2.6%; national index +1.9%",
+      "link": "https://investinglive.com/news/case-schiller-home-price-index-0-2-vs-0-1-estimate-yoy-2-4-vs-2-6-last-month/"
     },
     {
       "key": "2026-12-30-fomc-minutes",
@@ -310,6 +310,16 @@
       "type": "macro",
       "why": "Read on Chinese demand; matters for BABA and BYD",
       "link": "https://www.financecalendar.com/event/china-cpi-january-2027/"
+    },
+    {
+      "key": "2027-01-10-china-rare-earth-pause",
+      "date": "2027-01-10",
+      "time": "TBC",
+      "ticker": "MACRO",
+      "title": "China's pause on wider rare earth controls ends",
+      "type": "other",
+      "why": "An extension is expected; failure to renew could be Beijing's answer to the chip bill",
+      "link": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test"
     },
     {
       "key": "2027-01-13-us-cpi",

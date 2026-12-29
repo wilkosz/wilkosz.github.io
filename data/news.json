@@ -1,6 +1,110 @@
 [
   {
     "date": "2026-12-29",
+    "ticker": "MARKET",
+    "headline": "US stocks slip at midday as chip stocks fall",
+    "summary": "At noon in New York the S&P 500 and Nasdaq were each down 0.3%. The chip index was down 1.5% soon after, with all 30 members lower. Energy was the only sector up.",
+    "source": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "MACRO",
+    "headline": "10-year yield heads for its first year-end above 5% since 2001",
+    "summary": "It rose to about 5.06% on Tuesday, from 4.18% at the end of 2025. Traders put the odds of a January 27 Fed hike at 83%.",
+    "source": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "MACRO",
+    "headline": "US 7-year debt auction draws thinner bids at 4.985%",
+    "summary": "Bids were 2.30 times the $44B on offer, down from 2.43 in November. The yield was 4.708% then. Monday's 2-year and 5-year sales also drew soft demand.",
+    "source": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=3&type=Note",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "ANTHROPIC",
+    "headline": "Anthropic deletes data from hidden Claude Desktop test; under 10% of personal accounts affected",
+    "summary": "The fraud test ran on fewer than 10% of Free, Pro, Max and Ultra accounts from Dec 15 to 27. Anthropic says it did not read chats, documents or typing. Shares rose about 2% in morning trading but were down 0.6% on the day by 1:08pm New York.",
+    "source": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "ANTHROPIC",
+    "headline": "CEOs of Anthropic, OpenAI, Google, Meta and SpaceX to testify to Congress on Feb 9",
+    "summary": "The incoming Democratic chair of the House Energy and Commerce Committee announced the AI hearing on Tuesday. He wants enforceable rules for AI. CNBC reports all five CEOs have agreed to appear. A hearing does not create rules by itself.",
+    "source": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "1211.HK",
+    "headline": "China widens electric car subsidy for 2027 and ends it for petrol cars",
+    "summary": "Buyers with no old car to trade in will get 6% off a new electric or plug-in hybrid, up to 13,000 yuan. In 2026 they got nothing. BYD sells only these types. The news came on the day BYD closed up 1.3% in Hong Kong; no link between the two was confirmed.",
+    "source": "https://stockanalysis.com/news/china-ev-subsidies-2027-drops-petrol-cars-phones/",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "NET",
+    "headline": "Cloudflare touches a record high as security stocks rise",
+    "summary": "Shares were up 1.2% at 1:07pm New York after reaching $403.26. CNBC reported gains in security stocks after Google disclosed stolen Gemini code, but did not name Cloudflare. No new company announcement was found.",
+    "source": "https://www.investing.com/news/company-news/cloudflare-stock-hits-alltime-high-at-40086-usd-93CH-5106139",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "GOOGL",
+    "headline": "Google says an attacker copied code from two Gemini AI models",
+    "summary": "The attacker got into a cloud testing system on December 24-25 through a weakness involving an employee credential. Google found no sign of access to customer data or other models. The shares were down 1.3% at midday Tuesday.",
+    "source": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "MU",
+    "headline": "TrendForce sees memory price rises slowing and flash prices falling next quarter",
+    "summary": "It expects standard DRAM contract prices to rise 3-8% in the first quarter and NAND flash prices to fall 3-8%. It cites weak consumer demand and tighter US export rules. Micron was down 3.6% at midday Tuesday.",
+    "source": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "MU",
+    "headline": "Pentagon's removal of CXMT from its military list is published",
+    "summary": "The notice follows an August court ruling in another company's case. It does not clear CXMT, which can be listed again on other grounds. CXMT is China's largest DRAM maker and competes with Micron.",
+    "source": "https://stockanalysis.com/news/pentagon-removes-cxmt-chinese-military-list/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "TSM",
+    "headline": "TSMC reported to plan record $80B of spending in 2027",
+    "summary": "The figure comes from Taiwan's Commercial Times and is not confirmed by TSMC. It compares with an analyst consensus of $74.3B for 2027 and $57.7B for 2026. The shares were down 1.1% in New York at midday Tuesday.",
+    "source": "https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "MACRO",
+    "headline": "US home price growth slows to 2.4% in October",
+    "summary": "The Case-Shiller 20-city index slowed from 2.6% in September, matching forecasts. Prices rose 0.2% on the month after seasonal adjustment. Chicago rose most, up 6.5% on the year; Seattle fell 2.8%.",
+    "source": "https://tradingeconomics.com/united-states/case-shiller-home-price-index-yoy",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "MACRO",
+    "headline": "China's first test after the chip bill is a January 10 rare earth deadline",
+    "summary": "China's pause on its wider rare earth export rules ends that day. It has said an extension will follow. Beijing has promised countermeasures to the US chip bill but has announced none.",
+    "source": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-29",
     "ticker": "1211.HK",
     "headline": "BYD offers to build cars in the US as a 15-year ban awaits Trump's signature",
     "summary": "Executive Stella Li made the offer on CBS on Sunday. The bill passed the House 405-7 and would bar Chinese cars until at least 2042, even if built in the US.",
@@ -533,110 +637,6 @@
     "headline": "Marvell falls about 9%; China took 43% of last quarter's shipments",
     "summary": "Its filing says a substantial majority of shipments to China were for non-China customers. It is not yet clear how the bill would apply to Marvell's products.",
     "source": "https://trendandticker.com/news/markets/semiconductors/2026-12-22/marvell-mrvl-china-shipments-43-percent-export-bill",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-22",
-    "ticker": "MACRO",
-    "headline": "China says it will hit back if the US chip bill goes ahead",
-    "summary": "The commerce ministry gave no details. The US-China trade truce, and China's pause on some rare earth controls, both run out on January 10.",
-    "source": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-22",
-    "ticker": "BABA",
-    "headline": "Reuters: Alibaba, ByteDance and Tencent among buyers for over 2 million Intel AI chips",
-    "summary": "The commitments are valued at $16B-$22B, but sources disagree on whether firm orders exist. Nvidia paused shipments of its China-compliant chip this month.",
-    "source": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-22",
-    "ticker": "NVDA",
-    "headline": "Nvidia sets up an emergency leadership team, but names no successor to Huang",
-    "summary": "Huang said the team would keep the company running if it suddenly lost its CEO. S&P had flagged the lack of succession planning in November.",
-    "source": "https://stockanalysis.com/news/nvidia-interim-team-succession-plan-huang/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-22",
-    "ticker": "ASML",
-    "headline": "ASML warns the US export bill could worsen chip shortages; shares fall about 5%",
-    "summary": "ASML said the MATCH Act changes nothing immediately but could weaken its ability to service machines in China. It still plans 30% more immersion DUV capacity in 2027.",
-    "source": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-22",
-    "ticker": "AMD",
-    "headline": "AMD down more than 7% as chip stocks sell off on the China export bill",
-    "summary": "The Philadelphia chip index was down about 5.8% around midday Tuesday. Mizuho raised its AMD target to $620 the same day.",
-    "source": "https://247wallst.com/investing/2026/12/22/cathie-woods-ark-has-been-adding-amd-while-cutting-nvidia-today-amd-is-dropping-7-even-as-mizuho-raises-its-price-target/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-22",
-    "ticker": "SKHY",
-    "headline": "SK Hynix closes down 5.2% in Seoul after the chip export bill passes",
-    "summary": "The Kospi fell 2.2%. The bill exempts existing foreign-owned plants in China, which appears to cover Hynix.",
-    "source": "https://247wallst.com/investing/2026/12/22/sk-hynix-samsung-and-tsmc-stocks-slide-as-congress-sends-trump-the-china-chip-bill/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-22",
-    "ticker": "HOOD",
-    "headline": "Congress sends Trump a ban on war, assassination and death bets",
-    "summary": "The House passed the bill by voice vote on Dec 21. Event contracts were about 12% of Robinhood's Q3 revenue, but there is no evidence it sells the banned types.",
-    "source": "https://247wallst.com/investing/2026/12/22/congress-sends-trump-a-prediction-market-ban-on-war-assassinations-or-death/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-22",
-    "ticker": "GEV",
-    "headline": "FT: part of Nscale's West Virginia AI campus collapsed days before work paused",
-    "summary": "The site backs Anthropic's $45B compute deal and still lacks financing. The read for GE Vernova is indirect: 58 GW of its 122 GW gas backlog is reservations, not firm orders.",
-    "source": "https://www.tikr.com/blog/collapse-at-anthropics-45b-site-adds-to-caterpillars-2-gw-generator-problem",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-22",
-    "ticker": "ANTHROPIC",
-    "headline": "Anthropic down about 9% early Tuesday afternoon, a second fall since joining the Nasdaq-100",
-    "summary": "It fell with AI stocks after the China chip bill passed, though the bill does not touch what Anthropic sells. Michael Burry said a short on the stock \"is getting close\".",
-    "source": "https://www.tikr.com/blog/anthropic-sinks-7-as-chip-export-curbs-hit-ai-stocks-burry-says-the-ai-bubble-has-popped",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-22",
-    "ticker": "1211.HK",
-    "headline": "BYD's European registrations nearly double in November",
-    "summary": "Total European car sales rose 7.3% and fully electric sales rose 53%. BYD cut some German prices by almost 40% in November, and EU limits on hybrid imports began December 1.",
-    "source": "https://finance.yahoo.com/economy/articles/europe-car-sales-extend-gains-050000822.html",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-22",
-    "ticker": "SPOT",
-    "headline": "Spotify, Google and TikTok reported under investigation in Italy over unpaid VAT",
-    "summary": "MT Newswires reported the probe; amounts were not visible in the free text. Spotify was up about 1.7% early Tuesday afternoon.",
-    "source": "https://finance.yahoo.com/media-advertising/articles/market-chatter-spotify-google-tiktok-111614648.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-22",
-    "ticker": "MARKET",
-    "headline": "Barclays survey: nearly 3 in 4 investors expect AI spending to peak by 2028",
-    "summary": "More than a third expect a peak by the end of 2027. Still, 57% of the 288 investors expect the spending to earn more than it costs to finance.",
-    "source": "https://finance.yahoo.com/markets/stocks/article/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-22",
-    "ticker": "MACRO",
-    "headline": "US consumer confidence falls to 92.2 in December, well below the 102 expected",
-    "summary": "The index fell 10.2 points from a revised 102.4 in November. The expectations gauge dropped to 73.8; readings below 80 have often come before recessions.",
-    "source": "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/",
     "impact": "negative"
   }
 ]
