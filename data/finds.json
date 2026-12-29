@@ -1,13 +1,12 @@
 {
-  "as_of": "2026-12-29T00:39",
-  "summary": "A quiet day after Christmas. All 30 finds were re-opened: 29 are still for sale and one disc ad is gone. No price moved on the list. Three additions: a 2-bedroom container home at Wagga, a cheap fuel tank at Tumut and a 24-plate disc at Heathcote. No new tractor beat the current six.",
+  "as_of": "2026-12-29T12:38",
+  "summary": "A quiet day. All 30 live finds were re-opened and are still for sale at the same prices; none sold. The new listings either lack a loader, are too far away or do not state a width, so nothing displaced the current list.",
   "headlines": [
-    "New: 2-bedroom container home with bathroom and kitchen, $25,900, Wagga, about 150km. Confirm the price and where the unit is.",
-    "New: steel fuel tank on stand, about 860 L by its dimensions, $300, Tumut, about 270km. Surface rust.",
-    "New: International 24-plate trailing disc, $5,500 inc GST (was $5,950), Heathcote, about 370km. Width not stated.",
-    "Gone: the Shearer 300 24-plate disc at Echuca, last listed at $4,000.",
-    "Tractors: no change to the six. The Case JX100 at Jindera is still set for auction on 28 January.",
-    "Rippers: nothing better than the current six, $80 to $500."
+    "No change to the list: all 30 finds still for sale, no price moves, none sold.",
+    "Best tractor to call: 2013 John Deere 5093E with loader, 1,748 hours, 93hp, $70,000 ONO, Culcairn, 260km.",
+    "New but no loader: New Holland TD5.100 cab, 2,100 hours, $45,000, Shepparton, listed 4 days.",
+    "Best diesel buy: 1,000 L trailer with 12V pump, $700 + GST, Warburn, 30km.",
+    "Auction to watch: Case JX100 with loader, 1,860 hours, Jindera, 28 January, no buyer premium."
   ],
   "finds": [
     {
@@ -98,7 +97,7 @@
         "3-point linkage",
         "used, good",
         "no hp, shank size or depth stated",
-        "listed 6 days as of 28 Dec"
+        "listed a week"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1037189516096349/",
@@ -150,7 +149,7 @@
         "adjustable, extra braces",
         "excellent condition per seller",
         "no hp or depth stated",
-        "listed 15 weeks"
+        "listed 16 weeks"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1092320053284936/",
@@ -433,7 +432,7 @@
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1132205929441280/",
       "verdict": "decent",
-      "why": "Second-closest disc on the list, but it needs tyres and maybe a ram; the Echuca Shearer at $4,000 is the better-documented 24-plate.",
+      "why": "Second-closest disc on the list, but it needs tyres and maybe a ram; ask for the width.",
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-22",
@@ -452,7 +451,7 @@
         "trailing, hydraulic ram fitted",
         "width not stated",
         "used, good",
-        "seller in vacation mode 28 Dec, cannot receive messages"
+        "no Message button on the listing 29 Dec"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/881842591013684/",
@@ -636,7 +635,7 @@
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1380957247340183/",
       "verdict": "strong",
-      "why": "Same 2-bed-plus-bathroom spec as the Cobram units at $24,000, and 210km closer to home than Dubbo.",
+      "why": "Same 2-bed-plus-bathroom spec as the Cobram units at $24,000, 210km away.",
       "status": "live",
       "first_seen": "2026-12-19",
       "updated": "2026-12-29",
