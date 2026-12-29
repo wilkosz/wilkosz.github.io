@@ -1,12 +1,13 @@
 {
-  "as_of": "2026-12-28T12:39",
-  "summary": "Quiet day. All 30 live finds were re-opened: one sold, the other 29 are unchanged in price. Two additions: a 12m building with bathroom at Cheshunt South for $12,500 and a 400 L diesel tank at Lalbert for $700 + GST. Nothing new beat the current tractors, discs or rippers.",
+  "as_of": "2026-12-29T00:39",
+  "summary": "A quiet day after Christmas. All 30 finds were re-opened: 29 are still for sale and one disc ad is gone. No price moved on the list. Three additions: a 2-bedroom container home at Wagga, a cheap fuel tank at Tumut and a 24-plate disc at Heathcote. No new tractor beat the current six.",
   "headlines": [
-    "New: 12m x 3m building, 2 rooms and bathroom, $12,500 (was $30,000), Cheshunt South, about 350km. Needs renovating.",
-    "Sold: the 600 L fuel cart at Tatura, $2,200.",
-    "New: Silvan 400 L diesel tank, $700 + GST, Lalbert, about 350km. The Warburn 1,000 L trailer is still better value at 30km.",
-    "Tractors, discs and rippers: no price changes and nothing better found.",
-    "Dropped the Springvale park cabin: 470km away and outranked. It is still for sale, bid $101, closing 10 Jan."
+    "New: 2-bedroom container home with bathroom and kitchen, $25,900, Wagga, about 150km. Confirm the price and where the unit is.",
+    "New: steel fuel tank on stand, about 860 L by its dimensions, $300, Tumut, about 270km. Surface rust.",
+    "New: International 24-plate trailing disc, $5,500 inc GST (was $5,950), Heathcote, about 370km. Width not stated.",
+    "Gone: the Shearer 300 24-plate disc at Echuca, last listed at $4,000.",
+    "Tractors: no change to the six. The Case JX100 at Jindera is still set for auction on 28 January.",
+    "Rippers: nothing better than the current six, $80 to $500."
   ],
   "finds": [
     {
@@ -31,7 +32,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-28",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1464338232242193.jpg"
     },
     {
@@ -52,7 +53,7 @@
       "why": "Cheapest single-tyne on the list; pair it with a trip to Young.",
       "status": "live",
       "first_seen": "2026-11-18",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/gumtree-1325743618.jpg",
       "photo_url": "https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/b82c8503-83fc-44b0-a0fe-e0b325ddbcbf.jpg",
       "price_note": null,
@@ -81,7 +82,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-10-02",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1529309308826340.jpg"
     },
     {
@@ -106,7 +107,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1037189516096349.jpg"
     },
     {
@@ -132,7 +133,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-22",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-2195826834341154.jpg"
     },
     {
@@ -158,7 +159,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1092320053284936.jpg"
     },
     {
@@ -184,7 +185,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1032322419300052.jpg"
     },
     {
@@ -208,7 +209,7 @@
       "why": "850 L for $400 and used for diesel by the seller; listed 11 weeks, so ask when it was last in use. Budget for a pump or a stand.",
       "status": "live",
       "first_seen": "2026-12-23",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1680015046874285.jpg",
       "price_note": null,
       "ends": null
@@ -234,7 +235,7 @@
       "why": "The tank-and-stand option for $500: gravity feeds a tractor with no pump, but it's rusty, so check inside for scale and leaks.",
       "status": "live",
       "first_seen": "2026-10-22",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-2603503066789216.jpg",
       "price_note": null,
       "ends": null
@@ -261,7 +262,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1095393676546465.jpg"
     },
     {
@@ -285,7 +286,7 @@
       "why": "1000 L towable cart with a 12V pump, 30km away, at under half the price of the Coleambally cart; listed in June, so ring to check it's still there.",
       "status": "live",
       "first_seen": "2026-10-22",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/farmtender-131044.jpg",
       "photo_url": "https://media.farmtender.com.au/listings/6a1e4a4435776/large/f868ee7c47b91b576f64d7284c0e5140.jpg",
       "ends": null
@@ -314,30 +315,29 @@
       "ends": null
     },
     {
-      "key": "farmtender-133946",
+      "key": "fb-971618729223076",
       "want": "diesel-storage",
-      "title": "Silvan 400 L diesel transfer tank",
-      "price_aud": 700,
-      "price_note": "$700 + GST ($770 inc)",
-      "location": "Lalbert, VIC",
-      "distance_km": 350,
+      "title": "Steel fuel tank on stand, about 860 L by its dimensions",
+      "price_aud": 300,
+      "price_note": "private seller",
+      "location": "Tumut, NSW",
+      "distance_km": 270,
       "detail": [
-        "400 L poly tank",
-        "hose and nozzle visible in the photo",
-        "pump type and working order not stated",
-        "condition: used, seller says good",
-        "listed 13 Oct 2026"
+        "about 1.8 x 0.8 x 0.6m, roughly 860 L calculated, capacity not stated",
+        "on a steel stand",
+        "previously carried fuel across a LandCruiser tray",
+        "200mm cage on top",
+        "used, good; surface rust in the photo",
+        "no pump mentioned, leaks not addressed"
       ],
-      "source": "Farm Tender",
-      "url": "https://www.farmtender.com.au/listing/machinery-equipment/fuel-tanks-trailers/silvan-400-litre-diesel-transfer-tank",
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/971618729223076/",
       "verdict": "decent",
-      "why": "Portable poly tank for the back of a ute, but the Warburn 1,000 L trailer is the same price and 30km away.",
+      "why": "Cheap tank and stand that has already held fuel; ask about leaks and rust inside.",
       "status": "live",
-      "ends": null,
-      "first_seen": "2026-12-28",
-      "updated": "2026-12-28",
-      "photo": "img/finds/farmtender-133946.jpg",
-      "photo_url": "https://media.farmtender.com.au/listings/6ace01b776502/large/d1c1909a2c7b93ad310a18d6e3cb919e.jpg"
+      "first_seen": "2026-12-29",
+      "updated": "2026-12-29",
+      "photo": "img/finds/fb-971618729223076.jpg"
     },
     {
       "key": "fb-2263123111302406",
@@ -383,7 +383,7 @@
       "why": "A third of the price of the next-cheapest disc; budget a lift ram and check width is under 3.5 m.",
       "status": "live",
       "first_seen": "2026-11-08",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1605224174739541.jpg",
       "price_note": null,
       "ends": null
@@ -406,10 +406,10 @@
       "source": "Gumtree",
       "url": "https://www.gumtree.com.au/web/listing/farming-equipment/1344159827",
       "verdict": "decent",
-      "why": "Known maker, stated 2.4m width, new front discs, and now $500 cheaper at $4,000 ONO.",
-      "status": "live",
+      "why": "Gumtree says the ad is no longer available; last listed at $4,000.",
+      "status": "gone",
       "first_seen": "2026-12-20",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/gumtree-1344159827.jpg",
       "photo_url": "https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/ff0aafda-8553-4816-9aa4-732e3743a256.jpg",
       "ends": null
@@ -437,7 +437,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-22",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1132205929441280.jpg"
     },
     {
@@ -460,10 +460,34 @@
       "why": "Australian-made 24-plate set complete with ram at $5,000; seller is not taking messages right now, and width needs confirming.",
       "status": "live",
       "first_seen": "2026-12-18",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-881842591013684.jpg",
       "price_note": null,
       "ends": null
+    },
+    {
+      "key": "fb-1604997067959313",
+      "want": "offset-discs",
+      "title": "International 24-plate trailing offset disc",
+      "price_aud": 5500,
+      "price_note": "inc GST, was $5,950",
+      "location": "Heathcote, VIC",
+      "distance_km": 370,
+      "detail": [
+        "24 plates",
+        "trailing, hydraulic hoses in the photo",
+        "good working condition",
+        "loading available on site",
+        "width and hp rating not stated"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1604997067959313/",
+      "verdict": "decent",
+      "why": "Known maker with 24 plates and $450 off, but 370km away; ask for the width.",
+      "status": "live",
+      "first_seen": "2026-12-29",
+      "updated": "2026-12-29",
+      "photo": "img/finds/fb-1604997067959313.jpg"
     },
     {
       "key": "fb-1125242527170602",
@@ -511,7 +535,7 @@
       "why": "Closest used 28-plate, with the bearing work done. Measure the width and check plate wear in person.",
       "status": "live",
       "first_seen": "2026-09-28",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "ends": null,
       "photo": "img/finds/fb-1096043223368086.jpg"
     },
@@ -538,7 +562,7 @@
       "why": "A proper heavy Brazilian 28-plate at a third of new, but it sits at the top of the hp range and needs about $3,800 in plates to bite like new.",
       "status": "live",
       "first_seen": "2026-10-13",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1730861284788002.jpg",
       "ends": null
     },
@@ -565,7 +589,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-09-30",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1117657974131225.jpg"
     },
     {
@@ -591,7 +615,7 @@
       "why": "Premium model from the same Cobram dealer with the kitchen fitted; it clears every must and every prefer at 180km.",
       "status": "live",
       "first_seen": "2026-09-28",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "price_note": "plus GST if applicable",
       "ends": null,
       "photo": "img/finds/fb-1729183591520678.jpg"
@@ -615,10 +639,35 @@
       "why": "Same 2-bed-plus-bathroom spec as the Cobram units at $24,000, and 210km closer to home than Dubbo.",
       "status": "live",
       "first_seen": "2026-12-19",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1380957247340183.jpg",
       "price_note": null,
       "ends": null
+    },
+    {
+      "key": "fb-1488151552831255",
+      "want": "portable-home",
+      "title": "New container home, 2 bed, bathroom, stone-bench kitchen",
+      "price_aud": 25900,
+      "price_note": "delivery and installation offered, cost not stated",
+      "location": "Wagga Wagga, NSW",
+      "distance_km": 150,
+      "detail": [
+        "2 bedrooms",
+        "bathroom, fully plumbed",
+        "kitchen with stone benchtops",
+        "double-glazed windows and doors, fly screens",
+        "galvanised steel frame",
+        "size not stated"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1488151552831255/",
+      "verdict": "strong",
+      "why": "Nearest finished 2-bedroom on the list; the ad also says to message for pricing, so confirm $25,900 and where the unit is.",
+      "status": "live",
+      "first_seen": "2026-12-29",
+      "updated": "2026-12-29",
+      "photo": "img/finds/fb-1488151552831255.jpg"
     },
     {
       "key": "fb-1455605906537369",
@@ -643,7 +692,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-28",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1455605906537369.jpg"
     },
     {
@@ -669,33 +718,8 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1087970224119007.jpg"
-    },
-    {
-      "key": "fb-1416522520374898",
-      "want": "portable-home",
-      "title": "New expandable container house, 2 bedrooms, ensuite, kitchenette",
-      "price_aud": 23500,
-      "price_note": "reduced from $28,500; ex-yard pickup, transport extra",
-      "location": "Dubbo, NSW",
-      "distance_km": 390,
-      "detail": [
-        "new, unused (model L0206-BR2)",
-        "2 separate bedrooms",
-        "ensuite: shower, toilet, sink",
-        "small kitchenette",
-        "double-glazed sliding windows"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/1416522520374898/",
-      "verdict": "decent",
-      "why": "2 bedrooms and an ensuite for $23,500, cut by $5,000, but it is right at the 400km limit.",
-      "status": "live",
-      "first_seen": "2026-11-12",
-      "updated": "2026-12-28",
-      "photo": "img/finds/fb-1416522520374898.jpg",
-      "ends": null
     },
     {
       "key": "fb-4498847773713057",
@@ -743,7 +767,7 @@
       "why": "5-year warranty, no hours and a 1,300kg loader for $51,990; the unknown is freight.",
       "status": "live",
       "first_seen": "2026-11-27",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/m4u-1022254.jpg",
       "photo_url": "https://media.machines4u.com.au/machinery/54/1022254/LOVOL-90HP-4WD-A-C-Cabin-Tractor-with-4-in-1-Bucket-Shuttle-Shift-1-300kg_73310205.i.jpg",
       "ends": null
@@ -772,7 +796,7 @@
       "why": "Cheapest used cab-and-loader tractor on the list, with 1,805 hours; ask which yard it is in.",
       "status": "live",
       "first_seen": "2026-12-23",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fms-oag-ad-26653764.jpg",
       "photo_url": "https://farmmachinerysales.pxcrush.net/farmmachinerysales/cars/dealer/982uo49ykr81gpmmoyllrbwe8.jpg",
       "ends": null
@@ -800,7 +824,7 @@
       "why": "120hp, new, with cab and loader for $69,990; get freight and warranty in writing.",
       "status": "live",
       "first_seen": "2026-12-23",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fms-oag-ad-26454217.jpg",
       "photo_url": "https://farmmachinerysales.pxcrush.net/farmmachinerysales/industry/dealer/bvrzgl45auu2pzeyuikshwpzq.jpg",
       "ends": null
@@ -827,7 +851,7 @@
       "why": "Clears every must at the top of the band: JD loader tractor under 2,000 hours, 260km away, and the price is ONO.",
       "status": "live",
       "first_seen": "2026-11-15",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1450344739854512.jpg",
       "ends": null
     },
@@ -853,7 +877,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-28",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/fb-1536348871662174.jpg"
     },
     {
@@ -878,7 +902,7 @@
       "status": "live",
       "ends": "2027-01-28",
       "first_seen": "2026-12-18",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "photo": "img/finds/auctionsplus-case-jx100-jindera.jpg",
       "photo_url": "https://auctionsplusblob.blob.core.windows.net/apmediaprod/Thumbnails/1639330306296244033_f01b83d3-784d-48ed-b7af-6b31e835ba6f.webp"
     }
