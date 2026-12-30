@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-30T00:32",
-  "summary": "A quiet day with one good tractor: a 2021 Deutz-Fahr with loader at Cohuna. Discs finally have two options with the width stated, both new. One disc sold; asking prices on everything else have not moved.",
+  "as_of": "2026-12-30T12:34",
+  "summary": "One tractor worth a call: a 2023 Deutz-Fahr at Bolinda with 920 hours, if the loader in the photo is included. All 30 finds from the last run are still for sale at the same prices. Nothing new beat the current homes, discs, rippers or diesel tanks.",
   "headlines": [
-    "Tractor: 2021 Deutz-Fahr 115hp, cab, loader, 2,272 hours, $70,000 + GST, Cohuna, about 270km.",
-    "Discs: new Serafin 28-plate, 3.2m, 100-110hp, $20,845 inc GST. Clears every must; NSW yard not stated.",
-    "Discs: new 24-plate, 2.5m, $7,890 at Seymour, about 330km. Rated 70-100hp, needs assembling.",
-    "Sold: the Baldan 28-plate disc at Myrtleford, last asking $7,000.",
-    "Rippers, diesel tanks and homes: nothing better than what is listed, and no price changes."
+    "Tractor: 2023 Deutz-Fahr, 110hp, 920 hours, $65,000 (was $75,000), Bolinda, about 390km. Loader is in the photo, not the text; no cab.",
+    "Tractor, not listed: 2024 Deutz-Fahr 4100E, 102hp, cab, loader, about 150 hours, $80,000 inc GST. Top of budget, Victorian town not stated.",
+    "Homes, not listed: Slattery 2-bed cabin with bathroom, bid $101, closes 10 January. Springvale, about 460km, some damage.",
+    "Diesel, not listed: tank on a tall stand with hose, $300, Bearii, about 180km. New today, capacity not stated.",
+    "All 30 existing finds re-opened: none sold, no price changes."
   ],
   "finds": [
     {
@@ -199,13 +199,13 @@
         "condition: used, good",
         "selling because it is not big enough",
         "no pump or tall stand mentioned",
-        "listed 11 weeks",
+        "listed 12 weeks",
         "ad says it was in use until about a month before listing"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1680015046874285/",
       "verdict": "strong",
-      "why": "850 L for $400 and used for diesel by the seller; listed 11 weeks, so ask when it was last in use. Budget for a pump or a stand.",
+      "why": "850 L for $400 and used for diesel by the seller; listed 12 weeks, so ask when it was last in use. Budget for a pump or a stand.",
       "status": "live",
       "first_seen": "2026-12-23",
       "updated": "2026-12-30",
@@ -336,7 +336,8 @@
       "status": "live",
       "first_seen": "2026-12-29",
       "updated": "2026-12-30",
-      "photo": "img/finds/fb-971618729223076.jpg"
+      "photo": "img/finds/fb-971618729223076.jpg",
+      "ends": null
     },
     {
       "key": "fb-2263123111302406",
@@ -389,7 +390,8 @@
       "first_seen": "2026-12-30",
       "updated": "2026-12-30",
       "photo": "img/finds/fms-oag-ad-26490272.jpg",
-      "photo_url": "https://farmmachinerysales.pxcrush.net/farmmachinerysales/cars/dealer/7wew2ah46msptocpih45rkukv.jpg"
+      "photo_url": "https://farmmachinerysales.pxcrush.net/farmmachinerysales/cars/dealer/7wew2ah46msptocpih45rkukv.jpg",
+      "ends": null
     },
     {
       "key": "fb-1605224174739541",
@@ -489,7 +491,8 @@
       "status": "live",
       "first_seen": "2026-12-29",
       "updated": "2026-12-30",
-      "photo": "img/finds/fb-1604997067959313.jpg"
+      "photo": "img/finds/fb-1604997067959313.jpg",
+      "ends": null
     },
     {
       "key": "fb-1096043223368086",
@@ -569,7 +572,8 @@
       "status": "live",
       "first_seen": "2026-12-30",
       "updated": "2026-12-30",
-      "photo": "img/finds/fb-1576107450589526.jpg"
+      "photo": "img/finds/fb-1576107450589526.jpg",
+      "ends": null
     },
     {
       "key": "fb-1117657974131225",
@@ -672,7 +676,8 @@
       "status": "live",
       "first_seen": "2026-12-29",
       "updated": "2026-12-30",
-      "photo": "img/finds/fb-1488151552831255.jpg"
+      "photo": "img/finds/fb-1488151552831255.jpg",
+      "ends": null
     },
     {
       "key": "fb-1455605906537369",
@@ -831,32 +836,8 @@
       "status": "live",
       "first_seen": "2026-12-30",
       "updated": "2026-12-30",
-      "photo": "img/finds/fb-1351387397039734.jpg"
-    },
-    {
-      "key": "fb-1536348871662174",
-      "want": "tractor",
-      "title": "2023 Kioti PX1052 cab tractor with loader and 4-in-1 bucket, 1,390 hours",
-      "price_aud": 71000,
-      "price_note": "inc GST, ONO",
-      "location": "Swan Hill, VIC",
-      "distance_km": 350,
-      "detail": [
-        "1,390 hours, one owner",
-        "loader with 4-in-1 bucket",
-        "enclosed cab (photo)",
-        "hp not stated in the ad; AgTrader lists a new PX1052 at 105hp",
-        "listed 10 weeks"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/1536348871662174/",
-      "verdict": "strong",
-      "why": "Three-year-old one-owner cab loader tractor at 1,390 hours; 10 weeks listed and ONO leaves room to offer.",
-      "status": "live",
-      "ends": null,
-      "first_seen": "2026-12-28",
-      "updated": "2026-12-30",
-      "photo": "img/finds/fb-1536348871662174.jpg"
+      "photo": "img/finds/fb-1351387397039734.jpg",
+      "ends": null
     },
     {
       "key": "auctionsplus-case-jx100-jindera",
@@ -883,6 +864,33 @@
       "updated": "2026-12-30",
       "photo": "img/finds/auctionsplus-case-jx100-jindera.jpg",
       "photo_url": "https://auctionsplusblob.blob.core.windows.net/apmediaprod/Thumbnails/1639330306296244033_f01b83d3-784d-48ed-b7af-6b31e835ba6f.webp"
+    },
+    {
+      "key": "fb-2824681767906617",
+      "want": "tractor",
+      "title": "2023 Deutz-Fahr Agrofarm 115G with loader in the photo, 920 hours",
+      "price_aud": 65000,
+      "price_note": "was $75,000",
+      "location": "Bolinda, VIC",
+      "distance_km": 390,
+      "detail": [
+        "920 hours",
+        "110hp per seller, 4WD",
+        "loader with pallet forks in the photo, but the ad text does not mention it",
+        "open ROPS canopy, no cab",
+        "excellent condition per seller",
+        "AdBlue not stated",
+        "listed 16 weeks"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/2824681767906617/",
+      "verdict": "decent",
+      "why": "Lowest hours of the used tractors here and $10,000 off; confirm the loader is included before driving 390km, and note there is no cab.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "photo": "img/finds/fb-2824681767906617.jpg"
     }
   ]
 }
