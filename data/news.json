@@ -1,6 +1,150 @@
 [
   {
     "date": "2026-12-30",
+    "ticker": "MACRO",
+    "headline": "Fed minutes: almost all officials expect more rate rises",
+    "summary": "Most said progress on inflation had stalled. A couple saw some merit in a half-point rise in December, but all backed the quarter point. Officials also named a rethink of AI investment as a risk to growth.",
+    "source": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "MARKET",
+    "headline": "Nearly nine in 10 S&P 500 stocks fall by midday Wednesday",
+    "summary": "At noon in New York the S&P 500 was down 0.6% and the chip index 1.1%. All 11 sectors were lower. Security stocks were the main winners.",
+    "source": "https://pro.thestreet.com/stock-market-today/2026-12-30",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "ANTHROPIC",
+    "headline": "SpaceX used Claude to train Grok for over a year, NYT reports",
+    "summary": "Anthropic complained last month and cut off access, the report says. SpaceX staff who trained Grok lost it for good. Anthropic still plans to rent up to $120.5B of computing from SpaceX through 2029.",
+    "source": "https://stockanalysis.com/news/spacex-trained-grok-anthropic-claude/",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "NET",
+    "headline": "Cloudflare up 6.1% at midday to a record as security stocks rally again",
+    "summary": "Traders linked the sector's rise to the theft of Google's Gemini code. Okta, CrowdStrike and Palo Alto also rose about 5-8%. No Cloudflare news was found.",
+    "source": "https://longbridge.com/en/news/310081822",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "1211.HK",
+    "headline": "BYD closes up 6.4% in Hong Kong on 2027 car subsidies",
+    "summary": "It closed at HK$59.25. China will pay up to 6% of an electric car's price next year, capped at 13,000 yuan. The Hang Seng rose 1.0%.",
+    "source": "https://longbridge.com/en/news/310054370",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "GOOGL",
+    "headline": "Google has not said why the Gemini code theft is material",
+    "summary": "CNBC says Google declined to explain, or to say whether model weights were stolen. Google says products work normally and customer data appears untouched.",
+    "source": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "META",
+    "headline": "Meta falls about 2.5% at midday after its AI chief's leaked remarks",
+    "summary": "TipRanks links the fall to the remarks, which were reported on Tuesday. The wider market was also down, with communication stocks the weakest sector.",
+    "source": "https://www.tipranks.com/news/meta-stock-slips-amid-controversial-ai-comments-from-alexandr-wang",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "MU",
+    "headline": "Micron heads for its longest losing run of 2026",
+    "summary": "It had fallen seven sessions in a row to Tuesday, about 17% in all. It was down another 2.1% at midday Wednesday.",
+    "source": "https://www.tipranks.com/news/micron-stock-mu-nears-longest-losing-streak-of-2026-even-as-analyst-downplays-price-fears",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "MARKET",
+    "headline": "Five tech giants seen spending $1.2T in 2027, FT reports",
+    "summary": "The figure covers Amazon, Alphabet, Meta, Microsoft and Oracle, from Visible Alpha estimates. It is more than the rest of the S&P 500 combined. Their 2026 plans total about $820B.",
+    "source": "https://stockanalysis.com/news/big-tech-capex-2027-outspend-sp-500/",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "OPENAI",
+    "headline": "OpenAI's hardware chief won't rule out its own chip factory",
+    "summary": "Richard Ho told Semafor it was not out of the question. He also left open working with Nvidia or Google. No plan was announced.",
+    "source": "https://stockanalysis.com/news/openai-hardware-chief-own-chip-fab/",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "AAPL",
+    "headline": "Apple reported to pay Samsung about 30% more for phone memory",
+    "summary": "The report is from Seoul Economic Daily, citing research firm SigmaIntell. Apple has already guided to a lower gross margin of 45-46% this quarter.",
+    "source": "https://www.tipranks.com/news/apple-reportedly-agrees-to-pay-samsung-30-more-for-memory-chips",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "HOOD",
+    "headline": "KeyBanc calls the stock-perpetuals ruling neutral for Robinhood",
+    "summary": "Robinhood does not offer these contracts, so the pause slows a possible rival. The shares were down about 2.4% at midday.",
+    "source": "https://www.tipranks.com/news/coinbase-and-robinhood-stocks-fall-as-top-analyst-weighs-in-after-court-order-on-stock-perps",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "ASML",
+    "headline": "SK Hynix orders EUR 6.53B of chipmaking machines from ASML",
+    "summary": "The order, about $6.94B, is for DUV machines used to make memory chips. The last one is due by December 31, 2028. The cost equals 5.3% of SK Hynix's total assets at the end of 2025.",
+    "source": "https://stockanalysis.com/news/sk-hynix-asml-duv-scanner-order/",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "SKHY",
+    "headline": "SK Hynix closes down 2.9% in Seoul on the last trading day of 2026",
+    "summary": "It ended at KRW 1,124,000. The US-listed shares were down 1.1% at midday Wednesday in New York.",
+    "source": "https://stockanalysis.com/quote/krx/000660/history/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "CRWV",
+    "headline": "CoreWeave falls 4.6% by midday Wednesday",
+    "summary": "The chip index was down 1.5%. No clear cause was found. The cost of insuring its debt was little changed at about 1,159bp on Tuesday.",
+    "source": "https://stockanalysis.com/stocks/crwv/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "NVDA",
+    "headline": "GPU rent indexes disagree: Ornn's H100 price is down 16% in a month",
+    "summary": "Ornn, built from completed rentals, was $2.68 an hour on December 29, from $3.20 thirty days earlier. Silicon Data's index was $3.16, about 3% above late November.",
+    "source": "https://data.ornn.com/markets/h100-sxm",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "MACRO",
+    "headline": "US oil falls to about $77 after stockpiles jump",
+    "summary": "US crude stocks rose 4.96 million barrels last week, the most since early August. A fall was expected. It was oil's fifth daily drop in a row.",
+    "source": "https://tradingeconomics.com/commodity/crude-oil",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "MACRO",
+    "headline": "Chicago business index slows to 53.9 in December",
+    "summary": "It was 57.4 in November, and about 56.6 was expected. Above 50 still means growth. Its prices measure fell 11 points to the lowest since March.",
+    "source": "https://tradingeconomics.com/united-states/chicago-pmi",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-30",
     "ticker": "MARKET",
     "headline": "Chip shares pull Seoul down 1.7% on its last trading day of 2026",
     "summary": "Prices are from afternoon trade, before the close. SK Hynix was down 3.5% and Samsung 2.8%. Hong Kong rose 0.9%, helped by electric car makers, and Japan's Nikkei rose 0.4%.",
@@ -494,149 +638,5 @@
     "summary": "The beta is for paid US users and asks for approval at each sign-in by default. AppleInsider advised leaving it off because of hijacking risk.",
     "source": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
     "impact": "neutral"
-  },
-  {
-    "date": "2026-12-25",
-    "ticker": "MACRO",
-    "headline": "Tokyo core inflation rises to 3.1% in December",
-    "summary": "That is up from 2.9% but just under the 3.2% forecast. It supports further Bank of Japan hikes.",
-    "source": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-24",
-    "ticker": "SKHY",
-    "headline": "TrendForce expects Samsung to pass SK Hynix in AI memory revenue in 2027",
-    "summary": "It sees SK Hynix's share of HBM revenue falling from 45% to 32%, and Samsung's rising from 34% to 40%. Micron edges up from 21% to 23%. It says SK Hynix's Nvidia supply terms hold its prices down.",
-    "source": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-24",
-    "ticker": "BABA",
-    "headline": "US and China extend their trade truce six months to July 10, 2027",
-    "summary": "It had been due to end January 10. A US official said it does not cover export controls.",
-    "source": "https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-24",
-    "ticker": "META",
-    "headline": "Dutch court bans sales of Meta's camera glasses over privacy",
-    "summary": "The ban applies at once, with penalties capped at 30M euros in total. The rulings are interim and Meta can appeal.",
-    "source": "https://stockanalysis.com/news/dutch-court-bans-meta-smart-glasses-sales/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-24",
-    "ticker": "MU",
-    "headline": "Micron takes 9.6% of Wolfspeed in a $200M investment",
-    "summary": "It is part of a $600M deal. Leasing Wolfspeed's space could let Micron start advanced chip packaging in the US by 2028.",
-    "source": "https://finance.yahoo.com/technology/ai/articles/micron-quietly-targets-one-ais-163013079.html",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-24",
-    "ticker": "ANTHROPIC",
-    "headline": "Anthropic jumps 10.9% on Dec 23, then gains 2.7% to a record close",
-    "summary": "Jefferies repeated its top-pick call with a $165 target, and AI stocks rebounded. The next share unlock, up to 303M shares, is January 5.",
-    "source": "https://journalarta.com/en/2026/12/24/anthropic-jumps-10-9-after-jefferies-renews-top-pick-call/",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-24",
-    "ticker": "HOOD",
-    "headline": "Robinhood grants its CEO a stock award that needs at least $278 a share to start paying",
-    "summary": "Vlad Tenev could earn 20.75M shares by 2038, with the top tier at $834. Shareholders did not vote, and Robinhood does not consider any tier probable.",
-    "source": "https://247wallst.com/investing/2026/12/24/vlad-tenevs-17-billion-robinhood-award-needs-hood-stock-at-834/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-24",
-    "ticker": "SKHY",
-    "headline": "SK Hynix to put $10B into an outside AI and chip fund in 2027",
-    "summary": "The cash goes in quarterly and equals about 14% of its net cash. No investments have been named.",
-    "source": "https://stockanalysis.com/news/sk-hynix-10b-ai-chip-fund/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-24",
-    "ticker": "AVGO",
-    "headline": "Broadcom CEO and a linked trust sell about $17.2M of shares",
-    "summary": "The sales were on December 21 and 23. The filing does not say why.",
-    "source": "https://www.tipranks.com/news/broadcom-ceo-sells-17-2m-in-shares-should-investors-worry",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-24",
-    "ticker": "MARKET",
-    "headline": "S&P 500 up 1.8% for the week; chip index down 4.4%",
-    "summary": "The S&P 500 closed 0.7% higher in Thursday's short session, while the chip index slipped 0.9%. Futures put a January Fed hike at 85%.",
-    "source": "https://pro.thestreet.com/market-commentary/sp-500-clears-its-200-day-average-as-two-breadth-records-are-set",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-23",
-    "ticker": "NVDA",
-    "headline": "TrendForce cuts its 2027 AI server growth forecast to 28-29%",
-    "summary": "It expects growth of about 8% in 2028. It cites tighter US export controls, data-centre policy and part shortages.",
-    "source": "https://www.trendforce.com/presscenter/news/20261223-13370.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-23",
-    "ticker": "NVDA",
-    "headline": "NYT: SpaceX on track to spend about $250B on Nvidia chips in 2027",
-    "summary": "That would be roughly a third of Nvidia's projected sales for the year. It rests on one unnamed source and is not a confirmed order.",
-    "source": "https://finance.yahoo.com/technology/ai/articles/spacex-reportedly-plans-buy-250-174430370.html",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-23",
-    "ticker": "NVDA",
-    "headline": "Reuters: China weighs a rare earth export ban in reply to the chip bill",
-    "summary": "It may also extend controls to foreign chipmaking tools that contain Chinese rare earths. Reuters could not establish that anything has been decided.",
-    "source": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-23",
-    "ticker": "ANTHROPIC",
-    "headline": "Outside audit finds gaps in Anthropic's controls on its own AI agents",
-    "summary": "Safety lab METR ran 861 simulated escape attempts and about 85% were not blocked. Anthropic said it would update its controls.",
-    "source": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-23",
-    "ticker": "NET",
-    "headline": "Cloudflare says cyberattack response calls are up 3,000% since December 1",
-    "summary": "It blames hackers using autonomous AI tools. It gave no customer numbers or revenue figures.",
-    "source": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-23",
-    "ticker": "1211.HK",
-    "headline": "BYD's Hungary plant reported to have paused pre-production until January 11",
-    "summary": "Workers blamed a lack of heating; BYD has not confirmed it. Mass production is due in 2027, and cars built there would avoid the EU's 17% extra duty.",
-    "source": "https://carnewschina.com/2026/12/23/byds-hungary-plant-halts-pre-production-until-january-11-report-says/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-23",
-    "ticker": "1211.HK",
-    "headline": "BYD's fastest chargers slip about a year in Australia, to late 2027",
-    "summary": "A wider rollout is expected in 2028. Germany's target of 300 stations by the end of 2026 has not produced a public network.",
-    "source": "https://carnewschina.com/2026/12/23/byd-1500kw-flash-charging-delay-germany-australia/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-23",
-    "ticker": "MACRO",
-    "headline": "US core PCE inflation rises to 3.4%, highest since November 2023",
-    "summary": "Core prices rose 0.2% in the month, as expected; headline inflation eased to 3.8% from 3.9%. Q3 GDP growth stayed at 4.3%.",
-    "source": "https://www.devdiscourse.com/article/international/4025271-wrapup-1-monthly-us-pce-inflation-slows-in-november-but-price-pressures-remain-elevated",
-    "impact": "negative"
   }
 ]
