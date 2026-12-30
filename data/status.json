@@ -1,141 +1,141 @@
 {
-  "as_of": "2026-12-29T18:15",
-  "market_summary": "US stocks slipped by midday Tuesday: at noon in New York the S&P 500 and Nasdaq were each down 0.3%, and the chip index was down 1.5% with all 30 members lower. The 10-year yield rose to about 5.06%, on course for its first year-end above 5% since 2001. A 7-year US debt auction drew thinner bids than in November, and a January 27 Fed hike is about 83% priced in. US oil slipped to about $80 after topping $81; Iran says it will not negotiate until sanctions and the US naval blockade are lifted. China has still named no response to the US chip bill, which becomes law around January 1. Next: Chicago PMI Thursday 12:45am AEST and Fed minutes Thursday 5am.",
+  "as_of": "2026-12-30T06:11",
+  "market_summary": "US stocks fell for a second day on Tuesday: S&P 500 down 0.3%, Nasdaq down 0.6%, and the chip index down 1.9%. The 10-year yield ended near 5.06% after a $44B 7-year debt auction drew its lowest bid ratio since December 2021. A January Fed hike is about 84% priced in. On Wednesday afternoon in Asia, chip shares pulled Seoul down about 1.7%, while Hong Kong rose about 0.9% on China's 2027 electric car subsidies. US oil slipped to about $78 after an industry report showed a large rise in US stockpiles, even as Axios said Trump is weighing new strikes on Iran. Next: Chicago PMI Thursday 12:45am AEST and Fed minutes Thursday 5am.",
   "takes": {
     "AMZN": {
       "take": "hold",
-      "reason": "Down 0.3% at midday Tuesday, in line with the S&P 500. No material company news found. Next results are February 4 (estimated).",
-      "price_usd": 273.09,
-      "updated": "2026-12-29",
-      "pe_forward": 27.58,
+      "reason": "Flat on Tuesday (down 0.02%) while the S&P 500 fell 0.3%. No material company news found. Next results are February 4 (estimated).",
+      "price_usd": 273.99,
+      "updated": "2026-12-30",
+      "pe_forward": 27.68,
       "source": "https://stockanalysis.com/stocks/amzn/"
     },
     "AXOS": {
       "take": "hold",
-      "reason": "Down 0.5% at midday Tuesday, with no new company news found. Next results are January 28; forward PE about 8.",
-      "price_usd": 80.44,
-      "updated": "2026-12-29",
+      "reason": "Down 0.5% on Tuesday, with no new company news found. Next results are January 28; forward PE about 8.",
+      "price_usd": 80.42,
+      "updated": "2026-12-30",
       "pe_forward": 7.99,
       "source": "https://stockanalysis.com/stocks/ax/"
     },
     "BABA": {
       "take": "hold",
-      "reason": "Down 1.6% at midday Tuesday, with no clear cause found. The US chip bill becomes law around January 1, and China has threatened a response but named none.",
-      "price_usd": 81.94,
-      "updated": "2026-12-29",
-      "pe_forward": 9.86,
-      "source": "https://stockanalysis.com/stocks/baba/statistics/"
+      "reason": "Down 1.9% on Tuesday in New York, then up 1.6% in Hong Kong on Wednesday afternoon. The US chip bill becomes law around January 1, and China has promised a response.",
+      "price_usd": 81.68,
+      "updated": "2026-12-30",
+      "pe_forward": 9.65,
+      "source": "https://stockanalysis.com/quote/hkg/9988/history/"
     },
     "ENPH": {
       "take": "watch",
-      "reason": "Down 2.2% at midday Tuesday, giving back most of Monday's 3.2% gain. No company news or clear cause found. Next results are February 2 (estimated).",
-      "price_usd": 21.95,
-      "updated": "2026-12-29",
-      "pe_forward": 20.86,
+      "reason": "Down 1.5% on Tuesday, after gaining 3.2% on Monday. No company news or clear cause found. Next results are February 2 (estimated).",
+      "price_usd": 22.12,
+      "updated": "2026-12-30",
+      "pe_forward": 21.02,
       "source": "https://stockanalysis.com/stocks/enph/"
     },
     "FIGR": {
       "take": "hold",
-      "reason": "Down 4.4% at midday Tuesday, the largest fall among the holdings, after losing 2.8% Monday. No company news or confirmed cause found.",
-      "price_usd": 25.0,
-      "updated": "2026-12-29",
-      "pe_forward": 16.62,
-      "source": "https://stockanalysis.com/stocks/figr/statistics/"
+      "reason": "Down 4.3% on Tuesday, after losing 2.8% on Monday. No company news or confirmed cause found.",
+      "price_usd": 25.02,
+      "updated": "2026-12-30",
+      "pe_forward": 16.58,
+      "source": "https://stockanalysis.com/stocks/figr/"
     },
     "GOOGL": {
       "take": "hold",
-      "reason": "Down 1.3% at midday Tuesday. Google said an attacker copied code from two Gemini AI models on December 24-25. It found no sign that customer data was accessed.",
-      "price_usd": 286.41,
-      "updated": "2026-12-29",
-      "pe_forward": 20.78,
-      "source": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+      "reason": "Down 1.6% on Tuesday after reporting the theft of Gemini AI code to the SEC as a material incident. The filing gives no estimate of the cost. The FT says the FBI is investigating.",
+      "price_usd": 285.55,
+      "updated": "2026-12-30",
+      "pe_forward": 20.72,
+      "source": "https://stockanalysis.com/news/google-gemini-model-code-stolen-breach/"
     },
     "LDI": {
       "take": "watch",
-      "reason": "Down 2.0% at midday Tuesday, with no new company news found. Still far below the NYSE's $1 minimum, with about eight weeks left to fix it; speculative only.",
-      "price_usd": 0.3257,
-      "updated": "2026-12-29",
-      "source": "https://stockanalysis.com/stocks/ldi/statistics/"
+      "reason": "Down 0.2% on Tuesday, with no new company news found. Still far below the NYSE's $1 minimum, with about eight weeks left to fix it; speculative only.",
+      "price_usd": 0.3318,
+      "updated": "2026-12-30",
+      "source": "https://stockanalysis.com/stocks/ldi/"
     },
     "META": {
       "take": "hold",
-      "reason": "Down 0.6% at midday Tuesday. Mark Zuckerberg is due to testify at a House hearing on AI rules on February 9. Next results are January 27 (estimated).",
-      "price_usd": 724.76,
-      "updated": "2026-12-29",
-      "pe_forward": 22.31,
-      "source": "https://stockanalysis.com/stocks/meta/"
+      "reason": "Down 1.0% on Tuesday. AI chief Alexandr Wang apologised for language in leaked private remarks about AI replacing people. Next results are January 27 (estimated).",
+      "price_usd": 722.07,
+      "updated": "2026-12-30",
+      "pe_forward": 22.22,
+      "source": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     },
     "MRVL": {
       "take": "hold",
-      "reason": "Down 1.2% at midday Tuesday, slightly less than the chip index, which fell about 1.5%. No new company news found.",
-      "price_usd": 159.9,
-      "updated": "2026-12-29",
-      "pe_forward": 21.23,
+      "reason": "Down 1.4% on Tuesday, less than the chip index, which fell 1.9%. No new company news found.",
+      "price_usd": 159.62,
+      "updated": "2026-12-30",
+      "pe_forward": 21.22,
       "source": "https://stockanalysis.com/stocks/mrvl/"
     },
     "MU": {
       "take": "hold",
-      "reason": "Down 3.6% at midday Tuesday. TrendForce expects memory price rises to slow next quarter and flash storage prices to fall. Rival CXMT is also now off the Pentagon's military list.",
-      "price_usd": 719.56,
-      "updated": "2026-12-29",
-      "pe_forward": 3.73,
-      "source": "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+      "reason": "Down 4.5% on Tuesday, the largest fall in the S&P 500. TrendForce expects memory price rises to slow next quarter, and rival CXMT is off the Pentagon's military list.",
+      "price_usd": 712.35,
+      "updated": "2026-12-30",
+      "pe_forward": 3.7,
+      "source": "https://pro.thestreet.com/stock-market-today/2026-12-29"
     },
     "NFLX": {
       "take": "hold",
-      "reason": "Down 1.5% at midday Tuesday, matching Monday's fall. No new company news or clear cause found. Q4 results are January 21.",
-      "price_usd": 63.62,
-      "updated": "2026-12-29",
-      "pe_forward": 17.77,
+      "reason": "Down 2.4% on Tuesday, after losing 1.5% on Monday. No new company news or clear cause found. Q4 results are January 21.",
+      "price_usd": 63.03,
+      "updated": "2026-12-30",
+      "pe_forward": 17.6,
       "source": "https://stockanalysis.com/stocks/nflx/"
     },
     "NVDA": {
       "take": "hold",
-      "reason": "Down 1.2% at midday Tuesday, when all 30 stocks in the chip index were lower. No material company news found; the China chip bill becomes law around January 1.",
+      "reason": "Down 1.2% on Tuesday, less than the chip index, which fell 1.9%. No material company news found; the China chip bill becomes law around January 1.",
       "price_usd": 140.11,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "pe_forward": 9.71,
-      "source": "https://stockanalysis.com/stocks/nvda/statistics/"
+      "source": "https://stockanalysis.com/stocks/nvda/"
     },
     "RKT": {
       "take": "hold",
-      "reason": "Down 1.9% at midday Tuesday. Home price growth in 20 large US cities slowed to 2.4% in October, as forecast. No company news found.",
-      "price_usd": 15.33,
-      "updated": "2026-12-29",
-      "pe_forward": 26.69,
-      "source": "https://tradingeconomics.com/united-states/case-shiller-home-price-index-yoy"
+      "reason": "Down 2.6% on Tuesday, with no company news found. The 10-year yield, which influences mortgage rates, stayed above 5%.",
+      "price_usd": 15.22,
+      "updated": "2026-12-30",
+      "pe_forward": 26.48,
+      "source": "https://stockanalysis.com/stocks/rkt/"
     },
     "TSM": {
       "take": "hold",
-      "reason": "Down 1.1% at midday Tuesday in New York. A Taiwanese newspaper reported a record $80B spending plan for 2027; TSMC has not confirmed it. Next results January 14.",
-      "price_usd": 344.17,
-      "updated": "2026-12-29",
-      "pe_forward": 16.52,
-      "source": "https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/"
+      "reason": "Down 1.6% on Tuesday in New York, then up 1.6% in Taipei on Wednesday. The reported record 2027 spending plan is still not confirmed by TSMC. Next results January 14.",
+      "price_usd": 342.59,
+      "updated": "2026-12-30",
+      "pe_forward": 16.47,
+      "source": "https://stockanalysis.com/quote/tpe/2330/history/"
     },
     "STRIPE": {
       "take": "hold",
       "reason": "No new tender or round found. Reported talks above $200B are not confirmed as closed; the last confirmed valuation is $159B, from February.",
       "price_usd": null,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "mark_multiple": 2.27,
       "source": "https://stockanalysis.com/private/stripe/"
     },
     "OPENAI": {
       "take": "hold",
-      "reason": "No new round found; the latest valuation is still $1.25T, from November. Sam Altman is due to testify at a House hearing on AI rules on February 9.",
+      "reason": "No new round found; the latest valuation is still $1.25T, from November. Broadcom is reported to be lending Oracle up to $15.7B to buy OpenAI's own AI chip.",
       "price_usd": null,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "mark_multiple": 7.96,
-      "source": "https://stockanalysis.com/private/openai/"
+      "source": "https://stockanalysis.com/news/oracle-broadcom-loan-openai-jalapeno-chips/"
     }
   },
   "headlines": [
-    "Midday Tuesday in New York: S&P 500 down 0.3%, chip index down 1.5%. All 14 listed holdings were lower.",
-    "Micron fell 3.6% as TrendForce forecast slower memory price rises next quarter and falling flash prices. Figure fell 4.4%, no confirmed cause.",
-    "Google said an attacker copied code from two Gemini AI models over Christmas. Alphabet was down 1.3%.",
-    "TSMC is reported to plan a record $80B of spending in 2027. It has not confirmed this; shares were down 1.1%.",
-    "The 10-year yield rose to 5.06% and a 7-year US debt auction drew thinner bids than in November.",
-    "No take or pick changes. Next: Fed minutes Thursday 5am AEST; China chip bill becomes law around January 1."
+    "Tuesday's US close: S&P 500 down 0.3%, chip index down 1.9%. All 14 listed holdings fell; Micron was worst, down 4.5%.",
+    "SK Hynix pick cut from accumulate to watch: TrendForce expects Samsung to pass it in AI memory revenue in 2027. No take changes.",
+    "Alphabet fell 1.6% after Google said Gemini code was stolen. The FT says the FBI is investigating.",
+    "Broadcom is reported to be lending Oracle up to $15.7B to buy OpenAI's own chip. The companies have not confirmed it.",
+    "BYD was up 6.8% in Hong Kong on Wednesday afternoon after China announced 2027 electric car subsidies.",
+    "Next: Fed minutes Thursday 5am AEST. A January 27 rate rise is about 84% priced in."
   ]
 }

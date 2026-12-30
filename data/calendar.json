@@ -1,26 +1,6 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "events": [
-    {
-      "key": "2026-12-28-boj-summary-of-opinions",
-      "date": "2026-12-28",
-      "time": "9:50am AEST (released)",
-      "ticker": "MACRO",
-      "title": "BoJ summary of opinions, Dec 17-18 meeting",
-      "type": "central_bank",
-      "why": "Leans towards more hikes, no timetable; yen is near 162 per dollar",
-      "link": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/"
-    },
-    {
-      "key": "2026-12-28-us-goods-trade",
-      "date": "2026-12-28",
-      "time": "8:30am ET = 11:30pm AEST Mon (released)",
-      "ticker": "MACRO",
-      "title": "US goods trade balance and inventories (Nov)",
-      "type": "macro",
-      "why": "Record $162.7B deficit, from $149.7B; about $146B was expected",
-      "link": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
-    },
     {
       "key": "2026-12-29-us-7yr-auction",
       "date": "2026-12-29",
@@ -69,6 +49,16 @@
       "title": "Chicago PMI (Dec)",
       "type": "macro",
       "why": "About 56.6 expected, from 57.4",
+      "link": "https://pro.thestreet.com/market-commentary/the-week-ahead-santas-window-is-open-will-the-next-buyers-please-step-up"
+    },
+    {
+      "key": "2026-12-30-eia-crude",
+      "date": "2026-12-30",
+      "time": "10:30am ET = 1:30am AEST Thu",
+      "title": "US weekly crude oil stockpiles",
+      "ticker": "MACRO",
+      "type": "macro",
+      "why": "An industry report showed an 8.5M barrel rise; official data will confirm it or not.",
       "link": "https://pro.thestreet.com/market-commentary/the-week-ahead-santas-window-is-open-will-the-next-buyers-please-step-up"
     },
     {
@@ -200,6 +190,16 @@
       "type": "macro",
       "why": "Labour demand ahead of the jobs report",
       "link": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    },
+    {
+      "key": "2027-01-05-stock-perps-deadline",
+      "date": "2027-01-05",
+      "time": "TBC",
+      "title": "CFTC deadline to comply with the order halting single-stock perpetual futures",
+      "ticker": "MARKET",
+      "type": "other",
+      "why": "A judge froze the approvals held by Coinbase, Kalshi and Bitnomial.",
+      "link": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
     },
     {
       "key": "2027-01-05-nvda-ces",
