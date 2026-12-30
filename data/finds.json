@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-29T12:38",
-  "summary": "A quiet day. All 30 live finds were re-opened and are still for sale at the same prices; none sold. The new listings either lack a loader, are too far away or do not state a width, so nothing displaced the current list.",
+  "as_of": "2026-12-30T00:32",
+  "summary": "A quiet day with one good tractor: a 2021 Deutz-Fahr with loader at Cohuna. Discs finally have two options with the width stated, both new. One disc sold; asking prices on everything else have not moved.",
   "headlines": [
-    "No change to the list: all 30 finds still for sale, no price moves, none sold.",
-    "Best tractor to call: 2013 John Deere 5093E with loader, 1,748 hours, 93hp, $70,000 ONO, Culcairn, 260km.",
-    "New but no loader: New Holland TD5.100 cab, 2,100 hours, $45,000, Shepparton, listed 4 days.",
-    "Best diesel buy: 1,000 L trailer with 12V pump, $700 + GST, Warburn, 30km.",
-    "Auction to watch: Case JX100 with loader, 1,860 hours, Jindera, 28 January, no buyer premium."
+    "Tractor: 2021 Deutz-Fahr 115hp, cab, loader, 2,272 hours, $70,000 + GST, Cohuna, about 270km.",
+    "Discs: new Serafin 28-plate, 3.2m, 100-110hp, $20,845 inc GST. Clears every must; NSW yard not stated.",
+    "Discs: new 24-plate, 2.5m, $7,890 at Seymour, about 330km. Rated 70-100hp, needs assembling.",
+    "Sold: the Baldan 28-plate disc at Myrtleford, last asking $7,000.",
+    "Rippers, diesel tanks and homes: nothing better than what is listed, and no price changes."
   ],
   "finds": [
     {
@@ -31,7 +31,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-28",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1464338232242193.jpg"
     },
     {
@@ -52,7 +52,7 @@
       "why": "Cheapest single-tyne on the list; pair it with a trip to Young.",
       "status": "live",
       "first_seen": "2026-11-18",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/gumtree-1325743618.jpg",
       "photo_url": "https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/b82c8503-83fc-44b0-a0fe-e0b325ddbcbf.jpg",
       "price_note": null,
@@ -81,7 +81,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-10-02",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1529309308826340.jpg"
     },
     {
@@ -96,8 +96,7 @@
         "single tine",
         "3-point linkage",
         "used, good",
-        "no hp, shank size or depth stated",
-        "listed a week"
+        "no hp, shank size or depth stated"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1037189516096349/",
@@ -106,7 +105,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1037189516096349.jpg"
     },
     {
@@ -132,7 +131,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-22",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-2195826834341154.jpg"
     },
     {
@@ -158,7 +157,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1092320053284936.jpg"
     },
     {
@@ -184,7 +183,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1032322419300052.jpg"
     },
     {
@@ -200,7 +199,8 @@
         "condition: used, good",
         "selling because it is not big enough",
         "no pump or tall stand mentioned",
-        "listed 11 weeks"
+        "listed 11 weeks",
+        "ad says it was in use until about a month before listing"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1680015046874285/",
@@ -208,7 +208,7 @@
       "why": "850 L for $400 and used for diesel by the seller; listed 11 weeks, so ask when it was last in use. Budget for a pump or a stand.",
       "status": "live",
       "first_seen": "2026-12-23",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1680015046874285.jpg",
       "price_note": null,
       "ends": null
@@ -234,7 +234,7 @@
       "why": "The tank-and-stand option for $500: gravity feeds a tractor with no pump, but it's rusty, so check inside for scale and leaks.",
       "status": "live",
       "first_seen": "2026-10-22",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-2603503066789216.jpg",
       "price_note": null,
       "ends": null
@@ -261,7 +261,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1095393676546465.jpg"
     },
     {
@@ -285,7 +285,7 @@
       "why": "1000 L towable cart with a 12V pump, 30km away, at under half the price of the Coleambally cart; listed in June, so ring to check it's still there.",
       "status": "live",
       "first_seen": "2026-10-22",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/farmtender-131044.jpg",
       "photo_url": "https://media.farmtender.com.au/listings/6a1e4a4435776/large/f868ee7c47b91b576f64d7284c0e5140.jpg",
       "ends": null
@@ -335,7 +335,7 @@
       "why": "Cheap tank and stand that has already held fuel; ask about leaks and rust inside.",
       "status": "live",
       "first_seen": "2026-12-29",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-971618729223076.jpg"
     },
     {
@@ -364,6 +364,34 @@
       "photo": "img/finds/fb-2263123111302406.jpg"
     },
     {
+      "key": "fms-oag-ad-26490272",
+      "want": "offset-discs",
+      "title": "New Serafin Eco Offset, 28 plates, 3.2m",
+      "price_aud": 20845,
+      "price_note": "inc GST, excl. government charges; freight not stated",
+      "location": "NSW dealer, town not stated",
+      "distance_km": null,
+      "detail": [
+        "new, fully assembled",
+        "28 plates, 26 inch x 6mm scalloped",
+        "3.2m cut",
+        "about 2,270kg",
+        "100-110hp",
+        "oil bath bearings",
+        "12-month warranty",
+        "dealer (02) 8556 4262, stock DISY28"
+      ],
+      "source": "Farmmachinerysales",
+      "url": "https://www.farmmachinerysales.com.au/items/details/serafin-eco-offset-3-2m-28-plate-disc-new/OAG-AD-26490272/",
+      "verdict": "strong",
+      "why": "The only disc on the list with plates, width and hp all stated and all inside your limits; you pay new money for that.",
+      "status": "live",
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "photo": "img/finds/fms-oag-ad-26490272.jpg",
+      "photo_url": "https://farmmachinerysales.pxcrush.net/farmmachinerysales/cars/dealer/7wew2ah46msptocpih45rkukv.jpg"
+    },
+    {
       "key": "fb-1605224174739541",
       "want": "offset-discs",
       "title": "26-plate trailing offset discs, no ram",
@@ -382,7 +410,7 @@
       "why": "A third of the price of the next-cheapest disc; budget a lift ram and check width is under 3.5 m.",
       "status": "live",
       "first_seen": "2026-11-08",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1605224174739541.jpg",
       "price_note": null,
       "ends": null
@@ -436,33 +464,8 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-22",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1132205929441280.jpg"
-    },
-    {
-      "key": "fb-881842591013684",
-      "want": "offset-discs",
-      "title": "Jarrett 24-plate trailing offset discs with ram",
-      "price_aud": 5000,
-      "location": "Bendigo, VIC",
-      "distance_km": 380,
-      "detail": [
-        "24 plates",
-        "trailing, hydraulic ram fitted",
-        "width not stated",
-        "used, good",
-        "no Message button on the listing 29 Dec"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/881842591013684/",
-      "verdict": "decent",
-      "why": "Australian-made 24-plate set complete with ram at $5,000; seller is not taking messages right now, and width needs confirming.",
-      "status": "live",
-      "first_seen": "2026-12-18",
-      "updated": "2026-12-29",
-      "photo": "img/finds/fb-881842591013684.jpg",
-      "price_note": null,
-      "ends": null
     },
     {
       "key": "fb-1604997067959313",
@@ -485,31 +488,8 @@
       "why": "Known maker with 24 plates and $450 off, but 370km away; ask for the width.",
       "status": "live",
       "first_seen": "2026-12-29",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1604997067959313.jpg"
-    },
-    {
-      "key": "fb-1125242527170602",
-      "want": "offset-discs",
-      "title": "28-plate Napier Grasslands offset disc plough",
-      "price_aud": 5500,
-      "price_note": "negotiable",
-      "location": "Swan Hill, VIC",
-      "distance_km": 350,
-      "detail": [
-        "28 plates",
-        "used, fair condition",
-        "tyres need replacing",
-        "width not stated"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/1125242527170602/",
-      "verdict": "decent",
-      "why": "Right plate count at the cheap end, but the width is not stated and it needs tyres.",
-      "status": "sold",
-      "first_seen": "2026-12-18",
-      "updated": "2026-12-22",
-      "photo": "img/finds/fb-1125242527170602.jpg"
     },
     {
       "key": "fb-1096043223368086",
@@ -534,7 +514,7 @@
       "why": "Closest used 28-plate, with the bearing work done. Measure the width and check plate wear in person.",
       "status": "live",
       "first_seen": "2026-09-28",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "ends": null,
       "photo": "img/finds/fb-1096043223368086.jpg"
     },
@@ -558,12 +538,38 @@
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1730861284788002/",
       "verdict": "decent",
-      "why": "A proper heavy Brazilian 28-plate at a third of new, but it sits at the top of the hp range and needs about $3,800 in plates to bite like new.",
-      "status": "live",
+      "why": "Facebook now shows it out of stock with no Message button. Last asking price $7,000.",
+      "status": "sold",
       "first_seen": "2026-10-13",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1730861284788002.jpg",
       "ends": null
+    },
+    {
+      "key": "fb-1576107450589526",
+      "want": "offset-discs",
+      "title": "New 24-plate trailing offset disc, 2.5m (1BZ-2.5)",
+      "price_aud": 7890,
+      "price_note": null,
+      "location": "Seymour, VIC",
+      "distance_km": 330,
+      "detail": [
+        "new, in stock",
+        "24 plates, 660mm",
+        "2.5m working width, 2.81m overall",
+        "1,350kg",
+        "hydraulic wheel lift",
+        "seller says 70-100hp",
+        "comes unassembled in a crate"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1576107450589526/",
+      "verdict": "decent",
+      "why": "New 24-plate with the width stated for $7,890; light for a tractor over 100hp, and you put it together.",
+      "status": "live",
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "photo": "img/finds/fb-1576107450589526.jpg"
     },
     {
       "key": "fb-1117657974131225",
@@ -588,7 +594,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-09-30",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1117657974131225.jpg"
     },
     {
@@ -614,7 +620,7 @@
       "why": "Premium model from the same Cobram dealer with the kitchen fitted; it clears every must and every prefer at 180km.",
       "status": "live",
       "first_seen": "2026-09-28",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "price_note": "plus GST if applicable",
       "ends": null,
       "photo": "img/finds/fb-1729183591520678.jpg"
@@ -638,7 +644,7 @@
       "why": "Same 2-bed-plus-bathroom spec as the Cobram units at $24,000, 210km away.",
       "status": "live",
       "first_seen": "2026-12-19",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1380957247340183.jpg",
       "price_note": null,
       "ends": null
@@ -665,7 +671,7 @@
       "why": "Nearest finished 2-bedroom on the list; the ad also says to message for pricing, so confirm $25,900 and where the unit is.",
       "status": "live",
       "first_seen": "2026-12-29",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1488151552831255.jpg"
     },
     {
@@ -691,7 +697,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-28",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1455605906537369.jpg"
     },
     {
@@ -717,33 +723,8 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1087970224119007.jpg"
-    },
-    {
-      "key": "fb-4498847773713057",
-      "want": "portable-home",
-      "title": "2010 homemade container home, bunk room, kitchenette, lounge, toilet and shower",
-      "price_aud": 15000,
-      "price_note": "still marked Pending on Facebook 21 Dec - likely under offer",
-      "location": "Young, NSW",
-      "distance_km": 250,
-      "detail": [
-        "2010 build, homemade",
-        "bunk bed room",
-        "kitchenette with lounge and dining",
-        "toilet and shower",
-        "sold as transportable",
-        "size not stated"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/4498847773713057/",
-      "verdict": "stretch",
-      "why": "Listing now shows Pending - likely to go; only worth a call if the sale falls through.",
-      "status": "sold",
-      "first_seen": "2026-10-27",
-      "updated": "2026-12-22",
-      "photo": "img/finds/fb-4498847773713057.jpg"
     },
     {
       "key": "m4u-1022254",
@@ -766,7 +747,7 @@
       "why": "5-year warranty, no hours and a 1,300kg loader for $51,990; the unknown is freight.",
       "status": "live",
       "first_seen": "2026-11-27",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/m4u-1022254.jpg",
       "photo_url": "https://media.machines4u.com.au/machinery/54/1022254/LOVOL-90HP-4WD-A-C-Cabin-Tractor-with-4-in-1-Bucket-Shuttle-Shift-1-300kg_73310205.i.jpg",
       "ends": null
@@ -795,37 +776,9 @@
       "why": "Cheapest used cab-and-loader tractor on the list, with 1,805 hours; ask which yard it is in.",
       "status": "live",
       "first_seen": "2026-12-23",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fms-oag-ad-26653764.jpg",
       "photo_url": "https://farmmachinerysales.pxcrush.net/farmmachinerysales/cars/dealer/982uo49ykr81gpmmoyllrbwe8.jpg",
-      "ends": null
-    },
-    {
-      "key": "fms-oag-ad-26454217",
-      "want": "tractor",
-      "title": "New UHI AUPAX 5120-X (Lovol) 120hp cab tractor with loader and 4-in-1 bucket",
-      "price_aud": 69990,
-      "price_note": "excl. government charges; also on Machines4u at $63,627 ex GST; freight not stated",
-      "location": "Victorian dealer, town not stated",
-      "distance_km": null,
-      "detail": [
-        "new",
-        "120hp, 4WD",
-        "A/C cab",
-        "TZ08D loader, 1,200kg rated, 4-in-1 bucket",
-        "12x12 synchro, wet brakes, 3 remotes",
-        "4,882kg without loader",
-        "warranty terms and AdBlue not stated"
-      ],
-      "source": "Farmmachinerysales",
-      "url": "https://www.farmmachinerysales.com.au/items/details/uhi-aupax-5120-x/OAG-AD-26454217/",
-      "verdict": "strong",
-      "why": "120hp, new, with cab and loader for $69,990; get freight and warranty in writing.",
-      "status": "live",
-      "first_seen": "2026-12-23",
-      "updated": "2026-12-29",
-      "photo": "img/finds/fms-oag-ad-26454217.jpg",
-      "photo_url": "https://farmmachinerysales.pxcrush.net/farmmachinerysales/industry/dealer/bvrzgl45auu2pzeyuikshwpzq.jpg",
       "ends": null
     },
     {
@@ -850,9 +803,35 @@
       "why": "Clears every must at the top of the band: JD loader tractor under 2,000 hours, 260km away, and the price is ONO.",
       "status": "live",
       "first_seen": "2026-11-15",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1450344739854512.jpg",
       "ends": null
+    },
+    {
+      "key": "fb-1351387397039734",
+      "want": "tractor",
+      "title": "2021 Deutz-Fahr AF 115GS cab tractor with loader, 2,272 hours",
+      "price_aud": 70000,
+      "price_note": "+ GST, so $77,000 inc GST",
+      "location": "Cohuna, VIC",
+      "distance_km": 270,
+      "detail": [
+        "2,272 hours",
+        "115hp",
+        "loader with forks and bucket",
+        "enclosed cab (photo)",
+        "excellent condition per seller, a retired dairy farmer",
+        "AdBlue not stated",
+        "listed 3 weeks"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1351387397039734/",
+      "verdict": "strong",
+      "why": "A five-year-old 115hp cab tractor with loader that clears every must, but GST takes it to $77,000, near the top of the band.",
+      "status": "live",
+      "first_seen": "2026-12-30",
+      "updated": "2026-12-30",
+      "photo": "img/finds/fb-1351387397039734.jpg"
     },
     {
       "key": "fb-1536348871662174",
@@ -876,7 +855,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-28",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/fb-1536348871662174.jpg"
     },
     {
@@ -901,7 +880,7 @@
       "status": "live",
       "ends": "2027-01-28",
       "first_seen": "2026-12-18",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "photo": "img/finds/auctionsplus-case-jx100-jindera.jpg",
       "photo_url": "https://auctionsplusblob.blob.core.windows.net/apmediaprod/Thumbnails/1639330306296244033_f01b83d3-784d-48ed-b7af-6b31e835ba6f.webp"
     }
