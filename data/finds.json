@@ -1,13 +1,12 @@
 {
-  "as_of": "2026-12-31T00:31",
-  "summary": "Quiet day: all 30 live finds are still for sale, with no sales and no price changes. One new tractor made the list. Diesel storage and rippers remain cheap and close; low-hour used tractors with a loader inside 400km remain scarce, so new imports set the price.",
+  "as_of": "2026-12-31T12:31",
+  "summary": "Quiet day. All 30 listed finds are still for sale at the same prices. Two swaps: a Pickles fuel pod at Wagga and a heavier-looking ripper at Walla Walla. No new tractor, home or disc plough beat what is already listed.",
   "headlines": [
-    "New: Lovol 110hp cab tractor with loader and 4-in-1, powershift, 5-year warranty, $67,990 inc GST. Freight not stated.",
-    "All 30 finds re-opened: none sold, no price changes.",
-    "Dropped the $65,000 Bolinda Deutz: still for sale, but no loader mentioned, no cab, 390km away.",
-    "Watch: new John Deere 6R 130 at Darlington Point, AuctionsPlus 7 Jan 4pm, 2.2% premium. No loader or price stated.",
-    "Watch: John Deere 6125M with loader, 473.5 hours, Burrumbuttock, AuctionsPlus 4 Feb, no buyer premium.",
-    "No better discs, rippers, homes or diesel tanks than those already listed."
+    "Nothing sold and no prices moved: all 30 finds re-opened and still listed.",
+    "New ripper: Anders linkage unit, heavy frame, $350 at Walla Walla, 230km. Tyne count not stated.",
+    "Diesel: 400 L pod with pump at Pickles Wagga, 160km. Untested; bidding starts 16 January, 9am.",
+    "Just over size: overhead diesel tank with ladder, tap and hose, 500 gallons (about 2,270 L), $380 at Wagga, listed today.",
+    "Best tractor call is unchanged: 2013 John Deere 5093E with loader, 1,748 hours, $70,000 ONO at Culcairn, 260km."
   ],
   "finds": [
     {
@@ -110,30 +109,29 @@
       "photo": "img/finds/fb-1037189516096349.jpg"
     },
     {
-      "key": "fb-2195826834341154",
+      "key": "fb-2575191406325796",
       "want": "deep-ripper",
-      "title": "International heavy-duty 3PL ripper with pipe layer",
-      "price_aud": 500,
+      "title": "Anders linkage ripper, heavy frame",
+      "price_aud": 350,
       "price_note": null,
-      "location": "Wangaratta, VIC",
-      "distance_km": 290,
+      "location": "Walla Walla, NSW",
+      "distance_km": 230,
       "detail": [
-        "single tyne on a heavy gusseted frame (photo)",
-        "3-point linkage",
-        "pipe layer attachment",
-        "seller: very solid, but \"a little stressed\"",
-        "has been laying 1.5 to 2 inch poly",
-        "no hp, shank size or depth stated"
+        "Anders brand, heavy steel frame and leg (photo)",
+        "one leg visible, tyne count not stated",
+        "used, fair; surface rust",
+        "no hp, shank size or depth stated",
+        "listed 6 weeks"
       ],
       "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/2195826834341154/",
+      "url": "https://www.facebook.com/marketplace/item/2575191406325796/",
       "verdict": "decent",
-      "why": "Heavy-looking frame, $100 cheaper and 90km closer than the Bywong Jarrett; check the frame for bends or cracks.",
+      "why": "Heavy-looking build for $350 and second closest on the list; confirm it is a single tyne and ask for shank size.",
       "status": "live",
       "ends": null,
-      "first_seen": "2026-12-22",
+      "first_seen": "2026-12-31",
       "updated": "2026-12-31",
-      "photo": "img/finds/fb-2195826834341154.jpg"
+      "photo": "img/finds/fb-2575191406325796.jpg"
     },
     {
       "key": "fb-1092320053284936",
@@ -253,7 +251,7 @@
         "towable trailer",
         "no pump",
         "used, good",
-        "listed 12 weeks"
+        "listed 13 weeks"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1095393676546465/",
@@ -315,32 +313,6 @@
       "ends": null
     },
     {
-      "key": "fb-971618729223076",
-      "want": "diesel-storage",
-      "title": "Steel fuel tank on stand, about 860 L by its dimensions",
-      "price_aud": 300,
-      "price_note": "private seller",
-      "location": "Tumut, NSW",
-      "distance_km": 270,
-      "detail": [
-        "about 1.8 x 0.8 x 0.6m, roughly 860 L calculated, capacity not stated",
-        "on a steel stand",
-        "previously carried fuel across a LandCruiser tray",
-        "200mm cage on top",
-        "used, good; surface rust in the photo",
-        "no pump mentioned, leaks not addressed"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/971618729223076/",
-      "verdict": "decent",
-      "why": "Cheap tank and stand that has already held fuel; ask about leaks and rust inside.",
-      "status": "live",
-      "first_seen": "2026-12-29",
-      "updated": "2026-12-31",
-      "photo": "img/finds/fb-971618729223076.jpg",
-      "ends": null
-    },
-    {
       "key": "fb-2263123111302406",
       "want": "diesel-storage",
       "title": "600 L fuel cart with pump and counter",
@@ -364,6 +336,32 @@
       "first_seen": "2026-12-28",
       "updated": "2026-12-28",
       "photo": "img/finds/fb-2263123111302406.jpg"
+    },
+    {
+      "key": "pickles-62515233",
+      "want": "diesel-storage",
+      "title": "400 L diesel fuel pod with pump, hose and nozzle",
+      "price_aud": null,
+      "price_note": "auction, no bid yet; GST included in sale price, Pickles fees extra",
+      "location": "Wagga Wagga, NSW",
+      "distance_km": 160,
+      "detail": [
+        "400 L",
+        "pump, hose and nozzle (photo)",
+        "used, not tested",
+        "NSW government and council surplus sale",
+        "bidding starts 16 Jan 2027, 9am"
+      ],
+      "source": "Pickles",
+      "url": "https://www.pickles.com.au/used/details/general-goods/400l-diesel-fuel-pod/62515233",
+      "verdict": "decent",
+      "why": "Purpose-built pod with a pump, 160km away; inspect first because it is sold untested.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "photo": "img/finds/pickles-62515233.jpg",
+      "photo_url": "https://www.pickles.com.au/images/transform/w_detail/3dffdb59-8bb3-4f92-a384-9b16680378d3/4d18b036-aafb-49c3-8b01-00fab699d9c6.jpeg"
     },
     {
       "key": "fms-oag-ad-26490272",
