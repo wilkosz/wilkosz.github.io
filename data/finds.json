@@ -1,12 +1,13 @@
 {
-  "as_of": "2026-12-30T12:34",
-  "summary": "One tractor worth a call: a 2023 Deutz-Fahr at Bolinda with 920 hours, if the loader in the photo is included. All 30 finds from the last run are still for sale at the same prices. Nothing new beat the current homes, discs, rippers or diesel tanks.",
+  "as_of": "2026-12-31T00:31",
+  "summary": "Quiet day: all 30 live finds are still for sale, with no sales and no price changes. One new tractor made the list. Diesel storage and rippers remain cheap and close; low-hour used tractors with a loader inside 400km remain scarce, so new imports set the price.",
   "headlines": [
-    "Tractor: 2023 Deutz-Fahr, 110hp, 920 hours, $65,000 (was $75,000), Bolinda, about 390km. Loader is in the photo, not the text; no cab.",
-    "Tractor, not listed: 2024 Deutz-Fahr 4100E, 102hp, cab, loader, about 150 hours, $80,000 inc GST. Top of budget, Victorian town not stated.",
-    "Homes, not listed: Slattery 2-bed cabin with bathroom, bid $101, closes 10 January. Springvale, about 460km, some damage.",
-    "Diesel, not listed: tank on a tall stand with hose, $300, Bearii, about 180km. New today, capacity not stated.",
-    "All 30 existing finds re-opened: none sold, no price changes."
+    "New: Lovol 110hp cab tractor with loader and 4-in-1, powershift, 5-year warranty, $67,990 inc GST. Freight not stated.",
+    "All 30 finds re-opened: none sold, no price changes.",
+    "Dropped the $65,000 Bolinda Deutz: still for sale, but no loader mentioned, no cab, 390km away.",
+    "Watch: new John Deere 6R 130 at Darlington Point, AuctionsPlus 7 Jan 4pm, 2.2% premium. No loader or price stated.",
+    "Watch: John Deere 6125M with loader, 473.5 hours, Burrumbuttock, AuctionsPlus 4 Feb, no buyer premium.",
+    "No better discs, rippers, homes or diesel tanks than those already listed."
   ],
   "finds": [
     {
@@ -31,7 +32,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-28",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1464338232242193.jpg"
     },
     {
@@ -52,7 +53,7 @@
       "why": "Cheapest single-tyne on the list; pair it with a trip to Young.",
       "status": "live",
       "first_seen": "2026-11-18",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/gumtree-1325743618.jpg",
       "photo_url": "https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/b82c8503-83fc-44b0-a0fe-e0b325ddbcbf.jpg",
       "price_note": null,
@@ -81,7 +82,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-10-02",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1529309308826340.jpg"
     },
     {
@@ -105,7 +106,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1037189516096349.jpg"
     },
     {
@@ -131,7 +132,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-22",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-2195826834341154.jpg"
     },
     {
@@ -157,7 +158,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1092320053284936.jpg"
     },
     {
@@ -183,7 +184,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1032322419300052.jpg"
     },
     {
@@ -208,7 +209,7 @@
       "why": "850 L for $400 and used for diesel by the seller; listed 12 weeks, so ask when it was last in use. Budget for a pump or a stand.",
       "status": "live",
       "first_seen": "2026-12-23",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1680015046874285.jpg",
       "price_note": null,
       "ends": null
@@ -234,7 +235,7 @@
       "why": "The tank-and-stand option for $500: gravity feeds a tractor with no pump, but it's rusty, so check inside for scale and leaks.",
       "status": "live",
       "first_seen": "2026-10-22",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-2603503066789216.jpg",
       "price_note": null,
       "ends": null
@@ -261,7 +262,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1095393676546465.jpg"
     },
     {
@@ -285,7 +286,7 @@
       "why": "1000 L towable cart with a 12V pump, 30km away, at under half the price of the Coleambally cart; listed in June, so ring to check it's still there.",
       "status": "live",
       "first_seen": "2026-10-22",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/farmtender-131044.jpg",
       "photo_url": "https://media.farmtender.com.au/listings/6a1e4a4435776/large/f868ee7c47b91b576f64d7284c0e5140.jpg",
       "ends": null
@@ -335,7 +336,7 @@
       "why": "Cheap tank and stand that has already held fuel; ask about leaks and rust inside.",
       "status": "live",
       "first_seen": "2026-12-29",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-971618729223076.jpg",
       "ends": null
     },
@@ -388,7 +389,7 @@
       "why": "The only disc on the list with plates, width and hp all stated and all inside your limits; you pay new money for that.",
       "status": "live",
       "first_seen": "2026-12-30",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fms-oag-ad-26490272.jpg",
       "photo_url": "https://farmmachinerysales.pxcrush.net/farmmachinerysales/cars/dealer/7wew2ah46msptocpih45rkukv.jpg",
       "ends": null
@@ -412,7 +413,7 @@
       "why": "A third of the price of the next-cheapest disc; budget a lift ram and check width is under 3.5 m.",
       "status": "live",
       "first_seen": "2026-11-08",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1605224174739541.jpg",
       "price_note": null,
       "ends": null
@@ -466,7 +467,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-22",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1132205929441280.jpg"
     },
     {
@@ -490,7 +491,7 @@
       "why": "Known maker with 24 plates and $450 off, but 370km away; ask for the width.",
       "status": "live",
       "first_seen": "2026-12-29",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1604997067959313.jpg",
       "ends": null
     },
@@ -517,7 +518,7 @@
       "why": "Closest used 28-plate, with the bearing work done. Measure the width and check plate wear in person.",
       "status": "live",
       "first_seen": "2026-09-28",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "ends": null,
       "photo": "img/finds/fb-1096043223368086.jpg"
     },
@@ -571,7 +572,7 @@
       "why": "New 24-plate with the width stated for $7,890; light for a tractor over 100hp, and you put it together.",
       "status": "live",
       "first_seen": "2026-12-30",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1576107450589526.jpg",
       "ends": null
     },
@@ -598,7 +599,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-09-30",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1117657974131225.jpg"
     },
     {
@@ -624,7 +625,7 @@
       "why": "Premium model from the same Cobram dealer with the kitchen fitted; it clears every must and every prefer at 180km.",
       "status": "live",
       "first_seen": "2026-09-28",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "price_note": "plus GST if applicable",
       "ends": null,
       "photo": "img/finds/fb-1729183591520678.jpg"
@@ -648,7 +649,7 @@
       "why": "Same 2-bed-plus-bathroom spec as the Cobram units at $24,000, 210km away.",
       "status": "live",
       "first_seen": "2026-12-19",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1380957247340183.jpg",
       "price_note": null,
       "ends": null
@@ -675,7 +676,7 @@
       "why": "Nearest finished 2-bedroom on the list; the ad also says to message for pricing, so confirm $25,900 and where the unit is.",
       "status": "live",
       "first_seen": "2026-12-29",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1488151552831255.jpg",
       "ends": null
     },
@@ -702,7 +703,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-28",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1455605906537369.jpg"
     },
     {
@@ -728,7 +729,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1087970224119007.jpg"
     },
     {
@@ -752,7 +753,7 @@
       "why": "5-year warranty, no hours and a 1,300kg loader for $51,990; the unknown is freight.",
       "status": "live",
       "first_seen": "2026-11-27",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/m4u-1022254.jpg",
       "photo_url": "https://media.machines4u.com.au/machinery/54/1022254/LOVOL-90HP-4WD-A-C-Cabin-Tractor-with-4-in-1-Bucket-Shuttle-Shift-1-300kg_73310205.i.jpg",
       "ends": null
@@ -781,10 +782,40 @@
       "why": "Cheapest used cab-and-loader tractor on the list, with 1,805 hours; ask which yard it is in.",
       "status": "live",
       "first_seen": "2026-12-23",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fms-oag-ad-26653764.jpg",
       "photo_url": "https://farmmachinerysales.pxcrush.net/farmmachinerysales/cars/dealer/982uo49ykr81gpmmoyllrbwe8.jpg",
       "ends": null
+    },
+    {
+      "key": "m4u-1022255",
+      "want": "tractor",
+      "title": "New Lovol 110hp powershift 4WD cab tractor with loader and 4-in-1 bucket",
+      "price_aud": 67990,
+      "price_note": "inc GST ($61,809 + GST); delivers nationally, freight not stated",
+      "location": "Nicola's Machinery, delivers nationally",
+      "distance_km": null,
+      "detail": [
+        "new",
+        "110hp Weichai common-rail engine",
+        "wet clutch powershift, 12F/12R",
+        "A/C cab",
+        "loader with 4-in-1 bucket",
+        "3 rear remotes",
+        "5,500kg with loader",
+        "5-year parts and labour warranty on engine and drivetrain, conditions apply",
+        "AdBlue and loader lift not stated"
+      ],
+      "source": "Machines4u",
+      "url": "https://www.machines4u.com.au/view/advert/LOVOL-110HP-POWERSHIFT-4WD-A-C-CABIN-TRACTOR-WITH-4IN1-BUCKET-COMBO-DEAL-5-YEARS-WARRANTY/1022255/",
+      "verdict": "strong",
+      "why": "$16,000 more than the listed 90hp Lovol buys 20hp more and a wet clutch powershift; get freight and AdBlue confirmed first.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2026-12-31",
+      "updated": "2026-12-31",
+      "photo": "img/finds/m4u-1022255.jpg",
+      "photo_url": "https://media.machines4u.com.au/machinery/55/1022255/LOVOL-110HP-POWERSHIFT-4WD-A-C-CABIN-TRACTOR-WITH-4IN1-BUCKET-COMBO-DEAL-5-YEARS-WARRANTY_72855555.i.jpg"
     },
     {
       "key": "fb-1450344739854512",
@@ -808,7 +839,7 @@
       "why": "Clears every must at the top of the band: JD loader tractor under 2,000 hours, 260km away, and the price is ONO.",
       "status": "live",
       "first_seen": "2026-11-15",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1450344739854512.jpg",
       "ends": null
     },
@@ -835,7 +866,7 @@
       "why": "A five-year-old 115hp cab tractor with loader that clears every must, but GST takes it to $77,000, near the top of the band.",
       "status": "live",
       "first_seen": "2026-12-30",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/fb-1351387397039734.jpg",
       "ends": null
     },
@@ -861,36 +892,9 @@
       "status": "live",
       "ends": "2027-01-28",
       "first_seen": "2026-12-18",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "photo": "img/finds/auctionsplus-case-jx100-jindera.jpg",
       "photo_url": "https://auctionsplusblob.blob.core.windows.net/apmediaprod/Thumbnails/1639330306296244033_f01b83d3-784d-48ed-b7af-6b31e835ba6f.webp"
-    },
-    {
-      "key": "fb-2824681767906617",
-      "want": "tractor",
-      "title": "2023 Deutz-Fahr Agrofarm 115G with loader in the photo, 920 hours",
-      "price_aud": 65000,
-      "price_note": "was $75,000",
-      "location": "Bolinda, VIC",
-      "distance_km": 390,
-      "detail": [
-        "920 hours",
-        "110hp per seller, 4WD",
-        "loader with pallet forks in the photo, but the ad text does not mention it",
-        "open ROPS canopy, no cab",
-        "excellent condition per seller",
-        "AdBlue not stated",
-        "listed 16 weeks"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/2824681767906617/",
-      "verdict": "decent",
-      "why": "Lowest hours of the used tractors here and $10,000 off; confirm the loader is included before driving 390km, and note there is no cab.",
-      "status": "live",
-      "ends": null,
-      "first_seen": "2026-12-30",
-      "updated": "2026-12-30",
-      "photo": "img/finds/fb-2824681767906617.jpg"
     }
   ]
 }
