@@ -54,12 +54,12 @@
     {
       "key": "2026-12-31-us-jobless-claims",
       "date": "2026-12-31",
-      "time": "8:30am ET = 11:30pm AEST Thu",
+      "time": "8:30am ET = 11:30pm AEST Thu (released)",
       "ticker": "MACRO",
-      "title": "US weekly jobless claims",
+      "title": "US weekly jobless claims: 188,000",
       "type": "macro",
-      "why": "About 185,000 expected, from 181,000",
-      "link": "https://pro.thestreet.com/market-commentary/the-week-ahead-santas-window-is-open-will-the-next-buyers-please-step-up"
+      "why": "Up 6,000 and just under the 190,000 forecast. Cyberattacks have stopped or limited filing in about 18 states, so the low figure may not be reliable.",
+      "link": "https://whbl.com/2026/12/31/us-weekly-jobless-claims-edged-up-last-week/"
     },
     {
       "key": "2026-12-31-us-bond-early-close",
@@ -74,12 +74,12 @@
     {
       "key": "2026-12-31-korea-china-fab-licences",
       "date": "2026-12-31",
-      "time": "End of day (US); renewal TBC",
+      "time": "End of day (US); no renewal found by 4:10am AEST Fri",
       "ticker": "SKHY",
-      "title": "US licences for SK Hynix and Samsung plants in China expire",
+      "title": "US permits for SK Hynix and Samsung plants in China expire",
       "type": "other",
-      "why": "Reported by trade sites, not confirmed officially; no renewal made public. Covers US chip tools for three memory plants",
-      "link": "https://www.vlsi.kr/en/china-fab-license-expiry-2027-en/"
+      "why": "Korean press says renewal by year-end is unlikely. Without it, each shipment of controlled US tools needs its own approval from January 1",
+      "link": "https://www.mt.co.kr/en/industry/2026/12/31/2026123118030774978"
     },
     {
       "key": "2027-01-01-byd-deliveries",
@@ -220,6 +220,16 @@
       "type": "central_bank",
       "why": "Welcoming remarks only; may not touch on rates",
       "link": "https://www.federalreserve.gov/conferences/federal-reserve-day-after-conference-on-financial-markets-and-institutions.htm"
+    },
+    {
+      "key": "2027-01-06-fed-barkin",
+      "date": "2027-01-06",
+      "time": "8:30am ET = 11:30pm AEST Wed",
+      "ticker": "MACRO",
+      "title": "Richmond Fed President Barkin speaks in Raleigh",
+      "type": "central_bank",
+      "why": "Early-January Fed comment ahead of the January 27 rate decision, with audience questions.",
+      "link": "https://www.richmondfed.org/press_room/media_advisories/2026/20261222_barkin_raleigh"
     },
     {
       "key": "2027-01-06-lenovo-ces-keynote",

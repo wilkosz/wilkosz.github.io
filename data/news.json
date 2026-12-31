@@ -1,6 +1,102 @@
 [
   {
     "date": "2026-12-31",
+    "ticker": "MARKET",
+    "headline": "US stocks fall again at midday on the last day of 2026",
+    "summary": "At 1:08pm ET the S&P 500 was down 1.4%, the Nasdaq 1.6% and the chip index 2.2%. AI shares fell more than most, and home-builder and regional-bank funds hit their lowest in at least a year.",
+    "source": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MACRO",
+    "headline": "10-year yield jumps to about 5.20%, on track for the first year-end above 5.1% since 2000",
+    "summary": "It was 5.06% on Wednesday. Yields rose with oil, which can feed inflation.",
+    "source": "https://stockanalysis.com/news/10-year-treasury-yield-year-end-above-5-1-percent/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MACRO",
+    "headline": "Oil's gain grows to about 6% on the Iran strike report",
+    "summary": "Brent was up 6.7% at $89.95 at 10:12am ET and is up about 47% for 2026. Iran's foreign minister said \"Do not threaten us.\"",
+    "source": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MACRO",
+    "headline": "US jobless claims come in at 188,000, but cyberattacks cloud the data",
+    "summary": "Economists expected 190,000. About a dozen and a half states have stopped or limited new filings, so claims may rise as backlogs clear.",
+    "source": "https://whbl.com/2026/12/31/us-weekly-jobless-claims-edged-up-last-week/",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "ANTHROPIC",
+    "headline": "Anthropic falls about 7% by midday Thursday",
+    "summary": "CEO Dario Amodei said more researchers will move to security in January, even if it slows model development; Yahoo Finance linked the fall to this. Up to 303M more shares can be sold from January 5.",
+    "source": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MU",
+    "headline": "Micron heads for a ninth fall in a row",
+    "summary": "It was down 2.6% at midday Thursday. Wednesday's eighth fall already made this its longest losing run since November 2015; GuruFocus cites slower memory price rises, Chinese rival CXMT and the US chip bill.",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/micron-faces-fresh-china-threat-105652818.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "NVDA",
+    "headline": "Nvidia ends 2026 as the fourth most valuable US company",
+    "summary": "It started the year first and is worth about $1.2T less, Yahoo Finance says. The shares were down 1.7% at midday Thursday and about 28% for the year.",
+    "source": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "RKT",
+    "headline": "US mortgage rate rises to 7.25%, a six-week high",
+    "summary": "The average 30-year rate was 7.21% a week earlier and 6.15% at the end of 2025. November sales of existing homes were the slowest since 2010.",
+    "source": "https://stockanalysis.com/news/mortgage-rates-rise-fifth-week-december-2026/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MU",
+    "headline": "DDR5 memory chip contract price falls 9.8% in December",
+    "summary": "DDR5 chips sold to module makers fell to $46 from $51, and one type of NAND flash fell 13.9%. PC memory was flat, and TrendForce cut its Q1 PC DRAM forecast to a 0-5% rise from 3-8%.",
+    "source": "https://www.radiokorea.com/news/article.php?uid=514359",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "SKHY",
+    "headline": "SK Hynix and Samsung unlikely to get China plant permits renewed by year-end",
+    "summary": "Without renewal, each shipment of controlled US tools or parts needs its own approval from January 1. An industry official expects no immediate disruption, but a long delay would make repairs harder.",
+    "source": "https://www.mt.co.kr/en/industry/2026/12/31/2026123118030774978",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "CRWV",
+    "headline": "CoreWeave falls again, down 4.8% by midday Thursday",
+    "summary": "Yahoo Finance pointed to its heavy debt, spending plans and removal from the Nasdaq 100, with no single trigger. The main chip ETF was down 2.3%.",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/big-short-investor-steve-eisman-165154180.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "HOOD",
+    "headline": "Robinhood reports $277B of share trading for December 1-27",
+    "summary": "Crypto trading was $16.3B and customers traded 5.8B event contracts. The figures are preliminary and cover 27 days.",
+    "source": "https://www.ad-hoc-news.de/boerse/news/corporate-news/robinhood-markets-stock-december-trading-volumes-reach-277-billion/70714712",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-31",
     "ticker": "MACRO",
     "headline": "Oil jumps nearly 4% on reports Trump is weighing new Iran strikes",
     "summary": "Brent was up 3.7% at $87.43 and US crude up 3.8% at $79.28 at 2:20pm AEST Thursday (intraday). The New York Times reported Trump is seriously considering large strikes but has not decided. Yemen's Houthis also claimed attacks on Saudi energy sites.",
@@ -46,6 +142,30 @@
     "summary": "That gives back most of Wednesday's 1.6% gain. No cause found.",
     "source": "https://stockanalysis.com/quote/tpe/2330/",
     "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "MACRO",
+    "headline": "Trump puts a 15% tariff on refined copper from January 1",
+    "summary": "It rises to 30% in 2028. Copper is a key input for data centres and power grids; US copper futures were up about 10% on Thursday.",
+    "source": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "OPENAI",
+    "headline": "OpenAI's nonprofit signs $1B of grants three months early",
+    "summary": "That counts grants approved, not cash paid; about $200M had been paid by September. The nonprofit controls OpenAI.",
+    "source": "https://stockanalysis.com/news/openai-foundation-tops-1b-grant-target-early/",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "GEV",
+    "headline": "NRG and GE Vernova venture to build $3.2B Texas gas plant for an AI company",
+    "summary": "The 1.2 GW plant has a 15-year contract with an unnamed cloud and AI company. The first unit is due by late 2029.",
+    "source": "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
+    "impact": "positive"
   },
   {
     "date": "2026-12-30",
@@ -518,125 +638,5 @@
     "summary": "That would be slower than November's 100.3%, but a 19th straight monthly rise. The figures are due January 1 at 10am AEST.",
     "source": "https://wifc.com/2026/12/28/south-korea-december-exports-seen-rising-87-9-as-chip-boom-endures-reuters-poll/",
     "impact": "positive"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "ANTHROPIC",
-    "headline": "Anthropic pulls a hidden PC-checking test from Claude Desktop after spyware claims",
-    "summary": "A staff member said it was meant to catch account farms and resellers, did not read chats and is now off. The shares closed down 1.8% Monday, from a record close.",
-    "source": "https://stockanalysis.com/news/anthropic-pulls-claude-desktop-pc-scanning-test/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "AMZN",
-    "headline": "Amazon fixes its health AI assistant after researchers find weak points",
-    "summary": "Rein Security got it to describe its own software and a flaw involving patient ID numbers. No exposure was reported, and Amazon says its safeguards would have stopped a breach.",
-    "source": "https://www.tipranks.com/news/amazon-fixes-ai-healthcare-assistant-after-researchers-discover-potential-privacy-risks",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "NFLX",
-    "headline": "Michael Burry warns Netflix may make a large, poor acquisition",
-    "summary": "He suggested Comcast's NBCUniversal assets as a possible target and would prefer buybacks. This is one investor's opinion; no deal has been reported.",
-    "source": "https://journalarta.com/en/2026/12/28/netflix-stock-rallied-8-45-in-five-sessions-burry-now-warns-of-a-costly-deal/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "ASML",
-    "headline": "ASML closes up 4.3%, more than recovering Thursday's fall",
-    "summary": "It fell 1.5% on Thursday. No company news was found. The China chip bill still becomes law January 1 and tightens limits on its China sales.",
-    "source": "https://stockanalysis.com/stocks/asml/history/",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "MACRO",
-    "headline": "Texas factory index turns negative for the first time since April",
-    "summary": "The Dallas Fed's December business activity index fell to -1.9 from 6.8. The detail was better: production rose to 20.2 and new orders to 5.1.",
-    "source": "https://stockanalysis.com/news/dallas-fed-manufacturing-index-december-2026/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "MARKET",
-    "headline": "Chip index ends up 0.8% after opening down 1.7%; S&P 500 slips 0.2%",
-    "summary": "The Nasdaq fell 0.4% as the biggest tech stocks led the decline. Sales of 2-year and 5-year US notes both drew weak demand, at yields of 4.864% and 4.888%.",
-    "source": "https://pro.thestreet.com/market-commentary/the-us-day-ahead-home-prices-and-the-7-year-auction-headline-another-quiet-calendar",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "BABA",
-    "headline": "Alibaba closes down 3.1% in Hong Kong",
-    "summary": "The Hang Seng fell 1.4% and its tech index 3.5% as the US chip bill moved closer to taking effect.",
-    "source": "https://longbridge.com/en/news/309861212",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "NVDA",
-    "headline": "Chip stocks fall before the US open as the China bill nears law",
-    "summary": "Before the open Nvidia was down 2.5%, and Micron and Marvell 3.3% each. The bill becomes law January 1.",
-    "source": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "AMZN",
-    "headline": "FT: Amazon's satellite network falls further behind Starlink",
-    "summary": "Amazon has about 451 active satellites against more than 11,180 for Starlink. It completed just over half of its 20 planned 2026 launches.",
-    "source": "https://www.tipranks.com/news/elon-musks-spacex-spcx-widens-its-lead-over-amazon-amzn-as-rocket-delays-bite",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "SKHY",
-    "headline": "Pentagon to drop Chinese memory maker CXMT from its military list; SK Hynix and Micron fall",
-    "summary": "Removal could let US companies buy CXMT chips, adding competition. The whole market was also weaker after a US strike on Cuba.",
-    "source": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "ASML",
-    "headline": "ASML's US shares rise about 2.7% as its Amsterdam shares fall",
-    "summary": "One report calls it a relief bounce after Trump declined to sign the China chip bill. The bill still becomes law January 1, and China is about 20% of sales.",
-    "source": "https://primexbt.com/news/asmls-u-s-shares-rally-as-trump-lets-match-act-proceed-without-his-signature/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "HOOD",
-    "headline": "Robinhood falls with crypto stocks as bitcoin drops below $50,000",
-    "summary": "It was down more than 3% before the open. Bitcoin was near $48,400 after failing to hold $50,000 on Sunday and a US strike on Cuba.",
-    "source": "https://finance.yahoo.com/markets/crypto/articles/coinbase-robinhood-circle-stocks-back-094153899.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "BE",
-    "headline": "Mizuho's Jordan Klein names Bloom Energy his best long idea for 2027",
-    "summary": "He also calls Broadcom the safest of the largest chip stocks. This is one analyst's opinion, not company news.",
-    "source": "https://finance.yahoo.com/markets/stocks/articles/mizuho-jordan-klein-shares-top-122404632.html",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "MACRO",
-    "headline": "US strikes a naval shipyard in Havana; Cuba cuts diplomatic ties",
-    "summary": "US F-35s hit a military site and shipyard that Trump said were part of a drone and missile program. No further strikes are planned for now, a US official told NBC, though Trump said there could be more.",
-    "source": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "MACRO",
-    "headline": "US goods trade deficit hits a record $162.7B in November",
-    "summary": "The gap widened 8.7% from October, against forecasts for a small narrowing. Capital goods imports rose 5.2%, partly AI equipment, while exports fell 3.0%; that weighs on Q4 growth estimates.",
-    "source": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/",
-    "impact": "negative"
   }
 ]
