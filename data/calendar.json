@@ -1,36 +1,6 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "events": [
-    {
-      "key": "2026-12-29-us-7yr-auction",
-      "date": "2026-12-29",
-      "time": "1:00pm ET = 4:00am AEST Wed (released)",
-      "ticker": "MACRO",
-      "title": "US Treasury sells $44B of 7-year notes",
-      "type": "macro",
-      "why": "Sold at 4.985%; bids were 2.30 times the amount, down from 2.43 in November",
-      "link": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=3&type=Note"
-    },
-    {
-      "key": "2026-12-29-cxmt-delisting-notice",
-      "date": "2026-12-29",
-      "time": "US time (published)",
-      "ticker": "MU",
-      "title": "Pentagon notice taking CXMT off its military list",
-      "type": "other",
-      "why": "CXMT rivals Micron and SK Hynix; it can still be listed again",
-      "link": "https://stockanalysis.com/news/pentagon-removes-cxmt-chinese-military-list/"
-    },
-    {
-      "key": "2026-12-29-us-case-shiller",
-      "date": "2026-12-29",
-      "time": "9:00am ET = 12:00am AEST Wed (released)",
-      "ticker": "RKT",
-      "title": "US Case-Shiller home prices (Oct)",
-      "type": "macro",
-      "why": "20-city index +2.4% y/y as expected, from 2.6%; national index +1.9%",
-      "link": "https://investinglive.com/news/case-schiller-home-price-index-0-2-vs-0-1-estimate-yoy-2-4-vs-2-6-last-month/"
-    },
     {
       "key": "2026-12-30-fomc-minutes",
       "date": "2026-12-30",
@@ -64,22 +34,22 @@
     {
       "key": "2026-12-31-china-pmi",
       "date": "2026-12-31",
-      "time": "9:30am Beijing = 11:30am AEST",
+      "time": "9:30am Beijing = 11:30am AEST (released)",
       "ticker": "MACRO",
       "title": "China official PMI (Dec)",
       "type": "macro",
-      "why": "Factory index expected at 49.5, from 49.4; read for BABA, BYD",
-      "link": "https://pro.thestreet.com/market-commentary/the-week-ahead-santas-window-is-open-will-the-next-buyers-please-step-up"
+      "why": "Factories 49.5, as expected, from 49.4; services and construction 50.0, from 49.7",
+      "link": "https://wkzo.com/2026/12/30/chinas-factory-sector-extends-contraction-in-december-pmi-shows/"
     },
     {
       "key": "2026-12-31-asx-early-close",
       "date": "2026-12-31",
-      "time": "2:10pm Sydney = 1:10pm AEST",
+      "time": "2:10pm Sydney = 1:10pm AEST (closed)",
       "ticker": "MACRO",
-      "title": "ASX closes early (New Year's Eve)",
+      "title": "ASX closed early (New Year's Eve)",
       "type": "other",
-      "why": "Shut Jan 1; reopens Mon Jan 4",
-      "link": "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
+      "why": "ASX 200 down 0.9% to 8,994.5; shut Jan 1, reopens Mon Jan 4",
+      "link": "https://tradingeconomics.com/australia/stock-market"
     },
     {
       "key": "2026-12-31-us-jobless-claims",
@@ -100,6 +70,16 @@
       "type": "other",
       "why": "Thin trading; shut Jan 1",
       "link": "https://www.sifma.org/resources/guides-playbooks/holiday-schedule"
+    },
+    {
+      "key": "2026-12-31-korea-china-fab-licences",
+      "date": "2026-12-31",
+      "time": "End of day (US); renewal TBC",
+      "ticker": "SKHY",
+      "title": "US licences for SK Hynix and Samsung plants in China expire",
+      "type": "other",
+      "why": "Reported by trade sites, not confirmed officially; no renewal made public. Covers US chip tools for three memory plants",
+      "link": "https://www.vlsi.kr/en/china-fab-license-expiry-2027-en/"
     },
     {
       "key": "2027-01-01-byd-deliveries",
@@ -124,12 +104,12 @@
     {
       "key": "2027-01-01-chip-bill-law",
       "date": "2027-01-01",
-      "time": "By end of day (US), unless vetoed",
+      "time": "Deadline midnight ET = 3:00pm AEST Sat Jan 2, unless vetoed",
       "ticker": "NVDA",
       "title": "China chip export bill becomes law without Trump's signature",
       "type": "other",
-      "why": "Bars sales of Nvidia's best chips to China; Beijing has threatened to respond",
-      "link": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+      "why": "Bars sales of Nvidia's best chips to China; reports give Jan 1 or Jan 2, and Beijing's first response is expected soon after",
+      "link": "https://world.storm.mg/articles/1196227"
     },
     {
       "key": "2027-01-01-korea-exports",
@@ -154,12 +134,12 @@
     {
       "key": "2027-01-05-anthropic-lockup",
       "date": "2027-01-05",
-      "time": "TBC",
+      "time": "Reported 6:00am ET = 9:00pm AEST Tue (time unconfirmed)",
       "ticker": "ANTHROPIC",
       "title": "Anthropic: more pre-IPO shares can be sold",
       "type": "other",
-      "why": "Reported at up to 303M shares, a ceiling; next steps Jan 19 and Feb 2",
-      "link": "https://admiralmarkets.com/analytics/traders-blog/anthropic-stock-lock-up-expiry-january-february-2027"
+      "why": "Up to 303M shares, a ceiling rather than a forecast; next steps Jan 19 and Feb 2",
+      "link": "https://www.highwire.news/insights/anthropic-lockup-schedule"
     },
     {
       "key": "2027-01-05-waymo-ces-keynote",
@@ -232,6 +212,16 @@
       "link": "https://www.webull.com/news/16024231053501440"
     },
     {
+      "key": "2027-01-06-fed-jefferson",
+      "date": "2027-01-06",
+      "time": "9:25am ET = 12:25am AEST Thu",
+      "ticker": "MACRO",
+      "title": "Fed Vice Chair Jefferson opens a Fed markets conference",
+      "type": "central_bank",
+      "why": "Welcoming remarks only; may not touch on rates",
+      "link": "https://www.federalreserve.gov/conferences/federal-reserve-day-after-conference-on-financial-markets-and-institutions.htm"
+    },
+    {
       "key": "2027-01-06-lenovo-ces-keynote",
       "date": "2027-01-06",
       "time": "5:00pm PT = 11:00am AEST Thu",
@@ -262,6 +252,16 @@
       "link": "https://www.census.gov/economic-indicators/calendar-listview.html"
     },
     {
+      "key": "2027-01-07-us-factory-orders",
+      "date": "2027-01-07",
+      "time": "10:00am ET = 1:00am AEST Fri",
+      "ticker": "MACRO",
+      "title": "US factory orders, full report (Nov)",
+      "type": "macro",
+      "why": "Read on business equipment demand",
+      "link": "https://www.census.gov/economic-indicators/calendar-listview.html"
+    },
+    {
       "key": "2027-01-08-us-jobs",
       "date": "2027-01-08",
       "time": "8:30am ET = 11:30pm AEST Fri",
@@ -284,12 +284,12 @@
     {
       "key": "2027-01-08-samsung-guidance",
       "date": "2027-01-08",
-      "time": "TBC (date from a third-party calendar)",
+      "time": "TBC; past releases about 7:40-8:45am Seoul = 8:40-9:45am AEST",
       "ticker": "SKHY",
       "title": "Samsung Q4 profit guidance (expected)",
       "type": "earnings",
-      "why": "First big read on Q4 memory profits; matters for MU and SK Hynix",
-      "link": "https://quartr.com/companies/samsung-electronics-co-ltd_4754"
+      "why": "Samsung had set no date as of Dec 25; analysts expect about 125-131 trillion won operating profit",
+      "link": "https://admiralmarkets.com/analytics/traders-blog/samsung-q4-2026-earnings-guidance"
     },
     {
       "key": "2027-01-08-tsm-december-sales",
@@ -316,10 +316,20 @@
       "date": "2027-01-10",
       "time": "TBC",
       "ticker": "MACRO",
-      "title": "China's pause on wider rare earth controls ends",
+      "title": "China's formal pause on wider rare earth controls ends",
       "type": "other",
-      "why": "An extension is expected; failure to renew could be Beijing's answer to the chip bill",
-      "link": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test"
+      "why": "Truce agreed to Jul 10, 2027, but China's notice putting it into effect was still pending in the latest reports",
+      "link": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
+    },
+    {
+      "key": "2027-01-12-us-10y-auction",
+      "date": "2027-01-12",
+      "time": "Time TBC (tentative date)",
+      "ticker": "MACRO",
+      "title": "US 10-year debt auction",
+      "type": "macro",
+      "why": "Tests demand with the yield above 5%; 3-year on Jan 11, 30-year on Jan 13",
+      "link": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf"
     },
     {
       "key": "2027-01-13-us-cpi",
@@ -344,12 +354,12 @@
     {
       "key": "2027-01-14-us-banks-earnings",
       "date": "2027-01-14",
-      "time": "From about 6:45am ET = 9:45pm AEST Thu",
+      "time": "From about 7:00am ET = 10:00pm AEST Thu",
       "ticker": "MARKET",
       "title": "US bank results: JPMorgan, Wells Fargo, Morgan Stanley, Citigroup",
       "type": "earnings",
-      "why": "Start of Q4 results season; read on lending and AI financing",
-      "link": "https://jorgai.com/blog/q4-2026-earnings-season-january-14-2027"
+      "why": "Start of Q4 results season; JPMorgan's call is 8:30am ET = 11:30pm AEST",
+      "link": "https://www.jpmorganchase.com/ir/news/2026/jpmc-to-host-fourth-quarter-and-full-year-2026-earnings-call"
     },
     {
       "key": "2027-01-14-tsm-earnings",

@@ -1,141 +1,141 @@
 {
-  "as_of": "2026-12-30T19:10",
-  "market_summary": "US stocks fell on Wednesday: at noon in New York the S&P 500 was down 0.6% and the chip index 1.1%, with all 11 sectors lower. The S&P 500 was down about 0.9% just after the Fed minutes at 2pm. The minutes show almost all officials expect further rate rises, and most think progress on inflation has stalled. The 10-year yield held near 5.06%, and US oil fell to about $77 after a surprise jump in stockpiles. The US chip bill becomes law around January 1, and China has still named no response. Next: China factory survey Thursday 11:30am AEST. US and Australian markets are shut Friday.",
+  "as_of": "2026-12-31T06:15",
+  "market_summary": "US stocks fell for a third day on Wednesday: the S&P 500 closed down 0.8%, the Nasdaq 0.8% and the chip index 1.5%. The Fed minutes gave buyers no reason to step in, but the 10-year yield barely moved, at 5.06%. Oil jumped nearly 4% on Thursday, with US crude near $79, after reports that Trump is weighing new strikes on Iran; no decision has been made. China's factory index rose to 49.5, as expected, its third month below 50. The ASX 200 closed down 0.9% and ended 2026 up 3.2%. Next: US jobless claims Thursday 11:30pm AEST, then the US chip bill becomes law by Saturday 3pm AEST unless vetoed.",
   "takes": {
     "AMZN": {
       "take": "hold",
-      "reason": "Down 0.7% at midday Wednesday, close to the S&P 500's fall. No material company news found. It has said 2027 spending will be meaningfully above this year's roughly $220B.",
-      "price_usd": 272.05,
-      "updated": "2026-12-30",
-      "pe_forward": 27.47,
-      "source": "https://stockanalysis.com/news/big-tech-capex-2027-outspend-sp-500/"
+      "reason": "Closed down 0.8% Wednesday, in line with the S&P 500. No new company news found. Next results are February 4 (estimated).",
+      "price_usd": 271.84,
+      "updated": "2026-12-31",
+      "pe_forward": 27.45,
+      "source": "https://stockanalysis.com/stocks/amzn/"
     },
     "AXOS": {
       "take": "hold",
-      "reason": "Down 2.5% at midday Wednesday, with no company news or clear cause found. Next results are January 28; forward PE about 8.",
-      "price_usd": 78.38,
-      "updated": "2026-12-30",
-      "pe_forward": 7.78,
+      "reason": "Closed down 2.3% Wednesday, with no company news or clear cause found. Next results are January 28; forward PE about 8.",
+      "price_usd": 78.59,
+      "updated": "2026-12-31",
+      "pe_forward": 7.8,
       "source": "https://stockanalysis.com/stocks/ax/"
     },
     "BABA": {
       "take": "hold",
-      "reason": "Closed up 0.9% in Hong Kong on Wednesday, then up 0.5% in New York at midday. No clear cause found. The US chip bill becomes law around January 1.",
-      "price_usd": 82.06,
-      "updated": "2026-12-30",
-      "pe_forward": 9.65,
+      "reason": "Closed down 0.1% in New York on Wednesday and down 0.2% in Hong Kong's half-day session on Thursday. No clear cause found. The US chip bill becomes law around January 1.",
+      "price_usd": 81.58,
+      "updated": "2026-12-31",
+      "pe_forward": 9.63,
       "source": "https://stockanalysis.com/quote/hkg/9988/history/"
     },
     "ENPH": {
       "take": "watch",
-      "reason": "Down 3.1% at midday Wednesday, after losing 1.5% on Tuesday. No company news or clear cause found. Next results are February 2 (estimated).",
-      "price_usd": 21.44,
-      "updated": "2026-12-30",
-      "pe_forward": 20.31,
+      "reason": "Closed down 2.2% Wednesday, with no company news or clear cause found. Next results are February 2 (estimated).",
+      "price_usd": 21.63,
+      "updated": "2026-12-31",
+      "pe_forward": 20.55,
       "source": "https://stockanalysis.com/stocks/enph/"
     },
     "FIGR": {
       "take": "hold",
-      "reason": "Down 3.7% at midday Wednesday, on course for a third fall in a row. No company news or clear cause found.",
-      "price_usd": 24.1,
-      "updated": "2026-12-30",
-      "pe_forward": 16.01,
+      "reason": "Closed down 4.4% Wednesday, its third fall in a row, then rose 1.2% after hours. No company news or clear cause found.",
+      "price_usd": 23.91,
+      "updated": "2026-12-31",
+      "pe_forward": 15.85,
       "source": "https://stockanalysis.com/stocks/figr/"
     },
     "GOOGL": {
       "take": "hold",
-      "reason": "Down 1.5% at midday Wednesday, after losing 1.6% on Tuesday. Google still has not said why the Gemini code theft is material, or whether model weights were taken.",
-      "price_usd": 281.29,
-      "updated": "2026-12-30",
-      "pe_forward": 20.41,
-      "source": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+      "reason": "Closed down 1.2% Wednesday. A judge refused to block California's youth social media law, and Google will appeal. Google still has not said why the Gemini code theft is material.",
+      "price_usd": 282.05,
+      "updated": "2026-12-31",
+      "pe_forward": 20.46,
+      "source": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html"
     },
     "LDI": {
       "take": "watch",
-      "reason": "Up 11.5% at midday Wednesday, with no company news or clear cause found. Still far below the NYSE's $1 minimum; speculative only.",
-      "price_usd": 0.37,
-      "updated": "2026-12-30",
-      "source": "https://stockanalysis.com/stocks/ldi/"
+      "reason": "Closed down 1.1% Wednesday, giving back a midday jump of about 11%. No company news or clear cause found. Still far below the NYSE's $1 minimum; speculative only.",
+      "price_usd": 0.3281,
+      "updated": "2026-12-31",
+      "source": "https://stockanalysis.com/stocks/ldi/history/"
     },
     "META": {
       "take": "hold",
-      "reason": "Down 2.5% at midday Wednesday. TipRanks links the fall to leaked remarks by its AI chief, who has apologised. Next results are January 27 (estimated).",
-      "price_usd": 703.96,
-      "updated": "2026-12-30",
-      "pe_forward": 21.66,
-      "source": "https://www.tipranks.com/news/meta-stock-slips-amid-controversial-ai-comments-from-alexandr-wang"
+      "reason": "Closed down 2.3% Wednesday after its AI chief's leaked remarks. A judge also refused to block California's youth social media law, which starts Friday. Next results are January 27 (estimated).",
+      "price_usd": 705.19,
+      "updated": "2026-12-31",
+      "pe_forward": 21.7,
+      "source": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html"
     },
     "MRVL": {
       "take": "hold",
-      "reason": "Down 1.1% at midday Wednesday, about the same as the chip index. No new company news found.",
-      "price_usd": 157.92,
-      "updated": "2026-12-30",
-      "pe_forward": 20.97,
+      "reason": "Closed down 1.0% Wednesday, close to the S&P 500's 0.8% fall. No new company news found.",
+      "price_usd": 157.96,
+      "updated": "2026-12-31",
+      "pe_forward": 21.0,
       "source": "https://stockanalysis.com/stocks/mrvl/"
     },
     "MU": {
       "take": "hold",
-      "reason": "Down 2.1% at midday Wednesday. A lower close would be its eighth fall in a row, the longest run of 2026. Forward PE is about 3.6.",
-      "price_usd": 697.48,
-      "updated": "2026-12-30",
+      "reason": "Closed down 2.0% Wednesday, its eighth fall in a row, for a loss of about 19% since December 17. Forward PE is about 3.6.",
+      "price_usd": 698.22,
+      "updated": "2026-12-31",
       "pe_forward": 3.62,
-      "source": "https://www.tipranks.com/news/micron-stock-mu-nears-longest-losing-streak-of-2026-even-as-analyst-downplays-price-fears"
+      "source": "https://stockanalysis.com/stocks/mu/history/"
     },
     "NFLX": {
       "take": "hold",
-      "reason": "Down 0.6% at midday Wednesday, in line with the S&P 500. No new company news found. Q4 results are January 21.",
-      "price_usd": 62.69,
-      "updated": "2026-12-30",
-      "pe_forward": 17.51,
+      "reason": "Closed down 1.2% Wednesday, a little more than the S&P 500. No new company news found. Q4 results are January 21.",
+      "price_usd": 62.28,
+      "updated": "2026-12-31",
+      "pe_forward": 17.39,
       "source": "https://stockanalysis.com/stocks/nflx/"
     },
     "NVDA": {
       "take": "hold",
-      "reason": "Down 2.5% at midday Wednesday, more than the chip index, which was down about 1.1%. No confirmed cause found; the China chip bill becomes law around January 1.",
-      "price_usd": 136.62,
-      "updated": "2026-12-30",
+      "reason": "Closed down 2.5% Wednesday. BigGo Finance links the fall to Oracle's planned purchase of OpenAI's own chip. The China chip bill becomes law around January 1.",
+      "price_usd": 136.67,
+      "updated": "2026-12-31",
       "pe_forward": 9.47,
-      "source": "https://stockanalysis.com/stocks/nvda/"
+      "source": "https://finance.biggo.com/news/a415d2e9-53ab-4783-ac66-cad17a21e291"
     },
     "RKT": {
       "take": "hold",
-      "reason": "Down 3.2% at midday Wednesday, with no clear cause found. Its Redfin unit said US starter-home sales fell 6.9% from a year earlier.",
-      "price_usd": 14.73,
-      "updated": "2026-12-30",
-      "pe_forward": 25.63,
+      "reason": "Closed down 4.0% Wednesday, with no clear cause found. Homebuilder Lennar fell 4.2% the same day.",
+      "price_usd": 14.61,
+      "updated": "2026-12-31",
+      "pe_forward": 25.42,
       "source": "https://stockanalysis.com/stocks/rkt/"
     },
     "TSM": {
       "take": "hold",
-      "reason": "Closed up 1.6% in Taipei on Wednesday, then down 0.4% in New York at midday. No new company news found. Next results January 14.",
-      "price_usd": 341.3,
-      "updated": "2026-12-30",
-      "pe_forward": 16.41,
+      "reason": "Closed down 1.1% in Taipei on Thursday, after losing 0.4% in New York on Wednesday. No new company news found. Next results January 14.",
+      "price_usd": 341.38,
+      "updated": "2026-12-31",
+      "pe_forward": 16.46,
       "source": "https://stockanalysis.com/quote/tpe/2330/history/"
     },
     "STRIPE": {
       "take": "hold",
       "reason": "No new tender or round found. Reported talks above $200B are not confirmed as closed; the last confirmed valuation is $159B, from February.",
       "price_usd": null,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "mark_multiple": 2.27,
       "source": "https://stockanalysis.com/private/stripe/"
     },
     "OPENAI": {
       "take": "hold",
-      "reason": "No new round found; the latest valuation is still $1.25T, from November. Its hardware chief told Semafor he would not rule out building its own chip factory.",
+      "reason": "No new round found; the latest valuation is still $1.25T, from November.",
       "price_usd": null,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "mark_multiple": 7.96,
-      "source": "https://stockanalysis.com/news/openai-hardware-chief-own-chip-fab/"
+      "source": "https://stockanalysis.com/private/openai/"
     }
   },
   "headlines": [
-    "Fed minutes: almost all officials expect more rate rises. The S&P 500 was down about 0.9% just after the 5am AEST release.",
-    "At midday Wednesday 12 of 14 listed holdings were down. Figure fell 3.7%; Nvidia and Meta fell 2.5% each.",
-    "GPU rent signals cut from bullish to neutral: Ornn's H100 index fell 16% in 30 days, while Silicon Data's held steady.",
-    "Cloudflare rose 6.1% to a record at midday as security stocks rallied after the Gemini code theft.",
-    "SpaceX used Claude to train Grok for over a year until Anthropic complained, the New York Times reports.",
-    "No take or pick changes. Next: China factory survey Thursday 11:30am AEST; US and Australian markets shut Friday."
+    "Oil jumped nearly 4% on Thursday on reports Trump is weighing new Iran strikes. No decision has been made.",
+    "All 14 listed holdings closed lower Wednesday: Figure fell 4.4%, Rocket 4.0%, Nvidia 2.5%. The S&P 500 fell 0.8%, its third fall in a row.",
+    "Micron fell for an eighth day in a row and is down about 19% since December 17.",
+    "Google expects to match Nvidia's AI chip volume in 2027, Reuters reports, citing two unnamed people.",
+    "A judge let California's youth social media law start Friday, a setback for Meta and Google. Google will appeal.",
+    "No take or pick changes. Next: US jobless claims 11:30pm AEST tonight; US chip bill becomes law by Saturday 3pm AEST unless vetoed."
   ]
 }

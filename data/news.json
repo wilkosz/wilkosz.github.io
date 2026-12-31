@@ -1,5 +1,149 @@
 [
   {
+    "date": "2026-12-31",
+    "ticker": "MACRO",
+    "headline": "Oil jumps nearly 4% on reports Trump is weighing new Iran strikes",
+    "summary": "Brent was up 3.7% at $87.43 and US crude up 3.8% at $79.28 at 2:20pm AEST Thursday (intraday). The New York Times reported Trump is seriously considering large strikes but has not decided. Yemen's Houthis also claimed attacks on Saudi energy sites.",
+    "source": "https://www.khaleejtimes.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MACRO",
+    "headline": "China's factory index stays below 50 for a third month",
+    "summary": "The official December index was 49.5, matching forecasts, from 49.4. Output rose to 51.2 but new orders slipped to 49.3. The services and construction index rose to 50.0 from 49.7.",
+    "source": "https://www.thepaper.cn/newsDetail_forward_34821672",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "SKHY",
+    "headline": "SK Hynix and Samsung licences for China plants expire today, trade sites report",
+    "summary": "No renewal has been made public. The US licences cover American chip tools sent to three memory plants in China and end December 31. The plants can keep running, but new tool imports would need case-by-case approval if renewal slips. No confirmation from the US government was found.",
+    "source": "https://www.vlsi.kr/en/china-fab-license-expiry-2027-en/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MARKET",
+    "headline": "ASX 200 falls 0.9% on its last day and ends 2026 up 3.2%",
+    "summary": "The index closed at 8,994.5 in a shortened session. Reuters said before the close that it was set for its smallest yearly gain since 2014. The RBA raised rates five times in 2026, to 4.85%.",
+    "source": "https://tradingeconomics.com/australia/stock-market",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MARKET",
+    "headline": "Bitcoin climbs back above $51,000",
+    "summary": "It was up about 7% over 24 hours at about $51,250 on Thursday (intraday). About $343M of bets against bitcoin were closed out, and developers moved closer on a security upgrade.",
+    "source": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "TSM",
+    "headline": "TSMC closes down 1.1% in Taipei on the last trading day of 2026",
+    "summary": "That gives back most of Wednesday's 1.6% gain. No cause found.",
+    "source": "https://stockanalysis.com/quote/tpe/2330/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "MARKET",
+    "headline": "S&P 500 closes down 0.8%, its third fall in a row",
+    "summary": "The S&P 500 closed at 7,331.44, the Nasdaq fell 0.8% and the Dow 1.0%. The S&P 500 is down about 0.5% for December. If that holds, it is a fourth monthly loss in a row, the longest run since 2011.",
+    "source": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "MARKET",
+    "headline": "Chip index closes down 1.5%",
+    "summary": "The Philadelphia chip index closed at 9,491.4 on Wednesday, after a 1.9% fall on Tuesday.",
+    "source": "https://ca.investing.com/indices/phlx-semiconductor-historical-data",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "MACRO",
+    "headline": "China seen starting with small steps against the US chip law",
+    "summary": "Government advisers told Bloomberg to expect an early warning first, with bigger steps only if the US enforces the law hard. Options named include limits on yttrium exports and fewer US farm purchases. These are advisers' views; Beijing has announced nothing.",
+    "source": "https://world.storm.mg/articles/1196227",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "META",
+    "headline": "Judge refuses to block California's youth social media law",
+    "summary": "Google, Meta and TikTok had sued. From Friday the law bars personalised feeds and autoplay for under-16s. Google says it will appeal.",
+    "source": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "1211.HK",
+    "headline": "Trump signs 15-year ban on Chinese cars",
+    "summary": "The first bans start January 1 and run until at least 2042. An earlier rule already kept BYD's passenger cars out. BYD still closed up 1.1% in Hong Kong's half-day session on Thursday.",
+    "source": "https://stockanalysis.com/news/chinese-car-ban-becomes-law/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "ANTHROPIC",
+    "headline": "Anthropic blocked break-in attempts similar to Google's, Reuters reports",
+    "summary": "One unnamed person said nothing appears to have been stolen. CEO Dario Amodei then posted that the company had avoided being compromised. It is not known if the same attacker was involved.",
+    "source": "https://whbl.com/2026/12/30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "ANTHROPIC",
+    "headline": "Musk disputes Claude cutoff report and says Tesla signed a long-term Anthropic deal",
+    "summary": "He says he cut off Claude himself, briefly, in a dispute over data. He did not deny Claude output was used to train Grok. Neither company has announced the Tesla deal.",
+    "source": "https://stockanalysis.com/news/musk-says-he-cut-off-anthropic-claude/",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "MU",
+    "headline": "Micron closes lower for an eighth day in a row",
+    "summary": "It fell 2.0% on Wednesday and is down about 19% since December 17, the day it reported results.",
+    "source": "https://stockanalysis.com/stocks/mu/history/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "NVDA",
+    "headline": "Nvidia closes down 2.5% as US stocks fall for a third day",
+    "summary": "BigGo Finance links the fall to Oracle's plan to buy OpenAI's own chip, which could reduce demand for Nvidia's. The S&P 500 fell 0.8%.",
+    "source": "https://finance.biggo.com/news/a415d2e9-53ab-4783-ac66-cad17a21e291",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "NET",
+    "headline": "Cloudflare closes up 4.9%, then adds 1.5% after hours",
+    "summary": "It gave back a little of its midday gain. No Cloudflare announcement was found; security stocks rose again after the Gemini code theft.",
+    "source": "https://stockanalysis.com/stocks/net/",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "GOOGL",
+    "headline": "Google expects to match Nvidia's AI chip volume in 2027, Reuters reports",
+    "summary": "Reuters cited two unnamed people and gave no number; Google declined to comment. JPMorgan forecasts 9.5M Google chips against 10.3M for Nvidia. Meta is reported to be renting most of the 2027 capacity at Crux AI, a Google-backed venture.",
+    "source": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "SKHY",
+    "headline": "Shinhan cuts its SK Hynix target 37% to KRW 1.9M, keeps Buy",
+    "summary": "It said Chinese cloud firms are delaying data centres. It cut its Q4 DRAM shipment growth forecast to 20% from 24%, and 2027 operating profit by 2.9%.",
+    "source": "https://en.sedaily.com/market/2026/12/30/sk-hynix-target-price-cut-to-19-million-won-despite-100",
+    "impact": "negative"
+  },
+  {
     "date": "2026-12-30",
     "ticker": "MACRO",
     "headline": "Fed minutes: almost all officials expect more rate rises",
@@ -494,149 +638,5 @@
     "summary": "The gap widened 8.7% from October, against forecasts for a small narrowing. Capital goods imports rose 5.2%, partly AI equipment, while exports fell 3.0%; that weighs on Q4 growth estimates.",
     "source": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/",
     "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "MARKET",
-    "headline": "US stocks slip at midday on the chip bill and Cuba strike",
-    "summary": "Around 12:11pm ET the S&P 500 was down 0.4% and the Nasdaq 0.7%. The chip index was down 0.7%, after falling as much as 1.8% early on.",
-    "source": "https://pro.thestreet.com/stock-market-today/2026-12-28",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "ANTHROPIC",
-    "headline": "Michael Burry says shorting Anthropic is 'getting close'; shares slip about 1%",
-    "summary": "He made the comment to subscribers on December 21 and disclosed no short position. The stock was up 89% in a month at midday Monday (US).",
-    "source": "https://247wallst.com/investing/2026/12/28/right-it-would-be-a-short-and-it-is-getting-close-says-michael-burry-about-anthropic-the-stock-has-soared-89-in-a-month/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "1211.HK",
-    "headline": "BYD to invest about HK$390M more in driving-chip maker Horizon Robotics",
-    "summary": "The two also signed a five-year cooperation deal on chips and driver assistance. Warrants could lift BYD's total to about HK$780M.",
-    "source": "https://www.onvista.de/news/2026/12-28-eqs-news-byd-taetigt-weitere-investition-in-horizon-robotics-und-baut-die-strategische-zusammenarbeit-in-kernbereichen-wie-chips-intelligentes-fahren-lieferkette-und-expansion-ins-ausland-aus-0-37-26597689",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "OPENAI",
-    "headline": "FT: OpenAI's growth slows and Q4 misses its own targets",
-    "summary": "Cash burn was $13.5B in the latest quarter. It still aims to list in the first half of 2027.",
-    "source": "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "NVDA",
-    "headline": "Singapore charges former Nvidia customer Megaspeed over $162M of chip servers",
-    "summary": "Police allege it conspired to illegally transfer 576 servers in 2024. Megaspeed denies wrongdoing, Nvidia is not charged, and the case returns February 22.",
-    "source": "https://stockanalysis.com/news/singapore-charges-megaspeed-nvidia-servers/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "TSM",
-    "headline": "Trump calls Taiwan part of China; TSMC little changed in Taipei",
-    "summary": "Taiwan rejected the remark. The White House had not said whether it signals a policy change.",
-    "source": "https://thecompanychronicle.com/story/trump-calls-taiwan-part-of-china-taipei-taiwan-is-taiwan",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "BABA",
-    "headline": "Alibaba down about 2% in Hong Kong at midday Monday",
-    "summary": "The Hang Seng fell 1.0% and its tech index 2.5% as the US chip bill moved closer to law. This is a midday reading, not the close.",
-    "source": "https://longbridge.com/en/news/309840976",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "MARKET",
-    "headline": "Asian shares and US futures fall as the chip bill heads into law",
-    "summary": "At about 4pm AEST Monday the Kospi was down 2.2%, the Hang Seng 1.2% and Nasdaq 100 futures 0.8%. These are not closing figures; US markets reopen tonight.",
-    "source": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "MACRO",
-    "headline": "Oil little changed as the US proposes direct talks with Iran",
-    "summary": "Brent was near $90.67 and US crude near $81.04 early Monday. Iran has not replied, and its military says four tankers hit mines near Hormuz.",
-    "source": "https://www.933thedrive.com/2026/12/27/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-28",
-    "ticker": "MACRO",
-    "headline": "Bank of Japan leans towards more rate hikes, with no timetable",
-    "summary": "The weak yen helped make the case for December's rise to 1.5%, though two members wanted to hold. It next meets January 21-22.",
-    "source": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-27",
-    "ticker": "MACRO",
-    "headline": "China finishes two probes into US trade barriers but withholds the findings",
-    "summary": "The commerce ministry says it will announce its conclusions in due course. That leaves Beijing a possible response as the US chip bill nears law.",
-    "source": "https://www.cnbc.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-27",
-    "ticker": "NVDA",
-    "headline": "Trump will not sign or veto the China chip bill, so it becomes law January 1",
-    "summary": "It bars licences to sell Nvidia's Blackwell chips to China; weaker chips can still be licensed with 15 days' notice to Congress. Congress sent him the bill on December 21.",
-    "source": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-27",
-    "ticker": "ANTHROPIC",
-    "headline": "WSJ: North Korean hackers used Claude, ChatGPT, Gemini and Grok in crypto thefts",
-    "summary": "The FBI links the scheme to more than $400M in stolen crypto. Anthropic and OpenAI said they shut down linked accounts earlier this year.",
-    "source": "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-27",
-    "ticker": "1211.HK",
-    "headline": "BYD starts rolling out free city driving assistance to about 3 million cars in China",
-    "summary": "The update runs in three batches to the end of February and needs no LiDAR. Drivers must still keep their hands on the wheel.",
-    "source": "https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life/",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-27",
-    "ticker": "MACRO",
-    "headline": "China's industrial profit growth slows to 4.9% in November",
-    "summary": "It was 20.1% in October. Profits are up 14.8% for the year to November, mostly from electronics makers.",
-    "source": "https://english.news.cn/20261227/2f43929b76a84e3583f09df94fb11d4f/c.html",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-26",
-    "ticker": "AMZN",
-    "headline": "FT: Amazon in slow talks to let Meta and OpenAI shopping agents in",
-    "summary": "Amazon wants a fee for its data and has blocked both agents so far. Ads are forecast at about a tenth of its roughly $830B revenue this year.",
-    "source": "https://stockanalysis.com/news/amazon-talks-meta-openai-ai-shopping-agents/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-26",
-    "ticker": "SKHY",
-    "headline": "SK Hynix starts producing its next AI memory chip early",
-    "summary": "First HBM4E units go to customers for approval; no volume date was given. An Omdia analyst expects Samsung to match its HBM shipments next year.",
-    "source": "https://stockanalysis.com/news/sk-hynix-hbm4e-mass-production/",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-25",
-    "ticker": "ANTHROPIC",
-    "headline": "Claude can now store passwords and sign in to websites for users",
-    "summary": "The beta is for paid US users and asks for approval at each sign-in by default. AppleInsider advised leaving it off because of hijacking risk.",
-    "source": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
-    "impact": "neutral"
   }
 ]
