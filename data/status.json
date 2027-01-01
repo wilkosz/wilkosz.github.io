@@ -1,10 +1,10 @@
 {
-  "as_of": "2027-01-01T06:15",
-  "market_summary": "US stocks fell for a fourth day on Thursday, the last session of 2026. The S&P 500 closed down 0.9%, the Nasdaq 1.0% and the chip index 1.6%, smaller falls than at midday. For the year the S&P 500 rose 6.1%, the Nasdaq 5.4% and the Dow 3.0%, the weakest year since 2022. The 10-year yield closed at 5.21% and US crude rose 5.9% to $80.87 on reports of possible new Iran strikes; Trump later said \"nothing imminent\". South Korea's December chip exports hit a record. US markets and the ASX are shut Friday. The US chip bill is due to become law by Saturday 3pm AEST unless vetoed.",
+  "as_of": "2027-01-01T18:10",
+  "market_summary": "US markets and the ASX were shut Friday, so prices are unchanged from Thursday, when the S&P 500 fell 0.9% and the 10-year yield closed at 5.21%. Trump raised the tariff on Canadian cars to 35% from 25%, but it has not started yet. Five foreign ministers plan to visit Tehran, reportedly on Sunday, after oil jumped on reports of possible new US strikes. The US chip bill is due to become law by Saturday 3pm AEST unless vetoed, and China has named no response. Next week's main event is the US jobs report on Friday at 11:30pm AEST. Economists expect about 67,000 new jobs, after a loss of 6,000 in November.",
   "takes": {
     "AMZN": {
       "take": "hold",
-      "reason": "Closed down 0.7% Thursday, less than the S&P 500's 0.9%. Ended 2026 up 17.0%. No major company news found.",
+      "reason": "US markets were shut Friday. Closed down 0.7% Thursday, less than the S&P 500's 0.9%, and ended 2026 up 17.0%. No major company news found.",
       "price_usd": 270.02,
       "updated": "2027-01-01",
       "pe_forward": 27.27,
@@ -36,15 +36,15 @@
     },
     "FIGR": {
       "take": "hold",
-      "reason": "Closed up 2.3% Thursday, the best of the listed holdings; no cause found. Ended 2026 down 40.1%. The new finance chief was due to start January 1.",
+      "reason": "US markets were shut Friday. Closed up 2.3% Thursday, the best of the listed holdings; no cause found. Ended 2026 down 40.1%. The new finance chief's start date was January 1.",
       "price_usd": 24.45,
       "updated": "2027-01-01",
-      "pe_forward": 16.21,
+      "pe_forward": 16.75,
       "source": "https://stockanalysis.com/stocks/figr/"
     },
     "GOOGL": {
       "take": "hold",
-      "reason": "Closed down 0.3% Thursday, less than the market. Ended 2026 down 10.1%. California's limits on feeds for under-16s were due to start January 1; Google plans to appeal.",
+      "reason": "US markets were shut Friday. Closed down 0.3% Thursday and ended 2026 down 10.1%. New York's AI safety law took effect January 1; Google is one of six registered developers that must report serious incidents within 72 hours.",
       "price_usd": 281.25,
       "updated": "2027-01-01",
       "pe_forward": 20.4,
@@ -59,7 +59,7 @@
     },
     "META": {
       "take": "hold",
-      "reason": "Closed down 0.3% Thursday, less than the market. Ended 2026 up 6.5%. California's limits on feeds for under-16s were due to start January 1; Meta plans to appeal.",
+      "reason": "US markets were shut Friday. Closed down 0.3% Thursday and ended 2026 up 6.5%. New York's AI safety law took effect January 1; Meta is one of six registered developers that must report serious incidents within 72 hours.",
       "price_usd": 703.13,
       "updated": "2027-01-01",
       "pe_forward": 21.63,
@@ -91,7 +91,7 @@
     },
     "NVDA": {
       "take": "hold",
-      "reason": "Closed down 1.3% Thursday. Ended 2026 down 27.7%, after a 41% fall in the fourth quarter. The China chip bill is due to become law by Saturday 3pm AEST unless vetoed.",
+      "reason": "US markets were shut Friday. Closed down 1.3% Thursday and ended 2026 down 27.7%. The China chip bill is due to become law by Saturday 3pm AEST unless vetoed. China has named no response yet.",
       "price_usd": 134.85,
       "updated": "2027-01-01",
       "pe_forward": 9.34,
@@ -110,7 +110,7 @@
       "reason": "Closed down 0.7% Thursday in New York, less than the S&P 500. Ended 2026 up 11.6%. TrendForce says its tight capacity is holding up network chip orders. Next results January 14.",
       "price_usd": 339.09,
       "updated": "2027-01-01",
-      "pe_forward": 16.4,
+      "pe_forward": 16.38,
       "source": "https://stockanalysis.com/stocks/tsm/"
     },
     "STRIPE": {
@@ -123,7 +123,7 @@
     },
     "OPENAI": {
       "take": "hold",
-      "reason": "No new round found. The latest valuation is still $1.25T, from November. The FT reported on December 28 that it is behind its Q4 revenue targets.",
+      "reason": "No new round found. The latest valuation is still $1.25T, from November. New York's AI safety law took effect January 1 and covers OpenAI, which supports it.",
       "price_usd": null,
       "updated": "2027-01-01",
       "mark_multiple": 7.96,
@@ -131,11 +131,11 @@
     }
   },
   "headlines": [
-    "S&P 500 closed down 0.9% Thursday, its fourth fall in a row. It ended 2026 up 6.1%, its weakest year since 2022.",
-    "Trump said \"nothing imminent\" on Iran strikes, after oil had settled about 6% higher and the 10-year yield had closed at 5.21%.",
-    "Micron fell 2.6%, its ninth fall in a row, but ended 2026 up 138%. South Korea's December chip exports rose 258% to a record.",
-    "Anthropic closed down 5.7%, then admitted sending users' chat titles to an outside firm. More shares can be sold from January 5.",
-    "Ten of 14 listed holdings fell Thursday. loanDepot fell 4.8%; Figure rose 2.3%. No take or pick changes.",
-    "US chip bill is due to become law by Saturday 3pm AEST unless vetoed. US and ASX reopen Monday."
+    "US and ASX were shut Friday, so prices are unchanged. Both reopen Monday. No take or pick changes.",
+    "US chip bill is due to become law by Saturday 3pm AEST unless vetoed. China has named no response yet.",
+    "Five foreign ministers plan to visit Tehran, reportedly Sunday. Blasts were heard near the Strait of Hormuz Friday; the US denied any strikes.",
+    "BYD sold 4.61M vehicles in 2026, up just 0.07%. Overseas sales rose 76.5%, which means sales in China fell.",
+    "Trump raised the tariff on Canadian cars to 35% from 25%. The start date is not set; Canada says it will respond.",
+    "New York's AI safety law took effect. Anthropic, OpenAI, Google and Meta must report serious incidents within 72 hours."
   ]
 }

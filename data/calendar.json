@@ -54,12 +54,12 @@
     {
       "key": "2027-01-01-byd-deliveries",
       "date": "2027-01-01",
-      "time": "TBC (expected, not confirmed)",
+      "time": "Released Fri by a BYD executive; exchange filing to come",
       "ticker": "BYD",
-      "title": "BYD December and full-year sales",
+      "title": "BYD sales: 483,860 in December, 4.61M in 2026",
       "type": "other",
-      "why": "Needs 480,522 in December to match 2025",
-      "link": "https://cnevpost.com/2026/12/01/byd-nev-sales-nov-2026/"
+      "why": "Full year up just 0.07%; overseas up 76.5%",
+      "link": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
     },
     {
       "key": "2027-01-01-holiday",
@@ -90,6 +90,16 @@
       "type": "macro",
       "why": "Record $141.3B against an 87.9% forecast; chips up 258.5% to $74.45B",
       "link": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+    },
+    {
+      "key": "2027-01-03-tehran-ministers",
+      "date": "2027-01-03",
+      "time": "Time TBC (date reported by Axios)",
+      "ticker": "MACRO",
+      "title": "Five foreign ministers due in Tehran for talks",
+      "type": "other",
+      "why": "Could ease or raise the risk of new US strikes before oil trading resumes",
+      "link": "https://3news.com/news/world/trump-iran-strikes-not-imminent-tehran-talks-ministers"
     },
     {
       "key": "2027-01-04-fed-barr-ai",
@@ -288,7 +298,7 @@
       "ticker": "MACRO",
       "title": "US jobs report (Dec)",
       "type": "macro",
-      "why": "Last big labour read before the Jan 27 Fed decision",
+      "why": "Forecast: 67,000 jobs, unemployment 4.1%. Last big labour read before the Jan 27 Fed decision",
       "link": "https://www.bls.gov/schedule/2027/01_sched.htm"
     },
     {
