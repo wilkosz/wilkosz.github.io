@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-31T12:31",
-  "summary": "Quiet day. All 30 listed finds are still for sale at the same prices. Two swaps: a Pickles fuel pod at Wagga and a heavier-looking ripper at Walla Walla. No new tractor, home or disc plough beat what is already listed.",
+  "as_of": "2027-01-01T00:31",
+  "summary": "Quiet day with one addition. All 30 listed finds are still for sale at the same prices. A 28-plate offset disc at Shepparton went on for $8,000 and replaces the Heathcote 24-plate. No new tractor, home, ripper or diesel tank beat what is already listed.",
   "headlines": [
+    "New disc: 28-plate heavy duty trailing offset, $8,000 at Shepparton, about 200km. Width not stated, so ask first.",
     "Nothing sold and no prices moved: all 30 finds re-opened and still listed.",
-    "New ripper: Anders linkage unit, heavy frame, $350 at Walla Walla, 230km. Tyne count not stated.",
-    "Diesel: 400 L pod with pump at Pickles Wagga, 160km. Untested; bidding starts 16 January, 9am.",
-    "Just over size: overhead diesel tank with ladder, tap and hose, 500 gallons (about 2,270 L), $380 at Wagga, listed today.",
-    "Best tractor call is unchanged: 2013 John Deere 5093E with loader, 1,748 hours, $70,000 ONO at Culcairn, 260km."
+    "Best tractor call is unchanged: 2013 John Deere 5093E with loader, 1,748 hours, $70,000 ONO at Culcairn, 260km.",
+    "Diesel near miss: 200 L+ poly ute cell with 12V pump, $500 firm at Seymour, about 330km.",
+    "Dates: Pickles Wagga diesel pod opens 16 January, 9am; Case JX100 with loader at Jindera closes 28 January, 5pm."
   ],
   "finds": [
     {
@@ -31,7 +31,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-28",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1464338232242193.jpg"
     },
     {
@@ -52,7 +52,7 @@
       "why": "Cheapest single-tyne on the list; pair it with a trip to Young.",
       "status": "live",
       "first_seen": "2026-11-18",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/gumtree-1325743618.jpg",
       "photo_url": "https://images.gumtree.com.au/image/private/t_$_s-l800/gumtree/b82c8503-83fc-44b0-a0fe-e0b325ddbcbf.jpg",
       "price_note": null,
@@ -81,7 +81,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-10-02",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1529309308826340.jpg"
     },
     {
@@ -105,7 +105,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1037189516096349.jpg"
     },
     {
@@ -130,7 +130,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-2575191406325796.jpg"
     },
     {
@@ -156,7 +156,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1092320053284936.jpg"
     },
     {
@@ -182,7 +182,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1032322419300052.jpg"
     },
     {
@@ -207,7 +207,7 @@
       "why": "850 L for $400 and used for diesel by the seller; listed 12 weeks, so ask when it was last in use. Budget for a pump or a stand.",
       "status": "live",
       "first_seen": "2026-12-23",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1680015046874285.jpg",
       "price_note": null,
       "ends": null
@@ -233,7 +233,7 @@
       "why": "The tank-and-stand option for $500: gravity feeds a tractor with no pump, but it's rusty, so check inside for scale and leaks.",
       "status": "live",
       "first_seen": "2026-10-22",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-2603503066789216.jpg",
       "price_note": null,
       "ends": null
@@ -260,7 +260,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1095393676546465.jpg"
     },
     {
@@ -284,7 +284,7 @@
       "why": "1000 L towable cart with a 12V pump, 30km away, at under half the price of the Coleambally cart; listed in June, so ring to check it's still there.",
       "status": "live",
       "first_seen": "2026-10-22",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/farmtender-131044.jpg",
       "photo_url": "https://media.farmtender.com.au/listings/6a1e4a4435776/large/f868ee7c47b91b576f64d7284c0e5140.jpg",
       "ends": null
@@ -359,7 +359,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/pickles-62515233.jpg",
       "photo_url": "https://www.pickles.com.au/images/transform/w_detail/3dffdb59-8bb3-4f92-a384-9b16680378d3/4d18b036-aafb-49c3-8b01-00fab699d9c6.jpeg"
     },
@@ -387,7 +387,7 @@
       "why": "The only disc on the list with plates, width and hp all stated and all inside your limits; you pay new money for that.",
       "status": "live",
       "first_seen": "2026-12-30",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fms-oag-ad-26490272.jpg",
       "photo_url": "https://farmmachinerysales.pxcrush.net/farmmachinerysales/cars/dealer/7wew2ah46msptocpih45rkukv.jpg",
       "ends": null
@@ -411,7 +411,7 @@
       "why": "A third of the price of the next-cheapest disc; budget a lift ram and check width is under 3.5 m.",
       "status": "live",
       "first_seen": "2026-11-08",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1605224174739541.jpg",
       "price_note": null,
       "ends": null
@@ -465,33 +465,8 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-22",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1132205929441280.jpg"
-    },
-    {
-      "key": "fb-1604997067959313",
-      "want": "offset-discs",
-      "title": "International 24-plate trailing offset disc",
-      "price_aud": 5500,
-      "price_note": "inc GST, was $5,950",
-      "location": "Heathcote, VIC",
-      "distance_km": 370,
-      "detail": [
-        "24 plates",
-        "trailing, hydraulic hoses in the photo",
-        "good working condition",
-        "loading available on site",
-        "width and hp rating not stated"
-      ],
-      "source": "Facebook Marketplace",
-      "url": "https://www.facebook.com/marketplace/item/1604997067959313/",
-      "verdict": "decent",
-      "why": "Known maker with 24 plates and $450 off, but 370km away; ask for the width.",
-      "status": "live",
-      "first_seen": "2026-12-29",
-      "updated": "2026-12-31",
-      "photo": "img/finds/fb-1604997067959313.jpg",
-      "ends": null
     },
     {
       "key": "fb-1096043223368086",
@@ -516,7 +491,7 @@
       "why": "Closest used 28-plate, with the bearing work done. Measure the width and check plate wear in person.",
       "status": "live",
       "first_seen": "2026-09-28",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "ends": null,
       "photo": "img/finds/fb-1096043223368086.jpg"
     },
@@ -570,9 +545,34 @@
       "why": "New 24-plate with the width stated for $7,890; light for a tractor over 100hp, and you put it together.",
       "status": "live",
       "first_seen": "2026-12-30",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1576107450589526.jpg",
       "ends": null
+    },
+    {
+      "key": "fb-1175540391853505",
+      "want": "offset-discs",
+      "title": "28-plate heavy duty trailing offset disc, width not stated",
+      "price_aud": 8000,
+      "price_note": "search card showed it marked down from $10,000",
+      "location": "Shepparton, VIC",
+      "distance_km": 200,
+      "detail": [
+        "28 plates",
+        "heavy duty per seller, ad titled 2023",
+        "hydraulic lift and transport wheels (photos)",
+        "frame lettering looks like Ennor, maker not stated",
+        "width and hp rating not stated"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1175540391853505/",
+      "verdict": "decent",
+      "why": "28 plates at 200km, but heavy Ennor models can run past 3.5 m at this size; get the width before driving down.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2027-01-01",
+      "updated": "2027-01-01",
+      "photo": "img/finds/fb-1175540391853505.jpg"
     },
     {
       "key": "fb-1117657974131225",
@@ -597,7 +597,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-09-30",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1117657974131225.jpg"
     },
     {
@@ -623,7 +623,7 @@
       "why": "Premium model from the same Cobram dealer with the kitchen fitted; it clears every must and every prefer at 180km.",
       "status": "live",
       "first_seen": "2026-09-28",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "price_note": "plus GST if applicable",
       "ends": null,
       "photo": "img/finds/fb-1729183591520678.jpg"
@@ -647,7 +647,7 @@
       "why": "Same 2-bed-plus-bathroom spec as the Cobram units at $24,000, 210km away.",
       "status": "live",
       "first_seen": "2026-12-19",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1380957247340183.jpg",
       "price_note": null,
       "ends": null
@@ -674,7 +674,7 @@
       "why": "Nearest finished 2-bedroom on the list; the ad also says to message for pricing, so confirm $25,900 and where the unit is.",
       "status": "live",
       "first_seen": "2026-12-29",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1488151552831255.jpg",
       "ends": null
     },
@@ -701,7 +701,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-28",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1455605906537369.jpg"
     },
     {
@@ -727,7 +727,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-21",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1087970224119007.jpg"
     },
     {
@@ -751,7 +751,7 @@
       "why": "5-year warranty, no hours and a 1,300kg loader for $51,990; the unknown is freight.",
       "status": "live",
       "first_seen": "2026-11-27",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/m4u-1022254.jpg",
       "photo_url": "https://media.machines4u.com.au/machinery/54/1022254/LOVOL-90HP-4WD-A-C-Cabin-Tractor-with-4-in-1-Bucket-Shuttle-Shift-1-300kg_73310205.i.jpg",
       "ends": null
@@ -780,7 +780,7 @@
       "why": "Cheapest used cab-and-loader tractor on the list, with 1,805 hours; ask which yard it is in.",
       "status": "live",
       "first_seen": "2026-12-23",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fms-oag-ad-26653764.jpg",
       "photo_url": "https://farmmachinerysales.pxcrush.net/farmmachinerysales/cars/dealer/982uo49ykr81gpmmoyllrbwe8.jpg",
       "ends": null
@@ -811,7 +811,7 @@
       "status": "live",
       "ends": null,
       "first_seen": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/m4u-1022255.jpg",
       "photo_url": "https://media.machines4u.com.au/machinery/55/1022255/LOVOL-110HP-POWERSHIFT-4WD-A-C-CABIN-TRACTOR-WITH-4IN1-BUCKET-COMBO-DEAL-5-YEARS-WARRANTY_72855555.i.jpg"
     },
@@ -837,7 +837,7 @@
       "why": "Clears every must at the top of the band: JD loader tractor under 2,000 hours, 260km away, and the price is ONO.",
       "status": "live",
       "first_seen": "2026-11-15",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1450344739854512.jpg",
       "ends": null
     },
@@ -864,7 +864,7 @@
       "why": "A five-year-old 115hp cab tractor with loader that clears every must, but GST takes it to $77,000, near the top of the band.",
       "status": "live",
       "first_seen": "2026-12-30",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/fb-1351387397039734.jpg",
       "ends": null
     },
@@ -890,7 +890,7 @@
       "status": "live",
       "ends": "2027-01-28",
       "first_seen": "2026-12-18",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "photo": "img/finds/auctionsplus-case-jx100-jindera.jpg",
       "photo_url": "https://auctionsplusblob.blob.core.windows.net/apmediaprod/Thumbnails/1639330306296244033_f01b83d3-784d-48ed-b7af-6b31e835ba6f.webp"
     }
