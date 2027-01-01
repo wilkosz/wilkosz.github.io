@@ -1,36 +1,6 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "events": [
-    {
-      "key": "2026-12-30-fomc-minutes",
-      "date": "2026-12-30",
-      "time": "2:00pm ET = 5:00am AEST Thu (released)",
-      "ticker": "MACRO",
-      "title": "FOMC minutes from Dec 8-9 hike",
-      "type": "central_bank",
-      "why": "Almost all officials expect further rate rises; most say inflation progress has stalled",
-      "link": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
-    },
-    {
-      "key": "2026-12-30-chicago-pmi",
-      "date": "2026-12-30",
-      "time": "9:45am ET = 12:45am AEST Thu (released)",
-      "ticker": "MACRO",
-      "title": "Chicago PMI (Dec)",
-      "type": "macro",
-      "why": "53.9, from 57.4; about 56.6 expected",
-      "link": "https://tradingeconomics.com/united-states/chicago-pmi"
-    },
-    {
-      "key": "2026-12-30-eia-crude",
-      "date": "2026-12-30",
-      "time": "10:30am ET = 1:30am AEST Thu (released)",
-      "title": "US weekly crude oil stockpiles",
-      "ticker": "MACRO",
-      "type": "macro",
-      "why": "Up 4.96M barrels; a fall of 2.1M was expected",
-      "link": "https://pro.thestreet.com/stock-market-today/2026-12-30"
-    },
     {
       "key": "2026-12-31-china-pmi",
       "date": "2026-12-31",
@@ -74,7 +44,7 @@
     {
       "key": "2026-12-31-korea-china-fab-licences",
       "date": "2026-12-31",
-      "time": "End of day (US); no renewal found by 4:10am AEST Fri",
+      "time": "End of day (US); no renewal found by Fri afternoon AEST",
       "ticker": "SKHY",
       "title": "US permits for SK Hynix and Samsung plants in China expire",
       "type": "other",
@@ -114,12 +84,32 @@
     {
       "key": "2027-01-01-korea-exports",
       "date": "2027-01-01",
-      "time": "9:00am Seoul = 10:00am AEST",
+      "time": "9:00am Seoul = 10:00am AEST (released)",
       "ticker": "SKHY",
-      "title": "South Korea exports (Dec)",
+      "title": "South Korea exports (Dec): up 103.3%",
       "type": "macro",
-      "why": "Up 87.9% expected, after 100.3%; chips are the driver",
-      "link": "https://wifc.com/2026/12/28/south-korea-december-exports-seen-rising-87-9-as-chip-boom-endures-reuters-poll/"
+      "why": "Record $141.3B against an 87.9% forecast; chips up 258.5% to $74.45B",
+      "link": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+    },
+    {
+      "key": "2027-01-04-fed-barr-ai",
+      "date": "2027-01-04",
+      "time": "8:00am ET = 11:00pm AEST Mon",
+      "ticker": "MACRO",
+      "title": "Fed Governor Barr on a panel about AI, productivity and policy",
+      "type": "central_bank",
+      "why": "How the Fed sees AI affecting growth and rates",
+      "link": "https://www.federalreserve.gov/newsevents/2027-january.htm"
+    },
+    {
+      "key": "2027-01-04-fed-cook-ai",
+      "date": "2027-01-04",
+      "time": "2:30pm ET = 5:30am AEST Tue",
+      "ticker": "MACRO",
+      "title": "Fed Governor Cook on a panel about generative AI in economics",
+      "type": "central_bank",
+      "why": "Topic is economists' use of AI; may not touch on rates",
+      "link": "https://www.federalreserve.gov/newsevents/2027-january.htm"
     },
     {
       "key": "2027-01-05-amd-ces",
@@ -232,6 +222,16 @@
       "link": "https://www.richmondfed.org/press_room/media_advisories/2026/20261222_barkin_raleigh"
     },
     {
+      "key": "2027-01-06-fed-bowman",
+      "date": "2027-01-06",
+      "time": "5:00pm ET = 8:00am AEST Thu",
+      "ticker": "MACRO",
+      "title": "Fed Vice Chair for Supervision Bowman speaks to California bankers",
+      "type": "central_bank",
+      "why": "Topic not announced; bank rules matter for AXOS",
+      "link": "https://www.federalreserve.gov/newsevents/2027-january.htm"
+    },
+    {
       "key": "2027-01-06-lenovo-ces-keynote",
       "date": "2027-01-06",
       "time": "5:00pm PT = 11:00am AEST Thu",
@@ -272,6 +272,16 @@
       "link": "https://www.census.gov/economic-indicators/calendar-listview.html"
     },
     {
+      "key": "2027-01-07-fed-jefferson",
+      "date": "2027-01-07",
+      "time": "12:00pm ET = 3:00am AEST Fri",
+      "ticker": "MACRO",
+      "title": "Fed Vice Chair Jefferson on bank lending and monetary policy",
+      "type": "central_bank",
+      "why": "A policy speech the day before the jobs report; webcast live",
+      "link": "https://www.federalreserve.gov/newsevents/2027-january.htm"
+    },
+    {
       "key": "2027-01-08-us-jobs",
       "date": "2027-01-08",
       "time": "8:30am ET = 11:30pm AEST Fri",
@@ -290,6 +300,16 @@
       "type": "other",
       "why": "Would add a public forward price for AI compute; approval still pending",
       "link": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizationProducts/62544"
+    },
+    {
+      "key": "2027-01-08-us-michigan-sentiment",
+      "date": "2027-01-08",
+      "time": "10:00am ET = 1:00am AEST Sat",
+      "ticker": "MACRO",
+      "title": "US consumer sentiment, University of Michigan (Jan, early)",
+      "type": "macro",
+      "why": "Includes inflation expectations; same day as the jobs report",
+      "link": "https://www.sca.isr.umich.edu/"
     },
     {
       "key": "2027-01-08-samsung-guidance",
@@ -352,6 +372,16 @@
       "link": "https://www.bls.gov/schedule/2027/01_sched.htm"
     },
     {
+      "key": "2027-01-13-fed-beige-book",
+      "date": "2027-01-13",
+      "time": "2:00pm ET = 5:00am AEST Thu (date from an early-2026 Reuters diary)",
+      "ticker": "MACRO",
+      "title": "Fed Beige Book",
+      "type": "central_bank",
+      "why": "Regional business conditions before the Jan 27 rate decision",
+      "link": "https://www.itiger.com/news/2607024441"
+    },
+    {
       "key": "2027-01-14-us-ppi",
       "date": "2027-01-14",
       "time": "8:30am ET = 11:30pm AEST Thu",
@@ -360,6 +390,16 @@
       "type": "macro",
       "why": "Feeds the Fed's preferred inflation gauge",
       "link": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    },
+    {
+      "key": "2027-01-14-china-trade",
+      "date": "2027-01-14",
+      "time": "Late morning Beijing = early afternoon AEST (time unconfirmed)",
+      "ticker": "MACRO",
+      "title": "China exports and imports (Dec)",
+      "type": "macro",
+      "why": "Exports rose 30.2% in November; matters for BABA and BYD",
+      "link": "https://tradingeconomics.com/china/exports-yoy"
     },
     {
       "key": "2027-01-14-us-banks-earnings",
@@ -372,6 +412,16 @@
       "link": "https://www.jpmorganchase.com/ir/news/2026/jpmc-to-host-fourth-quarter-and-full-year-2026-earnings-call"
     },
     {
+      "key": "2027-01-14-bok-rate-decision",
+      "date": "2027-01-14",
+      "time": "About 10:00am Seoul = 11:00am AEST (expected)",
+      "ticker": "SKHY",
+      "title": "Bank of Korea rate decision",
+      "type": "central_bank",
+      "why": "Rate is 3.25% after three rises in 2026",
+      "link": "https://tradingeconomics.com/south-korea/interest-rate"
+    },
+    {
       "key": "2027-01-14-tsm-earnings",
       "date": "2027-01-14",
       "time": "2:00pm Taipei = 4:00pm AEST",
@@ -380,6 +430,36 @@
       "type": "earnings",
       "why": "2027 spending plan is an early read on AI chip demand",
       "link": "https://investor.tsmc.com/english/financial-calendar"
+    },
+    {
+      "key": "2027-01-15-us-retail-sales",
+      "date": "2027-01-15",
+      "time": "8:30am ET = 11:30pm AEST Fri",
+      "ticker": "MACRO",
+      "title": "US retail sales (Dec)",
+      "type": "macro",
+      "why": "Holiday spending read; matters for AMZN",
+      "link": "https://www.census.gov/economic-indicators/calendar-listview.html"
+    },
+    {
+      "key": "2027-01-15-us-industrial-production",
+      "date": "2027-01-15",
+      "time": "9:15am ET = 12:15am AEST Sat",
+      "ticker": "MACRO",
+      "title": "US industrial production (Dec)",
+      "type": "macro",
+      "why": "Factory and utility output",
+      "link": "https://www.federalreserve.gov/newsevents/2027-january.htm"
+    },
+    {
+      "key": "2027-01-15-bank-of-america-earnings",
+      "date": "2027-01-15",
+      "time": "About 6:45am ET = 9:45pm AEST Fri",
+      "ticker": "MARKET",
+      "title": "Bank of America Q4 results",
+      "type": "earnings",
+      "why": "Consumer spending and credit; call 8:30am ET = 11:30pm AEST",
+      "link": "https://finviz.com/news/338849/bank-of-america-announces-fourth-quarter-2026-and-quarterly-2027-financial-reporting-dates"
     }
   ]
 }

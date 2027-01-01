@@ -1,5 +1,93 @@
 [
   {
+    "date": "2027-01-01",
+    "ticker": "MACRO",
+    "headline": "Trump says \"nothing imminent\" on new Iran strikes",
+    "summary": "He spoke on Thursday night US time, after oil had settled. He added that Iran is \"misbehaving\". Iran plans to host talks with regional countries; Axios reports they are set for Sunday.",
+    "source": "https://bdnews24.com/world/middle-east/fnn4pvijv6",
+    "impact": "neutral"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "MACRO",
+    "headline": "China promises retaliation for the US ban on Chinese cars",
+    "summary": "The commerce ministry called the law \"highly malicious\" and said measures will be announced at an appropriate time. It named no steps.",
+    "source": "https://en.sedaily.com/world/2027/01/01/china-vows-retaliation-over-trumps-ban-on-chinese-made-cars",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "1211.HK",
+    "headline": "Director of BYD's electronics unit held in criminal custody",
+    "summary": "BYD Electronic suspended Jiang Xiang-rong, who is also a BYD vice president, on December 31. It says the matter does not involve the company or its finances. The reason for the custody was not given.",
+    "source": "https://cnevpost.com/2027/01/01/byd-electronic-executive-director-held-in-criminal-custody/",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "SKHY",
+    "headline": "South Korea's chip exports hit a record $74.45B in December, up 258.5%",
+    "summary": "Total exports rose 103.3% to a record $141.3B, against a forecast of 87.9%. Exports to China rose 146.7% and to the US 163%. For all of 2026, exports were $1.19T, above $1T for the first time. This is an industry reading, not one company's sales.",
+    "source": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MARKET",
+    "headline": "S&P 500 closes down 0.9% and ends 2026 up 6.1%",
+    "summary": "It closed at 7,265.61, its fourth fall in a row. For the year the Nasdaq rose 5.4% and the Dow 3.0%. All three had their smallest gains since 2022. The S&P 500 also fell in each of the last four months, a first since 1941.",
+    "source": "https://finance.yahoo.com/markets/stocks/articles/wall-st-headed-weakest-since-144555348.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MARKET",
+    "headline": "Chip index ends 2026 up 31.9%, but 36% below its June high",
+    "summary": "The Philadelphia chip index fell 1.6% on Thursday. Futures prices imply an 87% chance of another quarter-point Fed rise on January 27.",
+    "source": "https://stockanalysis.com/news/sp-500-ends-2026-weakest-year-since-2022/",
+    "impact": "neutral"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MACRO",
+    "headline": "10-year yield ends 2026 at about 5.2% as oil jumps",
+    "summary": "It rose more than 0.14 points on Thursday, in thin holiday trading. It is the first year-end above 5.1% since 2000. US crude settled up 5.9% at $80.87 and Brent rose 7% to $90.33.",
+    "source": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MRVL",
+    "headline": "Buyers of Marvell and Broadcom network chips face waits of up to two years",
+    "summary": "TrendForce says only these two can reliably supply the most advanced optical signal chips. Both depend on TSMC, which has more orders than it can fill.",
+    "source": "https://longbridge.com/en/news/310198771",
+    "impact": "positive"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "ANTHROPIC",
+    "headline": "Anthropic admits sending users' chat titles to an outside firm for 2.5 years",
+    "summary": "It apologised on Thursday night, after the close. Titles of chats, projects and artifacts went to fraud-detection firm Sift from June 2024 to December 2026. Full chats were not shared. Anthropic is auditing its vendors. Two users filed a proposed class action on Wednesday over a separate hidden test in its desktop app.",
+    "source": "https://stockanalysis.com/news/anthropic-admits-sending-chat-titles-outside-firm/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "ANTHROPIC",
+    "headline": "Anthropic closes down 5.7% on the last trading day of 2026",
+    "summary": "Reports differ on the cause. One links it to a former user's claim that Claude Desktop sent private chat titles to an outside firm. Yahoo pointed at midday to the CEO's security focus and the Grok 5 beta. Up to 303M more shares can be sold from January 5.",
+    "source": "https://stockanalysis.com/news/anthropic-claude-desktop-sift-chat-titles/",
+    "impact": "negative"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "HOOD",
+    "headline": "Goldman trims its Q4 profit estimate for Robinhood by 4%",
+    "summary": "Goldman called December volumes mixed. It kept its Buy rating and $97 target. Robinhood closed down 0.5%, its fourth fall in a row.",
+    "source": "https://stockanalysis.com/stocks/hood/",
+    "impact": "negative"
+  },
+  {
     "date": "2026-12-31",
     "ticker": "MARKET",
     "headline": "US stocks fall again at midday on the last day of 2026",
@@ -550,93 +638,5 @@
     "summary": "It expects standard DRAM contract prices to rise 3-8% in the first quarter and NAND flash prices to fall 3-8%. It cites weak consumer demand and tighter US export rules. Micron was down 3.6% at midday Tuesday.",
     "source": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
     "impact": "negative"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "MU",
-    "headline": "Pentagon's removal of CXMT from its military list is published",
-    "summary": "The notice follows an August court ruling in another company's case. It does not clear CXMT, which can be listed again on other grounds. CXMT is China's largest DRAM maker and competes with Micron.",
-    "source": "https://stockanalysis.com/news/pentagon-removes-cxmt-chinese-military-list/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "TSM",
-    "headline": "TSMC reported to plan record $80B of spending in 2027",
-    "summary": "The figure comes from Taiwan's Commercial Times and is not confirmed by TSMC. It compares with an analyst consensus of $74.3B for 2027 and $57.7B for 2026. The shares were down 1.1% in New York at midday Tuesday.",
-    "source": "https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "MACRO",
-    "headline": "US home price growth slows to 2.4% in October",
-    "summary": "The Case-Shiller 20-city index slowed from 2.6% in September, matching forecasts. Prices rose 0.2% on the month after seasonal adjustment. Chicago rose most, up 6.5% on the year; Seattle fell 2.8%.",
-    "source": "https://tradingeconomics.com/united-states/case-shiller-home-price-index-yoy",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "MACRO",
-    "headline": "China's first test after the chip bill is a January 10 rare earth deadline",
-    "summary": "China's pause on its wider rare earth export rules ends that day. It has said an extension will follow. Beijing has promised countermeasures to the US chip bill but has announced none.",
-    "source": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "1211.HK",
-    "headline": "BYD offers to build cars in the US as a 15-year ban awaits Trump's signature",
-    "summary": "Executive Stella Li made the offer on CBS on Sunday. The bill passed the House 405-7 and would bar Chinese cars until at least 2042, even if built in the US.",
-    "source": "https://carnewschina.com/2026/12/29/byd-offers-to-build-cars-in-america-as-ban-to-2042-awaits-trumps-signature/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "TSM",
-    "headline": "TSMC rises 0.9% in Taipei on Tuesday",
-    "summary": "It rose less than Taiwan's main index, which gained 2.39%, according to Taiwan's Central News Agency.",
-    "source": "https://stockanalysis.com/quote/tpe/2330/history/",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "SKHY",
-    "headline": "SK Hynix recovers part of Monday's fall in Seoul",
-    "summary": "It was up about 3% late Tuesday morning and 2.1% by mid-afternoon, after falling 3.7% on Monday. Analysts said much of the bad news was already in prices.",
-    "source": "https://www.koreatimes.co.kr/economy/20261229/seoul-stocks-up-late-tuesday-morning-on-bargain-hunting",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "MARKET",
-    "headline": "Asian shares rebound Tuesday after the Cuba strike and chip-bill falls",
-    "summary": "Around midday the Kospi was up about 1.5% and the Nikkei 1.3%, after falls on Monday. Both held most of those gains into the afternoon.",
-    "source": "https://investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "MACRO",
-    "headline": "Oil rises about 1% after two tankers are hit near Oman",
-    "summary": "US crude was near $81. The US emergency oil reserve fell to about 256 million barrels, the lowest in records going back to 1982.",
-    "source": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "MACRO",
-    "headline": "Goldman expects one more Fed hike in January, then a cut in November",
-    "summary": "Markets price about two and a half more hikes. Goldman also expects memory prices to rise 10-15% in 2027, after roughly 300% in 2026.",
-    "source": "https://investinglive.com/central-banks/goldman-sees-one-more-fed-hike-then-a-november-cut-defying-bond-market-bets-for-2027/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "MACRO",
-    "headline": "South Korea's December exports seen up 87.9% on chips, Reuters poll finds",
-    "summary": "That would be slower than November's 100.3%, but a 19th straight monthly rise. The figures are due January 1 at 10am AEST.",
-    "source": "https://wifc.com/2026/12/28/south-korea-december-exports-seen-rising-87-9-as-chip-boom-endures-reuters-poll/",
-    "impact": "positive"
   }
 ]

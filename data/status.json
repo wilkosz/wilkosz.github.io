@@ -1,141 +1,141 @@
 {
-  "as_of": "2026-12-31T18:12",
-  "market_summary": "US stocks were falling for a fourth day at midday Thursday, the last session of 2026: the S&P 500 was down 1.4%, the Nasdaq 1.6% and the chip index 2.2%. The 10-year yield jumped to 5.20% from 5.06% as oil rose on reports that Trump is weighing new strikes on Iran; no decision has been made. US crude was near $81, up 5.6%. US jobless claims were 188,000, just under forecasts, but cyberattacks on state systems make the figure unreliable. US markets and the ASX are shut Friday. Next: the US chip bill becomes law by Saturday 3pm AEST unless vetoed.",
+  "as_of": "2027-01-01T06:15",
+  "market_summary": "US stocks fell for a fourth day on Thursday, the last session of 2026. The S&P 500 closed down 0.9%, the Nasdaq 1.0% and the chip index 1.6%, smaller falls than at midday. For the year the S&P 500 rose 6.1%, the Nasdaq 5.4% and the Dow 3.0%, the weakest year since 2022. The 10-year yield closed at 5.21% and US crude rose 5.9% to $80.87 on reports of possible new Iran strikes; Trump later said \"nothing imminent\". South Korea's December chip exports hit a record. US markets and the ASX are shut Friday. The US chip bill is due to become law by Saturday 3pm AEST unless vetoed.",
   "takes": {
     "AMZN": {
       "take": "hold",
-      "reason": "Down 1.1% midday Thursday, slightly less than the S&P 500's 1.4%. Up about 16% for 2026. No major company news found. Next results are February 4 (estimated).",
-      "price_usd": 268.78,
-      "updated": "2026-12-31",
-      "pe_forward": 27.13,
+      "reason": "Closed down 0.7% Thursday, less than the S&P 500's 0.9%. Ended 2026 up 17.0%. No major company news found.",
+      "price_usd": 270.02,
+      "updated": "2027-01-01",
+      "pe_forward": 27.27,
       "source": "https://stockanalysis.com/stocks/amzn/"
     },
     "AXOS": {
       "take": "hold",
-      "reason": "Down 0.7% midday Thursday, about half the market's fall. Down about 10% for 2026. No company news found. Next results are January 28.",
-      "price_usd": 78.02,
-      "updated": "2026-12-31",
-      "pe_forward": 7.74,
+      "reason": "Closed up 0.3% Thursday while the market fell. Ended 2026 down 8.5%. No company news or cause found. Next results are January 28.",
+      "price_usd": 78.83,
+      "updated": "2027-01-01",
+      "pe_forward": 7.83,
       "source": "https://stockanalysis.com/stocks/ax/"
     },
     "BABA": {
       "take": "hold",
-      "reason": "Flat midday Thursday while the S&P 500 fell 1.4%. Down about 44% for 2026. The US chip bill becomes law around January 1, and China has promised a response.",
-      "price_usd": 81.6,
-      "updated": "2026-12-31",
-      "pe_forward": 9.63,
+      "reason": "Closed up 0.7% Thursday in New York while the market fell; no cause found. Ended 2026 down 43.9%. China has promised to answer the US chip and car laws but has named no steps.",
+      "price_usd": 82.19,
+      "updated": "2027-01-01",
+      "pe_forward": 9.7,
       "source": "https://stockanalysis.com/stocks/baba/"
     },
     "ENPH": {
       "take": "watch",
-      "reason": "Down 2.5% midday Thursday, with no company news or clear cause found. Down about 34% for 2026. Next results are February 2 (estimated).",
-      "price_usd": 21.1,
-      "updated": "2026-12-31",
-      "pe_forward": 20.0,
+      "reason": "Closed down 1.0% Thursday, in line with the market, after a bigger fall at midday. Ended 2026 down 33.2%. No company news found.",
+      "price_usd": 21.42,
+      "updated": "2027-01-01",
+      "pe_forward": 20.35,
       "source": "https://stockanalysis.com/stocks/enph/"
     },
     "FIGR": {
       "take": "hold",
-      "reason": "Up 0.4% midday Thursday after three falls in a row, on a day the market fell. Down about 41% for 2026. No company news found. A new finance chief starts January 1.",
-      "price_usd": 24.01,
-      "updated": "2026-12-31",
-      "pe_forward": 15.9,
+      "reason": "Closed up 2.3% Thursday, the best of the listed holdings; no cause found. Ended 2026 down 40.1%. The new finance chief was due to start January 1.",
+      "price_usd": 24.45,
+      "updated": "2027-01-01",
+      "pe_forward": 16.21,
       "source": "https://stockanalysis.com/stocks/figr/"
     },
     "GOOGL": {
       "take": "hold",
-      "reason": "Down 1.2% midday Thursday, in line with the market. Down about 11% for 2026. No new company news found since the California court ruling. Next results are February 3 (estimated).",
-      "price_usd": 278.63,
-      "updated": "2026-12-31",
-      "pe_forward": 20.22,
+      "reason": "Closed down 0.3% Thursday, less than the market. Ended 2026 down 10.1%. California's limits on feeds for under-16s were due to start January 1; Google plans to appeal.",
+      "price_usd": 281.25,
+      "updated": "2027-01-01",
+      "pe_forward": 20.4,
       "source": "https://stockanalysis.com/stocks/googl/"
     },
     "LDI": {
       "take": "watch",
-      "reason": "Down 5.5% midday Thursday, with no company news or clear cause found. Down about 85% for 2026. Mortgage rates rose again this week. Still far below the NYSE's $1 minimum; speculative only.",
-      "price_usd": 0.31,
-      "updated": "2026-12-31",
+      "reason": "Closed down 4.8% Thursday, the worst of the listed holdings; no company news or cause found. Ended 2026 down 84.9%. Still far below the NYSE's $1 minimum; speculative only.",
+      "price_usd": 0.3124,
+      "updated": "2027-01-01",
       "source": "https://stockanalysis.com/stocks/ldi/"
     },
     "META": {
       "take": "hold",
-      "reason": "Down 1.4% midday Thursday, in line with the S&P 500. Up about 5% for 2026. California's youth social media law starts Friday. Next results are January 27 (estimated).",
-      "price_usd": 695.02,
-      "updated": "2026-12-31",
-      "pe_forward": 21.37,
+      "reason": "Closed down 0.3% Thursday, less than the market. Ended 2026 up 6.5%. California's limits on feeds for under-16s were due to start January 1; Meta plans to appeal.",
+      "price_usd": 703.13,
+      "updated": "2027-01-01",
+      "pe_forward": 21.63,
       "source": "https://stockanalysis.com/stocks/meta/"
     },
     "MRVL": {
       "take": "hold",
-      "reason": "Down 2.3% midday Thursday, more than the Nasdaq's 1.6% fall. Up about 81% for 2026. No new company news found.",
-      "price_usd": 154.29,
-      "updated": "2026-12-31",
-      "pe_forward": 20.51,
+      "reason": "Closed down 1.5% Thursday, close to the chip index's 1.6% fall. Ended 2026 up 83.0%. TrendForce says some buyers of its optical network chips face waits of up to two years: strong demand, but supply limits sales.",
+      "price_usd": 155.54,
+      "updated": "2027-01-01",
+      "pe_forward": 20.68,
       "source": "https://stockanalysis.com/stocks/mrvl/"
     },
     "MU": {
       "take": "hold",
-      "reason": "Down 2.6% midday Thursday, on course for a ninth fall in a row and about 21% below its December 17 close. Contract prices for DDR5 chips fell 9.8% in December. Still up about 138% for 2026.",
-      "price_usd": 680.12,
-      "updated": "2026-12-31",
+      "reason": "Closed down 2.6% Thursday, a ninth fall in a row and 20.9% in total. Still ended 2026 up 138.3%. South Korea's December chip exports rose 258%, so demand is holding, but memory contract prices have started to slip.",
+      "price_usd": 680.03,
+      "updated": "2027-01-01",
       "pe_forward": 3.53,
       "source": "https://stockanalysis.com/stocks/mu/"
     },
     "NFLX": {
       "take": "hold",
-      "reason": "Down 0.8% midday Thursday, less than the S&P 500. Down about 34% for 2026. No major company news found. Q4 results are January 21.",
-      "price_usd": 61.77,
-      "updated": "2026-12-31",
-      "pe_forward": 17.25,
+      "reason": "Closed up 0.1% Thursday while the market fell. Ended 2026 down 33.5%. No major company news found. Q4 results are January 21.",
+      "price_usd": 62.34,
+      "updated": "2027-01-01",
+      "pe_forward": 17.41,
       "source": "https://stockanalysis.com/stocks/nflx/"
     },
     "NVDA": {
       "take": "hold",
-      "reason": "Down 1.7% midday Thursday, close to the Nasdaq's 1.6% fall. Down about 28% for 2026. The China chip bill becomes law around January 1.",
-      "price_usd": 134.36,
-      "updated": "2026-12-31",
-      "pe_forward": 9.31,
+      "reason": "Closed down 1.3% Thursday. Ended 2026 down 27.7%, after a 41% fall in the fourth quarter. The China chip bill is due to become law by Saturday 3pm AEST unless vetoed.",
+      "price_usd": 134.85,
+      "updated": "2027-01-01",
+      "pe_forward": 9.34,
       "source": "https://stockanalysis.com/stocks/nvda/"
     },
     "RKT": {
       "take": "hold",
-      "reason": "Down 2.9% midday Thursday. The average 30-year mortgage rate rose to 7.25%, a six-week high, but no report ties the fall to it. Down about 27% for 2026.",
-      "price_usd": 14.19,
-      "updated": "2026-12-31",
-      "pe_forward": 24.63,
+      "reason": "Closed down 1.6% Thursday. The 10-year yield, which guides mortgage rates, jumped to 5.21%, but no report ties the fall to it. Ended 2026 down 25.7%.",
+      "price_usd": 14.38,
+      "updated": "2027-01-01",
+      "pe_forward": 25.02,
       "source": "https://stockanalysis.com/stocks/rkt/"
     },
     "TSM": {
       "take": "hold",
-      "reason": "Down 1.2% midday Thursday in New York, a little less than the S&P 500. Up about 11% for 2026. No new company news found. Next results January 14.",
-      "price_usd": 337.46,
-      "updated": "2026-12-31",
-      "pe_forward": 16.3,
+      "reason": "Closed down 0.7% Thursday in New York, less than the S&P 500. Ended 2026 up 11.6%. TrendForce says its tight capacity is holding up network chip orders. Next results January 14.",
+      "price_usd": 339.09,
+      "updated": "2027-01-01",
+      "pe_forward": 16.4,
       "source": "https://stockanalysis.com/stocks/tsm/"
     },
     "STRIPE": {
       "take": "hold",
-      "reason": "No new tender or round found. Reported talks above $200B are not confirmed as closed; the last confirmed valuation is $159B, from February.",
+      "reason": "No new tender or round found. The last confirmed valuation is still $159B, from February.",
       "price_usd": null,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "mark_multiple": 2.27,
       "source": "https://stockanalysis.com/private/stripe/"
     },
     "OPENAI": {
       "take": "hold",
-      "reason": "No new round found; the latest valuation is still $1.25T, from November.",
+      "reason": "No new round found. The latest valuation is still $1.25T, from November. The FT reported on December 28 that it is behind its Q4 revenue targets.",
       "price_usd": null,
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "mark_multiple": 7.96,
       "source": "https://stockanalysis.com/private/openai/"
     }
   },
   "headlines": [
-    "US stocks were down 1.4% at midday Thursday. The 10-year yield jumped to 5.20% as oil rose about 6% on Iran strike reports.",
-    "Anthropic fell about 7% by midday, with no agreed cause. Up to 303M more shares can be sold from January 5.",
-    "Micron is heading for a ninth fall in a row, down 2.6%. DDR5 chip contract prices fell 9.8% in December.",
-    "Twelve of 14 listed holdings were lower at midday: loanDepot fell 5.5%, Rocket 2.9%. Figure rose 0.4% and Alibaba was flat.",
-    "US permits for SK Hynix and Samsung's China plants expire today. No renewal has been found.",
-    "No take or pick changes. US and ASX shut Friday. The US chip bill becomes law by Saturday 3pm AEST unless vetoed."
+    "S&P 500 closed down 0.9% Thursday, its fourth fall in a row. It ended 2026 up 6.1%, its weakest year since 2022.",
+    "Trump said \"nothing imminent\" on Iran strikes, after oil had settled about 6% higher and the 10-year yield had closed at 5.21%.",
+    "Micron fell 2.6%, its ninth fall in a row, but ended 2026 up 138%. South Korea's December chip exports rose 258% to a record.",
+    "Anthropic closed down 5.7%, then admitted sending users' chat titles to an outside firm. More shares can be sold from January 5.",
+    "Ten of 14 listed holdings fell Thursday. loanDepot fell 4.8%; Figure rose 2.3%. No take or pick changes.",
+    "US chip bill is due to become law by Saturday 3pm AEST unless vetoed. US and ASX reopen Monday."
   ]
 }

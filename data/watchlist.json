@@ -8,11 +8,11 @@
     "conviction": "medium",
     "thesis": "AI connectivity (PCIe/CXL retimers, Scorpio switches) riding rack-scale buildouts.",
     "risks": "Rich multiple; very volatile (+28% Dec 16-18, then -6.7% and -7.2% on Dec 21-22).",
-    "price_usd": 189.97,
-    "catalyst": "Down 2.6% at $189.97 at midday Thursday, slightly more than the main chip ETF (-2.3%). No company news found. Q4 results expected about Feb 9 (estimate).",
+    "price_usd": 193.04,
+    "catalyst": "Closed down 1.0% at $193.04 on Thursday, a third daily fall but less than the main chip ETF (-1.4%). No company news found. Q4 results expected about Feb 9 (estimate).",
     "source": "https://stockanalysis.com/stocks/alab/",
     "added": "2026-08-24",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "ticker": "AMD",
@@ -22,12 +22,12 @@
     "status": "watch",
     "conviction": "medium",
     "thesis": "Second-source AI GPU supplier; OpenAI capacity via TensorWave 450MW deal.",
-    "risks": "Export bill becomes law Jan 1: top AI chips barred from China, and a cloud-access licence rule due within 60 days could cut Chinese demand at neoclouds. Hunterbrook China-ties report. Google reportedly expects to match Nvidia's AI chip volume in 2027, a larger rival supply.",
-    "price_usd": 461.55,
-    "catalyst": "Down 2.4% at $461.55 at midday Thursday, in line with the main chip ETF (-2.3%). No new company news found. CES press event Jan 5 at 1pm ET (Jan 6, 4am AEST). Q4 results about Feb 2 (estimate).",
+    "risks": "Export bill due to become law about Jan 1 without Trump's signature: top AI chips barred from China, and a cloud-access licence rule due within 60 days could cut Chinese demand at neoclouds. Hunterbrook China-ties report. Google reportedly expects to match Nvidia's AI chip volume in 2027, a larger rival supply.",
+    "price_usd": 466.37,
+    "catalyst": "Closed down 1.4% at $466.37 on Thursday, in line with the main chip ETF. No new company news found. CES press event Jan 5 at 1pm ET (Jan 6, 4am AEST). Q4 results about Feb 2 (estimate).",
     "source": "https://stockanalysis.com/stocks/amd/",
     "added": "2026-11-04",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "ticker": "AVGO",
@@ -38,11 +38,11 @@
     "conviction": "medium",
     "thesis": "Custom AI accelerators and networking; Q4 FY26 AI revenue $22.3B (+245%), FY27 AI target raised to $125B.",
     "risks": "Growing guarantees and loans for customers' chip purchases, including a reported $15.7B to Oracle; customer concentration (top five about 50% of FY26 revenue); gross-margin dilution.",
-    "price_usd": 386.48,
-    "catalyst": "Down 1.8% at $386.48 at midday Thursday, less than the main chip ETF (-2.3%). No new company news confirmed. No next results date found.",
+    "price_usd": 386.85,
+    "catalyst": "Closed down 1.7% at $386.85 on Thursday, slightly more than the main chip ETF (-1.4%) and a third daily fall. No new company news found. No next results date found.",
     "source": "https://stockanalysis.com/stocks/avgo/",
     "added": "2026-08-24",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "ticker": "CLS",
@@ -53,11 +53,11 @@
     "conviction": "high",
     "thesis": "Hyperscaler switch and server assembly; 800G/1.6T ramp.",
     "risks": "Three customers were 66% of Q3 revenue; expects to use cash in 2027 on $1.5-2B capex; volatile.",
-    "price_usd": 220.5,
-    "catalyst": "Down 2.2% at $220.50 at midday Thursday, in line with the main chip ETF (-2.3%). No company news found. Q4 results expected about Jan 27 (estimate).",
+    "price_usd": 224.5,
+    "catalyst": "Closed down 0.4% at $224.50 on Thursday, recovering most of its midday fall. No company news found. Q4 results expected about Jan 27 (estimate).",
     "source": "https://stockanalysis.com/stocks/cls/",
     "added": "2026-10-10",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "ticker": "SKHY",
@@ -67,12 +67,12 @@
     "status": "watch",
     "conviction": "medium",
     "thesis": "Largest HBM supplier in 2026, at 45% of revenue per TrendForce, supplying Nvidia/AMD; first HBM4E production units now going to customers for approval.",
-    "risks": "HBM lead may go: TrendForce sees its revenue share falling to 32% in 2027 with Samsung at 40%, and Omdia sees equal shipments; CXMT is now off the Pentagon list, which could add Chinese DRAM competition; DRAM price-fixing suit; falling DRAM spot prices, and DDR5 chip contract prices down 9.8% in December; its China plants make an estimated 30-35% of its DRAM and 40-45% of its NAND flash, and their US tool permit is lapsing; China retaliation.",
-    "price_usd": 114.2,
-    "catalyst": "Down 1.6% at $114.20 at midday Thursday. Its yearly US permit for chip tools at its China plants ends Dec 31, US time, and Korean press says renewal by then is unlikely. Seoul reopens Jan 4. Next results about Jan 28 (estimate).",
-    "source": "https://www.mt.co.kr/en/industry/2026/12/31/2026123118030774978",
+    "risks": "HBM lead may go: TrendForce sees its revenue share falling to 32% in 2027 with Samsung at 40%, and Omdia sees equal shipments; CXMT is now off the Pentagon list, which could add Chinese DRAM competition; DRAM price-fixing suit; falling DRAM spot prices, and DDR5 chip contract prices down 9.8% in December; its China plants make an estimated 30-35% of its DRAM and 40-45% of its NAND flash, and their 2026 US tool permit has run out with no renewal found; China retaliation.",
+    "price_usd": 115.24,
+    "catalyst": "Closed down 0.7% at $115.24 on Thursday. Its 2026 US permit for chip tools at its China plants ran out Dec 31, US time, and no 2027 approval had been found by Jan 1. Seoul reopens Jan 4. Next results about Jan 28 (estimate).",
+    "source": "https://news.nate.com/view/20261231n21692",
     "added": "2026-08-24",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "ticker": "VRT",
@@ -83,11 +83,11 @@
     "conviction": "medium",
     "thesis": "Power and liquid cooling for AI data centres.",
     "risks": "Customers' data-centre financing; will stop sharing orders data; backlash in some states.",
-    "price_usd": 175.48,
-    "catalyst": "Down 2.8% at $175.48 at midday Thursday, a third daily fall if it holds. No company news found. Q4 results expected about Feb 10 (estimate), with the first 2027 outlook.",
+    "price_usd": 176.13,
+    "catalyst": "Closed down 2.5% at $176.13 on Thursday, the biggest fall on this list and its third in a row. No company news found. Q4 results expected about Feb 10 (estimate), with the first 2027 outlook.",
     "source": "https://stockanalysis.com/stocks/vrt/",
     "added": "2026-09-29",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "ticker": "BE",
@@ -98,11 +98,11 @@
     "conviction": "medium",
     "thesis": "On-site fuel-cell power for data centres short on grid.",
     "risks": "State air permit for Oracle's New Mexico fuel cells still pending, no December decision found and review runs into 2027; the site's gas pipeline has slipped from Feb 1 to May 17, 2027; volatile.",
-    "price_usd": 202.55,
-    "catalyst": "Down 3.7% at $202.55 at midday Thursday, the biggest fall on this list. No company news found. Q4 results expected about Feb 4 (estimate).",
+    "price_usd": 205.54,
+    "catalyst": "Closed down 2.3% at $205.54 on Thursday, after being down 3.7% at midday. No company news found. Q4 results expected about Feb 4 (estimate).",
     "source": "https://stockanalysis.com/stocks/be/",
     "added": "2026-08-24",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "ticker": "GEV",
@@ -113,11 +113,11 @@
     "conviction": "high",
     "thesis": "Gas turbines and grid gear sold out years ahead.",
     "risks": "58 GW of the 122 GW gas backlog is reservations, not firm orders, and could slip if AI campuses stall; slower new-order pace flagged by Erste; Redburn downgraded it in early December on turbine oversupply risk.",
-    "price_usd": 791.0,
-    "catalyst": "Down 2.0% at $791.00 at midday Thursday. Its joint venture with NRG is behind a $3.2B, 1.2 GW Texas gas plant with a 15-year contract from an unnamed AI cloud company. First unit due late 2029. Q4 results about Jan 27 (estimate).",
+    "price_usd": 796.68,
+    "catalyst": "Closed down 1.3% at $796.68 on Thursday, a third daily fall. No new company news found. Its venture with NRG is behind a $3.2B Texas gas plant for an unnamed AI cloud company, first unit due late 2029. Q4 results about Jan 27 (estimate).",
     "source": "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
     "added": "2026-08-24",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "ticker": "HOOD",
@@ -127,12 +127,12 @@
     "status": "watch",
     "conviction": "medium",
     "thesis": "Retail brokerage and crypto platform expanding abroad.",
-    "risks": "Prediction-market regulation; Kalshi competition; crypto slump, with bitcoin near $49,000 (nine-month crypto revenue -48%); CEO award could add about 2.3% to the share count.",
-    "price_usd": 69.45,
-    "catalyst": "Down 1.2% at $69.45 at midday Thursday, after trading as high as $72.30. Early December figures (Dec 1-27): $277B of share trading, $16.3B of crypto and 5.8B event contracts. Q4 results about Feb 9 (estimate).",
-    "source": "https://www.ad-hoc-news.de/boerse/news/corporate-news/robinhood-markets-stock-december-trading-volumes-reach-277-billion/70714712",
+    "risks": "Prediction-market regulation; Kalshi competition; crypto slump (nine-month crypto revenue -48%); CEO award could add about 2.3% to the share count.",
+    "price_usd": 69.96,
+    "catalyst": "Closed down 0.5% at $69.96 on Thursday, a fourth daily fall. Goldman cut its Q4 profit estimate by 4% after mixed December volumes, but kept its Buy rating and $97 target. Q4 results about Feb 9 (estimate).",
+    "source": "https://stockanalysis.com/stocks/hood/",
     "added": "2026-08-24",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "ticker": "MELI",
@@ -143,11 +143,11 @@
     "conviction": "medium",
     "thesis": "LatAm e-commerce and fintech compounder.",
     "risks": "Brazil's 5% tax on large digital platforms is now law and starts in April 2027. Itau BBA estimated a 7-14% hit to 2028 EPS while it was a proposal.",
-    "price_usd": 1461.96,
-    "catalyst": "Down 0.2% at $1,461.96 at midday Thursday, holding up better than most of this list. No company news found. Next dated event is Brazil's platform tax, which starts in April 2027.",
+    "price_usd": 1478.85,
+    "catalyst": "Closed up 0.9% at $1,478.85 on Thursday, one of two gainers among the US-listed names here. No company news found. Next dated event is Brazil's platform tax, which starts in April 2027.",
     "source": "https://stockanalysis.com/stocks/meli/",
     "added": "2026-08-24",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "ticker": "NET",
@@ -158,11 +158,11 @@
     "conviction": "high",
     "thesis": "Edge network and AI inference platform; $8.6B+ seven-year compute deal with a US AI company signed Dec 14.",
     "risks": "Valuation: the price is now above the average analyst target of about $379; about $2.3B extra capex and one large customer from the new deal.",
-    "price_usd": 407.9,
-    "catalyst": "Down 2.2% at $407.90 at midday Thursday, giving back part of Wednesday's 4.9% gain. No company news found. Q4 results expected about Feb 9 (estimate). First ~45% of the $8.6B deal's capacity due end of Q2 2027.",
+    "price_usd": 410.41,
+    "catalyst": "Closed down 1.6% at $410.41 on Thursday, giving back about a third of Wednesday's 4.9% gain. No company news found. Q4 results expected about Feb 9 (estimate). First ~45% of the $8.6B deal's capacity due end of Q2 2027.",
     "source": "https://stockanalysis.com/stocks/net/",
     "added": "2026-08-24",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "ticker": "SE",
@@ -173,11 +173,11 @@
     "conviction": "low",
     "thesis": "SE Asia e-commerce, gaming, fintech.",
     "risks": "Run of price-target cuts after Q3; heavy investment phase.",
-    "price_usd": 73.54,
-    "catalyst": "Up 1.5% at $73.54 at midday Thursday, the only gainer on this list, after two daily falls. No company news found. No next results date found.",
+    "price_usd": 74.67,
+    "catalyst": "Closed up 3.0% at $74.67 on Thursday, the best on this list, after falls on the three days before. No company news or cause found. No next results date found.",
     "source": "https://stockanalysis.com/stocks/se/",
     "added": "2026-08-24",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "ticker": "6861",
@@ -192,7 +192,7 @@
     "catalyst": "No new price: Tokyo is closed until Jan 4. Last close was JPY 15,575 on Dec 30, -0.3%, about $95.92 at 162.37 JPY. No company news found. Next results Feb 2.",
     "source": "https://stockanalysis.com/quote/tyo/6861/history/",
     "added": "2026-08-24",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "note": "USD price uses the Dec 30 Tokyo close and USDJPY of about 162.37 on Dec 30."
   },
   {
@@ -203,12 +203,12 @@
     "status": "accumulate",
     "conviction": "medium",
     "thesis": "EUV lithography monopoly.",
-    "risks": "Export bill becomes law Jan 1. Allies get 150 days to match US limits on China tool sales or face US controls; immersion DUV sales and servicing are at risk. China is about 20% of 2026 sales.",
-    "price_usd": 1346.68,
-    "catalyst": "Down 1.5% at $1,346.68 at midday Thursday, less than the main chip ETF (-2.3%). The US chip bill, which targets tool sales to China, becomes law about Jan 1. Q4 results Jan 27.",
+    "risks": "Export bill due to become law about Jan 1 without Trump's signature. Allies get 150 days to match US limits on China tool sales or face US controls; immersion DUV sales and servicing are at risk. China is about 20% of 2026 sales.",
+    "price_usd": 1354.29,
+    "catalyst": "Closed down 1.0% at $1,354.29 on Thursday, less than the main chip ETF (-1.4%). The US chip bill, which targets tool sales to China, is due to become law about Jan 1. Q4 results Jan 27.",
     "source": "https://stockanalysis.com/stocks/asml/",
     "added": "2026-08-24",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "ticker": "TER",
@@ -218,11 +218,11 @@
     "status": "accumulate",
     "conviction": "medium",
     "thesis": "Semi test gaining AI compute share.",
-    "risks": "Nvidia dependence; chip-equipment names exposed to the export bill, which becomes law Jan 1.",
-    "price_usd": 212.71,
-    "catalyst": "Down 2.1% at $212.71 at midday Thursday, a third daily fall if it holds. No company news found. Q4 results expected about Feb 1 (estimate).",
+    "risks": "Nvidia dependence; chip-equipment names exposed to the export bill, due to become law about Jan 1.",
+    "price_usd": 215.25,
+    "catalyst": "Closed down 0.9% at $215.25 on Thursday, a third daily fall. No company news found. Q4 results expected about Feb 1 (estimate).",
     "source": "https://stockanalysis.com/stocks/ter/",
     "added": "2026-08-24",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   }
 ]
