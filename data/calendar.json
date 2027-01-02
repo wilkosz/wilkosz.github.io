@@ -1,56 +1,6 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "events": [
-    {
-      "key": "2026-12-31-china-pmi",
-      "date": "2026-12-31",
-      "time": "9:30am Beijing = 11:30am AEST (released)",
-      "ticker": "MACRO",
-      "title": "China official PMI (Dec)",
-      "type": "macro",
-      "why": "Factories 49.5, as expected, from 49.4; services and construction 50.0, from 49.7",
-      "link": "https://wkzo.com/2026/12/30/chinas-factory-sector-extends-contraction-in-december-pmi-shows/"
-    },
-    {
-      "key": "2026-12-31-asx-early-close",
-      "date": "2026-12-31",
-      "time": "2:10pm Sydney = 1:10pm AEST (closed)",
-      "ticker": "MACRO",
-      "title": "ASX closed early (New Year's Eve)",
-      "type": "other",
-      "why": "ASX 200 down 0.9% to 8,994.5; shut Jan 1, reopens Mon Jan 4",
-      "link": "https://tradingeconomics.com/australia/stock-market"
-    },
-    {
-      "key": "2026-12-31-us-jobless-claims",
-      "date": "2026-12-31",
-      "time": "8:30am ET = 11:30pm AEST Thu (released)",
-      "ticker": "MACRO",
-      "title": "US weekly jobless claims: 188,000",
-      "type": "macro",
-      "why": "Up 6,000 and just under the 190,000 forecast. Cyberattacks have stopped or limited filing in about 18 states, so the low figure may not be reliable.",
-      "link": "https://whbl.com/2026/12/31/us-weekly-jobless-claims-edged-up-last-week/"
-    },
-    {
-      "key": "2026-12-31-us-bond-early-close",
-      "date": "2026-12-31",
-      "time": "2:00pm ET = 5:00am AEST Fri",
-      "ticker": "MACRO",
-      "title": "US bond market closes early (New Year's Eve)",
-      "type": "other",
-      "why": "Thin trading; shut Jan 1",
-      "link": "https://www.sifma.org/resources/guides-playbooks/holiday-schedule"
-    },
-    {
-      "key": "2026-12-31-korea-china-fab-licences",
-      "date": "2026-12-31",
-      "time": "End of day (US); no renewal found by Fri afternoon AEST",
-      "ticker": "SKHY",
-      "title": "US permits for SK Hynix and Samsung plants in China expire",
-      "type": "other",
-      "why": "Korean press says renewal by year-end is unlikely. Without it, each shipment of controlled US tools needs its own approval from January 1",
-      "link": "https://www.mt.co.kr/en/industry/2026/12/31/2026123118030774978"
-    },
     {
       "key": "2027-01-01-byd-deliveries",
       "date": "2027-01-01",
@@ -74,12 +24,12 @@
     {
       "key": "2027-01-01-chip-bill-law",
       "date": "2027-01-01",
-      "time": "Deadline midnight ET = 3:00pm AEST Sat Jan 2, unless vetoed",
+      "time": "Deadline passed 3:00pm AEST Sat Jan 2",
       "ticker": "NVDA",
-      "title": "China chip export bill becomes law without Trump's signature",
+      "title": "China chip export bill reported to be law without Trump's signature",
       "type": "other",
-      "why": "Bars sales of Nvidia's best chips to China; reports give Jan 1 or Jan 2, and Beijing's first response is expected soon after",
-      "link": "https://world.storm.mg/articles/1196227"
+      "why": "Bars sales of Nvidia's best chips to China; no official notice found yet, and China's first response is the next thing to watch",
+      "link": "https://pomegra.io/news/export-controls-modernization-act-takes-effect-in-2027"
     },
     {
       "key": "2027-01-01-korea-exports",
@@ -92,14 +42,34 @@
       "link": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
     },
     {
+      "key": "2027-01-02-iran-terminal-ban",
+      "date": "2027-01-02",
+      "time": "5:00pm Tehran = 11:30pm AEST Sat",
+      "ticker": "MACRO",
+      "title": "Iran's ban on tankers docking at Gulf oil terminals starts",
+      "type": "other",
+      "why": "Iran says terminals that defy it are targets; attacks on them would push oil up further",
+      "link": "https://www.logisticsinsider.in/us-iran-war-resumes-shipping-aviation-risks/"
+    },
+    {
       "key": "2027-01-03-tehran-ministers",
       "date": "2027-01-03",
-      "time": "Time TBC (date reported by Axios)",
+      "time": "In doubt after the new strikes; no update found",
       "ticker": "MACRO",
-      "title": "Five foreign ministers due in Tehran for talks",
+      "title": "Five foreign ministers were due in Tehran for talks",
       "type": "other",
-      "why": "Could ease or raise the risk of new US strikes before oil trading resumes",
+      "why": "Planned before the war restarted; if it still happens, it is the first sign of talks",
       "link": "https://3news.com/news/world/trump-iran-strikes-not-imminent-tehran-talks-ministers"
+    },
+    {
+      "key": "2027-01-03-oil-reopen",
+      "date": "2027-01-03",
+      "time": "6:00pm ET = 9:00am AEST Mon",
+      "ticker": "MACRO",
+      "title": "Oil futures reopen after the Iran strikes",
+      "type": "other",
+      "why": "First full market price for the restarted war, around the same time the ASX opens",
+      "link": "https://conservativedailynews.com/2027/01/oil-prices-jump-after-iran-strikes-regular-markets-stay-closed-until-sunday/"
     },
     {
       "key": "2027-01-04-fed-barr-ai",

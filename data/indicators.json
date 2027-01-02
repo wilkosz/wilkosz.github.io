@@ -1,54 +1,54 @@
 {
-  "as_of": "2027-01-01",
-  "explainer": "The best single gauge of an AI bubble is the rent on an Nvidia H100, in dollars per GPU-hour. If too much compute has been built, rents on older chips should fall first. The two main readings disagree. Silicon Data's H100 index was $3.14 on December 31, 2026, about 3% above late November. Ornn's, built from completed rentals, was $2.59, down 6.5% in a day and about 10% in a month. Until they agree, the rental signals here are neutral, not bullish. Read rents with three other signals. Credit: insuring CoreWeave's debt cost about 1,153bp on December 31, down from Bloomberg's 1,294bp on December 15. That is still very high, and the clearest warning sign. Memory: falls have spread from spot to some contract prices. DDR5 chips sold to module makers fell 9.8% in December and one type of NAND flash fell 13.9%, while PC memory modules held flat. TrendForce expects smaller contract rises in early 2027 and declines in 2028. Demand is still strong: South Korea's chip exports rose 258.5% in December to a record $74.45B. Buyers: Oracle's contract backlog fell to $638B from $664B, reported December 14. Big spenders' 2027 budgets, due from late January, matter most. CME's H100 futures would add a public forward price, but the CFTC's review runs to January 8, 2027. What would change the call: H100 rent staying below about $2.00 while new chips keep arriving. Until then, the risk sits with those borrowing to build, more than in the price of compute.",
+  "as_of": "2027-01-02",
+  "explainer": "The best single gauge of an AI bubble is the rent on an Nvidia H100, in dollars per GPU-hour. If too much compute has been built, rents on older chips should fall first. The two main readings disagree. Silicon Data's H100 index was $3.14 on December 31, 2026, about 3% above late November. Ornn's, built from completed rentals, was $2.64 on January 1, 2027, down about 11% in a month. Until they agree, the rental signals here are neutral, not bullish. Read rents with three other signals. Credit: insuring CoreWeave's debt cost about 1,153bp on December 31, down from Bloomberg's 1,294bp on December 15. That is still very high, and the clearest warning sign. Memory: falls have spread from spot to some contract prices. DDR5 chips sold to module makers fell 9.8% in December and one type of NAND flash fell 13.9%, while PC memory modules held flat. TrendForce expects smaller contract rises in early 2027 and declines in 2028. Demand is still strong: South Korea's chip exports rose 258.5% in December to a record $74.45B. Buyers: Oracle's contract backlog fell to $638B from $664B, reported December 14. Big spenders' 2027 budgets, due from late January, matter most. CME's H100 futures would add a public forward price, but the CFTC's review runs to January 8, 2027. What would change the call: H100 rent staying below about $2.00 while new chips keep arriving. Until then, the risk sits with those borrowing to build, more than in the price of compute.",
   "indicators": [
     {
       "key": "h100_rental",
       "name": "H100 rental price, $/GPU-hour (Silicon Data and Ornn)",
-      "value": "Silicon Data $3.14/hr (-0.9% 7d); Ornn $2.59/hr (-2.3% 7d, -9.8% 30d), Dec 31",
+      "value": "Ornn $2.64/hr Jan 1 (-0.4% 7d, -11.4% 30d); Silicon Data $3.14/hr Dec 31",
       "trend": "flat",
       "signal": "neutral",
-      "why": "Ornn fell 6.5% on Dec 31, wiping out its rebound. Silicon Data slipped two cents and is still 3% above late November, so the signal stays neutral.",
+      "why": "Ornn rose 1.9% on Jan 1 after a 6.5% fall the day before. It is still down 11.4% in a month, while Silicon Data was 3% above late November.",
       "watch": "Below $2.00 flips call; Ornn below $2.52, its December low.",
-      "note": "Ornn uses completed rentals and swings a lot: its December range was $2.52-$3.03. Its figures are from https://data.ornn.com/markets/h100-sxm. Silicon Data's 7d change is worked out from its daily table (Dec 24: $3.17).",
-      "source": "https://www.silicondata.com/products/silicon-index/h100",
-      "updated": "2027-01-01"
+      "note": "Ornn uses completed rentals and swings a lot: its December range was $2.52-$3.03. Silicon Data's daily table was unavailable this run, so its Dec 31 figure is carried over.",
+      "source": "https://data.ornn.com/markets/h100-sxm",
+      "updated": "2027-01-02"
     },
     {
       "key": "b200_rental",
       "name": "B200 rental price, $/GPU-hour (Silicon Data) and B200/H100 ratio",
-      "value": "$7.43/hr Dec 31 (-0.5% 7d); ratio ~2.4x",
+      "value": "Ornn $7.57/hr Jan 1 (-2.7% 7d, -15.1% 30d); Silicon Data $7.43/hr Dec 31",
       "trend": "down",
       "signal": "neutral",
-      "why": "The two indexes split. Silicon Data rose two cents and is 3% above late November. Ornn fell 1.8% to its lowest since at least early December, down 14.7% in 30 days.",
+      "why": "Ornn fell another 0.8% on Jan 1 and is near its low since early October. Silicon Data was 3% above late November, so the two still disagree.",
       "watch": "Ornn below $7.38, its low since early October; ratio vs H100.",
-      "note": "Ornn's B200 was $7.63 on Dec 31, down 2.3% in 7 days (https://data.ornn.com/markets/b200). Silicon Data's 7d change is worked out from its daily table (Dec 24: $7.47) and it is 3% below its December high of $7.68.",
-      "source": "https://www.silicondata.com/products/silicon-index/b200",
-      "updated": "2027-01-01"
+      "note": "The B200/H100 ratio was about 2.4x on Silicon Data on Dec 31. Silicon Data's daily table was unavailable this run, so its Dec 31 figure is carried over.",
+      "source": "https://data.ornn.com/markets/b200",
+      "updated": "2027-01-02"
     },
     {
       "key": "hopper_residual",
       "name": "Hopper residual value: A100 floor, H200 rents",
-      "value": "A100 $1.72 (flat 7d), H200 $3.69 (-2.9% 7d), Dec 31",
+      "value": "Silicon Data Dec 31: A100 $1.72, H200 $3.69; Ornn H200 $4.79 Jan 1 (+4.8% 7d, -28.4% 30d)",
       "trend": "flat",
       "signal": "neutral",
-      "why": "Silicon Data's H200 fell 1.9% on the day, back to the bottom of its range since mid-December. Ornn's H200 rose 2.3%. One day is not enough to change the signal.",
+      "why": "Ornn's H200 fell 2.6% on Jan 1, giving back the day before's rise. It is up over the week but down 28.4% in a month.",
       "watch": "H200 below $3.69, where it now sits.",
-      "note": "Silicon Data has both about 5% above Nov 30. Ornn on Dec 31: A100 $0.91 (-9.9% in 30 days), H200 $4.92 (+6.3% in 7 days, -27.2% in 30), from https://data.ornn.com/markets/h200 and its A100 page. Silicon Data's 7d changes are worked out from its daily tables.",
-      "source": "https://www.silicondata.com/products/silicon-index/h200",
-      "updated": "2027-01-01"
+      "note": "Ornn's A100 was last read at $0.91 on Dec 31. Silicon Data's daily table was unavailable this run, so its Dec 31 figure is carried over.",
+      "source": "https://data.ornn.com/markets/h200",
+      "updated": "2027-01-02"
     },
     {
       "key": "dc_cost_per_gw",
       "name": "Data-centre cost of capital and build cost (10-yr, oil, $/GW)",
-      "value": "10-yr 5.21% (Treasury close Dec 31); Fed funds 4.00-4.25%; US oil about $80.90",
+      "value": "10-yr 5.21% (Dec 31); Fed funds 4.00-4.25%; US oil $80.87, Brent $90.33 (Dec 31 settlements)",
       "trend": "up",
       "signal": "neutral",
-      "why": "The 10-year rose 0.15 points on Dec 31, to its highest close since mid-October, as oil rose on reports of possible US strikes on Iran. Dearer borrowing raises data-centre costs.",
-      "watch": "Jobs report Jan 8; CPI Jan 13; Fed decision Jan 27.",
-      "note": "The yield is now the official Treasury close (5.06% on Dec 30). Oil is a market quote, up about 5.9% on the day, not a confirmed settlement (https://tradingeconomics.com/commodity/crude-oil). A 15% US tariff on refined copper started Jan 1. January rate-rise odds were last reported at about 85%. No new $/GW figure.",
-      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-      "updated": "2027-01-01"
+      "why": "New US and Israeli strikes on Iran came after these prices. US oil rose nearly 8% in weekend trading on IG, so yields and building costs could rise when markets reopen.",
+      "watch": "Oil futures reopen Mon 9am AEST; jobs report Jan 8; CPI Jan 13; Fed decision Jan 27.",
+      "note": "Weekend oil prices come from small round-the-clock markets and can differ from the real open. A 15% US tariff on refined copper started Jan 1. No new $/GW figure.",
+      "source": "https://www.logisticsinsider.in/us-iran-war-resumes-shipping-aviation-risks/",
+      "updated": "2027-01-02"
     },
     {
       "key": "memory_prices",
@@ -101,14 +101,14 @@
     {
       "key": "nvidia_dc",
       "name": "Nvidia data-centre momentum",
-      "value": "Q3 DC $107.6B +110% YoY; China chip bill due to become law about Jan 1",
+      "value": "Q3 DC $107.6B +110% YoY; China chip bill reported to be law since Jan 1",
       "trend": "up",
       "signal": "neutral",
-      "why": "Demand is strong, but the bill bars sales of its best chips to China, and Google expects to match its AI chip volume in 2027.",
+      "why": "Demand is strong, but the law bars sales of its best chips to China, and Google expects to match its AI chip volume in 2027.",
       "watch": "CES in early January; China's response; late-Feb print.",
-      "note": "No new company data. The shares closed down 1.3% on Dec 31, in line with the main chip ETF (-1.4%). The Google claim is from Reuters, citing two unnamed people. Chip counts do not measure equal computing power. The US-China trade truce now runs to July 10, 2027, but no formal notice extending China's rare earth pause past January 10 was found (https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/).",
-      "source": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
-      "updated": "2027-01-01"
+      "note": "No new company data. No official White House or Congress notice of the law was found. A rule on Chinese access to US cloud chips is due about March 2. Gulf projects such as Stargate UAE now carry war risk; no damage is confirmed.",
+      "source": "https://pomegra.io/news/export-controls-modernization-act-takes-effect-in-2027",
+      "updated": "2027-01-02"
     }
   ]
 }

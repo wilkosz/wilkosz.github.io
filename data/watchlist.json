@@ -22,12 +22,12 @@
     "status": "watch",
     "conviction": "medium",
     "thesis": "Second-source AI GPU supplier; OpenAI capacity via TensorWave 450MW deal.",
-    "risks": "Export bill due to become law about Jan 1 without Trump's signature: top AI chips barred from China, and a cloud-access licence rule due within 60 days could cut Chinese demand at neoclouds. Hunterbrook China-ties report. Google reportedly expects to match Nvidia's AI chip volume in 2027, a larger rival supply.",
+    "risks": "The US chip export bill is now reported to be law: top AI chips are barred from China, and a cloud-access rule due about March 2 could cut Chinese demand at neoclouds. Hunterbrook China-ties report. Google reportedly expects to match Nvidia's AI chip volume in 2027, a larger rival supply.",
     "price_usd": 466.37,
-    "catalyst": "Closed down 1.4% at $466.37 on Thursday, in line with the main chip ETF. No new company news found. CES press event Jan 5 at 1pm ET (Jan 6, 4am AEST). Q4 results about Feb 2 (estimate).",
-    "source": "https://stockanalysis.com/stocks/amd/",
+    "catalyst": "No trading since Thursday's 1.4% fall. CES press event Jan 5 at 1pm ET (Jan 6, 4am AEST). Q4 results about Feb 2 (estimate).",
+    "source": "https://pomegra.io/news/export-controls-modernization-act-takes-effect-in-2027",
     "added": "2026-11-04",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
   },
   {
     "ticker": "AVGO",
@@ -69,10 +69,10 @@
     "thesis": "Largest HBM supplier in 2026, at 45% of revenue per TrendForce, supplying Nvidia/AMD; first HBM4E production units now going to customers for approval.",
     "risks": "HBM lead may go: TrendForce sees its revenue share falling to 32% in 2027 with Samsung at 40%, and Omdia sees equal shipments; CXMT is now off the Pentagon list, which could add Chinese DRAM competition; DRAM price-fixing suit; falling DRAM spot prices, and DDR5 chip contract prices down 9.8% in December; its China plants make an estimated 30-35% of its DRAM and 40-45% of its NAND flash, and their 2026 US tool permit has run out with no renewal found; China retaliation.",
     "price_usd": 115.24,
-    "catalyst": "Closed down 0.7% at $115.24 on Thursday. Its 2026 US permit for chip tools at its China plants ran out Dec 31, US time, and no 2027 approval had been found by Jan 1. Seoul reopens Jan 4. Next results about Jan 28 (estimate).",
-    "source": "https://news.nate.com/view/20261231n21692",
+    "catalyst": "No trading since Thursday's 0.7% fall. No 2027 US permit for chip tools at its China plants has been found, so each shipment reportedly needs its own approval. Seoul reopens Jan 4. Next results about Jan 28 (estimate).",
+    "source": "https://finance.biggo.com/news/3a11f30b-38f7-4685-bcc5-6fff02c695af",
     "added": "2026-08-24",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
   },
   {
     "ticker": "VRT",
@@ -129,10 +129,10 @@
     "thesis": "Retail brokerage and crypto platform expanding abroad.",
     "risks": "Prediction-market regulation; Kalshi competition; crypto slump (nine-month crypto revenue -48%); CEO award could add about 2.3% to the share count.",
     "price_usd": 69.96,
-    "catalyst": "Closed down 0.5% at $69.96 on Thursday, a fourth daily fall. Goldman cut its Q4 profit estimate by 4% after mixed December volumes, but kept its Buy rating and $97 target. Q4 results about Feb 9 (estimate).",
-    "source": "https://stockanalysis.com/stocks/hood/",
+    "catalyst": "No trading since Thursday's 0.5% fall. Bitcoin fell about 5% after the Iran strikes, a risk for its crypto revenue and Monday's open. Q4 results about Feb 9 (estimate).",
+    "source": "https://cryptoticker.io/en/us-israel-strike-iran-crypto-news-bitcoin-47000/",
     "added": "2026-08-24",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
   },
   {
     "ticker": "MELI",
@@ -189,10 +189,10 @@
     "thesis": "Factory automation sensors with very high margins.",
     "risks": "Manufacturing cycle (US flash PMI 9-month low); yen.",
     "price_usd": 95.92,
-    "catalyst": "No new price: Tokyo is closed until Jan 4. Last close was JPY 15,575 on Dec 30, -0.3%, about $95.92 at 162.37 JPY. No company news found. Next results Feb 2.",
+    "catalyst": "No new price: Tokyo is closed until Jan 4, its first session since the Iran war restarted. Last close Dec 30, -0.3%. Next results Feb 2.",
     "source": "https://stockanalysis.com/quote/tyo/6861/history/",
     "added": "2026-08-24",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "note": "USD price uses the Dec 30 Tokyo close and USDJPY of about 162.37 on Dec 30."
   },
   {
@@ -203,12 +203,12 @@
     "status": "accumulate",
     "conviction": "medium",
     "thesis": "EUV lithography monopoly.",
-    "risks": "Export bill due to become law about Jan 1 without Trump's signature. Allies get 150 days to match US limits on China tool sales or face US controls; immersion DUV sales and servicing are at risk. China is about 20% of 2026 sales.",
+    "risks": "The US chip export bill is now reported to be law. Controls on DUV tools are due within 150 days, and sales and servicing in China are at risk. China is about 20% of 2026 sales.",
     "price_usd": 1354.29,
-    "catalyst": "Closed down 1.0% at $1,354.29 on Thursday, less than the main chip ETF (-1.4%). The US chip bill, which targets tool sales to China, is due to become law about Jan 1. Q4 results Jan 27.",
-    "source": "https://stockanalysis.com/stocks/asml/",
+    "catalyst": "No trading since Thursday's 1.0% fall. Chinese-owned plants imported about 343 of its immersion tools from 2012 to early 2026, so a servicing ban would matter. Q4 results Jan 27.",
+    "source": "https://www.trendforce.com/news/2027/01/01/news-u-s-curbs-threaten-china-chip-tool-servicing-smics-asml-replacement-cost-estimated-nearly-60-higher/",
     "added": "2026-08-24",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
   },
   {
     "ticker": "TER",
@@ -218,11 +218,11 @@
     "status": "accumulate",
     "conviction": "medium",
     "thesis": "Semi test gaining AI compute share.",
-    "risks": "Nvidia dependence; chip-equipment names exposed to the export bill, due to become law about Jan 1.",
+    "risks": "Nvidia dependence; chip-equipment names are exposed to the US export law, now reported to be in force.",
     "price_usd": 215.25,
     "catalyst": "Closed down 0.9% at $215.25 on Thursday, a third daily fall. No company news found. Q4 results expected about Feb 1 (estimate).",
-    "source": "https://stockanalysis.com/stocks/ter/",
+    "source": "https://pomegra.io/news/export-controls-modernization-act-takes-effect-in-2027",
     "added": "2026-08-24",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
   }
 ]

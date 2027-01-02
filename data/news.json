@@ -1,5 +1,69 @@
 [
   {
+    "date": "2027-01-02",
+    "ticker": "MACRO",
+    "headline": "US and Israel restart major strikes on Iran",
+    "summary": "Trump said the attacks could go on \"a long time\". Iran fired missiles at Israel and Gulf states; Saudi Arabia says it shot down five. Israel targeted Supreme Leader Mojtaba Khamenei, whose fate is not known.",
+    "source": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "MACRO",
+    "headline": "Iran bans oil tankers from Gulf terminals from 11:30pm AEST Saturday",
+    "summary": "Iran's Revolutionary Guards say any Gulf or Gulf of Oman terminal that defies the ban is a target. US oil rose nearly 8% in weekend trading on IG, after settling up 5.9% on Thursday.",
+    "source": "https://www.logisticsinsider.in/us-iran-war-resumes-shipping-aviation-risks/",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "MARKET",
+    "headline": "Bitcoin falls about 5% after the Iran strikes",
+    "summary": "It touched $46,346, the lowest since December 23, then traded near $46,900. It had been above $51,000 on December 31.",
+    "source": "https://cryptoticker.io/en/us-israel-strike-iran-crypto-news-bitcoin-47000/",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "MACRO",
+    "headline": "Trump threatens Iran's infrastructure if it hits Gulf energy sites",
+    "summary": "He announced the strikes on Friday evening US time. December was the worst month for attacks on commercial ships since the war began on February 28.",
+    "source": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "NVDA",
+    "headline": "US chip export bill reported to be law without Trump's signature",
+    "summary": "It bars the most advanced AI chips from China. Cloud-access rules are due about March 2 and chip-tool controls within 150 days. We found no official notice yet. China has named no response.",
+    "source": "https://pomegra.io/news/export-controls-modernization-act-takes-effect-in-2027",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "AMZN",
+    "headline": "No new damage confirmed at Gulf AI data centres",
+    "summary": "Iran threatened US-linked AI sites on December 25. Its March strikes hit two Amazon cloud sites in the UAE and damaged one in Bahrain; some of that service was never restored.",
+    "source": "https://insight.tmcnet.com/insight/new-strikes-on-iran-put-gulf-ai-data-centers-at-risk-fe2e13",
+    "impact": "neutral"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "ASML",
+    "headline": "US law puts servicing of ASML tools in China at risk",
+    "summary": "Chinese-owned plants imported about 343 ASML immersion machines from 2012 to early 2026, one study found. The tools usually need maker servicing about every six months.",
+    "source": "https://www.trendforce.com/news/2027/01/01/news-u-s-curbs-threaten-china-chip-tool-servicing-smics-asml-replacement-cost-estimated-nearly-60-higher/",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "ANTHROPIC",
+    "headline": "Anthropic removes a second data-collection tool from Claude apps",
+    "summary": "Axios found it could fingerprint a user's computer. At least three proposed class actions have been filed over the first tool, which Anthropic says was meant to catch fake accounts.",
+    "source": "https://stockanalysis.com/news/anthropic-claude-second-hidden-tracking-tool/",
+    "impact": "negative"
+  },
+  {
     "date": "2027-01-01",
     "ticker": "1211.HK",
     "headline": "BYD ends 2026 flat at 4.61M vehicles as overseas sales jump 76.5%",
@@ -574,69 +638,5 @@
     "summary": "Anthropic reports about $900.9B of obligations, nearly all for compute. It now shows a further $150-175B estimate next to that total. Such letters are a normal part of an IPO.",
     "source": "https://stockanalysis.com/news/anthropic-sec-letters-compute-deals/",
     "impact": "neutral"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "ANTHROPIC",
-    "headline": "Anthropic closes down 2.5% on Tuesday, its second fall in a row",
-    "summary": "The shares had been higher earlier in the day. They also fell 1.8% on Monday, after a record close on December 24. No confirmed cause found.",
-    "source": "https://stockanalysis.com/stocks/ant/history/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "GOOGL",
-    "headline": "FBI is investigating the theft of Google's Gemini code, FT reports",
-    "summary": "Google reported the break-in to the FBI and is working with it, according to the FT's source. Google has not said whether the model weights, the core of a trained AI model, were taken.",
-    "source": "https://www.tipranks.com/news/the-fly/fbi-investigating-hack-into-google-ai-models-ft-reports-thefly-news",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "META",
-    "headline": "Meta's AI chief apologises after leaked remarks on AI replacing people",
-    "summary": "The New York Times obtained a recording of Alexandr Wang telling founders that big AI companies could hollow out the economy. He apologised for his language and said the excerpts were taken out of context.",
-    "source": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "MACRO",
-    "headline": "Judge halts approvals for single-stock perpetual futures",
-    "summary": "A US judge froze the approvals held by Coinbase, Kalshi and Bitnomial, finding the contracts are probably swaps, not futures. The regulator has seven days to comply.",
-    "source": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "MARKET",
-    "headline": "US stocks slip at midday as chip stocks fall",
-    "summary": "At noon in New York the S&P 500 and Nasdaq were each down 0.3%. The chip index was down 1.5% soon after, with all 30 members lower. Energy was the only sector up.",
-    "source": "https://pro.thestreet.com/stock-market-today/2026-12-29",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "MACRO",
-    "headline": "10-year yield heads for its first year-end above 5% since 2001",
-    "summary": "It rose to about 5.06% on Tuesday, from 4.18% at the end of 2025. Traders put the odds of a January 27 Fed hike at 83%.",
-    "source": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "MACRO",
-    "headline": "US 7-year debt auction draws thinner bids at 4.985%",
-    "summary": "Bids were 2.30 times the $44B on offer, down from 2.43 in November. The yield was 4.708% then. Monday's 2-year and 5-year sales also drew soft demand.",
-    "source": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=3&type=Note",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "ANTHROPIC",
-    "headline": "Anthropic deletes data from hidden Claude Desktop test; under 10% of personal accounts affected",
-    "summary": "The fraud test ran on fewer than 10% of Free, Pro, Max and Ultra accounts from Dec 15 to 27. Anthropic says it did not read chats, documents or typing. Shares rose about 2% in morning trading but were down 0.6% on the day by 1:08pm New York.",
-    "source": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-    "impact": "negative"
   }
 ]

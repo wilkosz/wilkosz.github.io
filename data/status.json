@@ -1,115 +1,115 @@
 {
-  "as_of": "2027-01-01T18:10",
-  "market_summary": "US markets and the ASX were shut Friday, so prices are unchanged from Thursday, when the S&P 500 fell 0.9% and the 10-year yield closed at 5.21%. Trump raised the tariff on Canadian cars to 35% from 25%, but it has not started yet. Five foreign ministers plan to visit Tehran, reportedly on Sunday, after oil jumped on reports of possible new US strikes. The US chip bill is due to become law by Saturday 3pm AEST unless vetoed, and China has named no response. Next week's main event is the US jobs report on Friday at 11:30pm AEST. Economists expect about 67,000 new jobs, after a loss of 6,000 in November.",
+  "as_of": "2027-01-02T06:40",
+  "market_summary": "The US and Israel restarted major strikes on Iran late on Friday, US time, and Iran has fired back at Israel and Gulf states. Stock and oil markets were shut, so share prices here are still Thursday's. US oil rose nearly 8% in weekend trading on IG, and Bitcoin fell about 5%. Dearer oil could lift inflation and the 10-year yield, which closed Thursday at 5.21%. The US chip export bill is now reported to be law, and China has not said how it will respond. Oil futures reopen Monday at 9am AEST, and the US jobs report is Friday at 11:30pm AEST.",
   "takes": {
     "AMZN": {
       "take": "hold",
-      "reason": "US markets were shut Friday. Closed down 0.7% Thursday, less than the S&P 500's 0.9%, and ended 2026 up 17.0%. No major company news found.",
+      "reason": "No trading since Thursday, when it fell 0.7%. The Iran war has restarted. Iranian strikes in March knocked out Amazon cloud sites in the UAE and Bahrain; no new data-centre damage is confirmed.",
       "price_usd": 270.02,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "pe_forward": 27.27,
-      "source": "https://stockanalysis.com/stocks/amzn/"
+      "source": "https://insight.tmcnet.com/insight/new-strikes-on-iran-put-gulf-ai-data-centers-at-risk-fe2e13"
     },
     "AXOS": {
       "take": "hold",
-      "reason": "Closed up 0.3% Thursday while the market fell. Ended 2026 down 8.5%. No company news or cause found. Next results are January 28.",
+      "reason": "No trading since Thursday, when it rose 0.3%. No company news found. An oil jump could push interest rates up when markets reopen. Next results January 28.",
       "price_usd": 78.83,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "pe_forward": 7.83,
       "source": "https://stockanalysis.com/stocks/ax/"
     },
     "BABA": {
       "take": "hold",
-      "reason": "Closed up 0.7% Thursday in New York while the market fell; no cause found. Ended 2026 down 43.9%. China has promised to answer the US chip and car laws but has named no steps.",
+      "reason": "No trading since Thursday, when it rose 0.7%. The US chip bill is now reported to be law, and China has promised a response but named no steps.",
       "price_usd": 82.19,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "pe_forward": 9.7,
-      "source": "https://stockanalysis.com/stocks/baba/"
+      "source": "https://pomegra.io/news/export-controls-modernization-act-takes-effect-in-2027"
     },
     "ENPH": {
       "take": "watch",
-      "reason": "Closed down 1.0% Thursday, in line with the market, after a bigger fall at midday. Ended 2026 down 33.2%. No company news found.",
+      "reason": "No trading since Thursday, when it fell 1.0%. No company news found. If oil lifts bond yields, home solar loans get dearer.",
       "price_usd": 21.42,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "pe_forward": 20.35,
       "source": "https://stockanalysis.com/stocks/enph/"
     },
     "FIGR": {
       "take": "hold",
-      "reason": "US markets were shut Friday. Closed up 2.3% Thursday, the best of the listed holdings; no cause found. Ended 2026 down 40.1%. The new finance chief's start date was January 1.",
+      "reason": "No trading since Thursday, when it rose 2.3%. No company news found. Bitcoin fell about 5% after the Iran strikes, which may weigh on crypto-linked shares Monday.",
       "price_usd": 24.45,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "pe_forward": 16.75,
       "source": "https://stockanalysis.com/stocks/figr/"
     },
     "GOOGL": {
       "take": "hold",
-      "reason": "US markets were shut Friday. Closed down 0.3% Thursday and ended 2026 down 10.1%. New York's AI safety law took effect January 1; Google is one of six registered developers that must report serious incidents within 72 hours.",
+      "reason": "No trading since Thursday, when it fell 0.3%. Iran named Google's cloud sites in the region as targets in March. No new data-centre damage is confirmed.",
       "price_usd": 281.25,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "pe_forward": 20.4,
       "source": "https://stockanalysis.com/stocks/googl/"
     },
     "LDI": {
       "take": "watch",
-      "reason": "Closed down 4.8% Thursday, the worst of the listed holdings; no company news or cause found. Ended 2026 down 84.9%. Still far below the NYSE's $1 minimum; speculative only.",
+      "reason": "No trading since Thursday, when it fell 4.8%. No company news found. Still far below the NYSE's $1 minimum; speculative only.",
       "price_usd": 0.3124,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "source": "https://stockanalysis.com/stocks/ldi/"
     },
     "META": {
       "take": "hold",
-      "reason": "US markets were shut Friday. Closed down 0.3% Thursday and ended 2026 up 6.5%. New York's AI safety law took effect January 1; Meta is one of six registered developers that must report serious incidents within 72 hours.",
+      "reason": "No trading since Thursday, when it fell 0.3%. No company news found. Market risk is higher on Monday now the Iran war has restarted.",
       "price_usd": 703.13,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "pe_forward": 21.63,
       "source": "https://stockanalysis.com/stocks/meta/"
     },
     "MRVL": {
       "take": "hold",
-      "reason": "Closed down 1.5% Thursday, close to the chip index's 1.6% fall. Ended 2026 up 83.0%. TrendForce says some buyers of its optical network chips face waits of up to two years: strong demand, but supply limits sales.",
+      "reason": "No trading since Thursday, when it fell 1.5%. No company news found. The US chip bill is now reported to be law, and China's response is still unknown.",
       "price_usd": 155.54,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "pe_forward": 20.68,
       "source": "https://stockanalysis.com/stocks/mrvl/"
     },
     "MU": {
       "take": "hold",
-      "reason": "Closed down 2.6% Thursday, a ninth fall in a row and 20.9% in total. Still ended 2026 up 138.3%. South Korea's December chip exports rose 258%, so demand is holding, but memory contract prices have started to slip.",
+      "reason": "No trading since Thursday, its ninth fall in a row, 20.9% in total. No company news found. China's response to the US chip law is the next risk.",
       "price_usd": 680.03,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "pe_forward": 3.53,
       "source": "https://stockanalysis.com/stocks/mu/"
     },
     "NFLX": {
       "take": "hold",
-      "reason": "Closed up 0.1% Thursday while the market fell. Ended 2026 down 33.5%. No major company news found. Q4 results are January 21.",
+      "reason": "No trading since Thursday, when it rose 0.1%. No company news found. Q4 results are January 21.",
       "price_usd": 62.34,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "pe_forward": 17.41,
       "source": "https://stockanalysis.com/stocks/nflx/"
     },
     "NVDA": {
       "take": "hold",
-      "reason": "US markets were shut Friday. Closed down 1.3% Thursday and ended 2026 down 27.7%. The China chip bill is due to become law by Saturday 3pm AEST unless vetoed. China has named no response yet.",
+      "reason": "No trading since Thursday, when it fell 1.3%. The bill barring its best chips from China is now reported to be law. Its Stargate UAE project with OpenAI is in a region Iran is attacking.",
       "price_usd": 134.85,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "pe_forward": 9.34,
-      "source": "https://stockanalysis.com/stocks/nvda/"
+      "source": "https://pomegra.io/news/export-controls-modernization-act-takes-effect-in-2027"
     },
     "RKT": {
       "take": "hold",
-      "reason": "Closed down 1.6% Thursday. The 10-year yield, which guides mortgage rates, jumped to 5.21%, but no report ties the fall to it. Ended 2026 down 25.7%.",
+      "reason": "No trading since Thursday, when it fell 1.6%. Dearer oil could push up bond yields and mortgage rates, which were already at a six-week high of 7.25%.",
       "price_usd": 14.38,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "pe_forward": 25.02,
       "source": "https://stockanalysis.com/stocks/rkt/"
     },
     "TSM": {
       "take": "hold",
-      "reason": "Closed down 0.7% Thursday in New York, less than the S&P 500. Ended 2026 up 11.6%. TrendForce says its tight capacity is holding up network chip orders. Next results January 14.",
+      "reason": "No trading since Thursday, when it fell 0.7%. No company news found. December sales are due January 8 and results January 14.",
       "price_usd": 339.09,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "pe_forward": 16.38,
       "source": "https://stockanalysis.com/stocks/tsm/"
     },
@@ -117,25 +117,25 @@
       "take": "hold",
       "reason": "No new tender or round found. The last confirmed valuation is still $159B, from February.",
       "price_usd": null,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "mark_multiple": 2.27,
       "source": "https://stockanalysis.com/private/stripe/"
     },
     "OPENAI": {
       "take": "hold",
-      "reason": "No new round found. The latest valuation is still $1.25T, from November. New York's AI safety law took effect January 1 and covers OpenAI, which supports it.",
+      "reason": "No new round found. The latest valuation is still $1.25T, from November. Its Stargate UAE data centre in Abu Dhabi is in a region Iran is attacking; no damage is confirmed.",
       "price_usd": null,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "mark_multiple": 7.96,
       "source": "https://stockanalysis.com/private/openai/"
     }
   },
   "headlines": [
-    "US and ASX were shut Friday, so prices are unchanged. Both reopen Monday. No take or pick changes.",
-    "US chip bill is due to become law by Saturday 3pm AEST unless vetoed. China has named no response yet.",
-    "Five foreign ministers plan to visit Tehran, reportedly Sunday. Blasts were heard near the Strait of Hormuz Friday; the US denied any strikes.",
-    "BYD sold 4.61M vehicles in 2026, up just 0.07%. Overseas sales rose 76.5%, which means sales in China fell.",
-    "Trump raised the tariff on Canadian cars to 35% from 25%. The start date is not set; Canada says it will respond.",
-    "New York's AI safety law took effect. Anthropic, OpenAI, Google and Meta must report serious incidents within 72 hours."
+    "The Iran war has restarted: the US and Israel launched major strikes Friday, and Iran fired missiles at Israel and Gulf states.",
+    "Oil rose nearly 8% in weekend trading. Main oil futures reopen Monday 9am AEST, about when the ASX opens.",
+    "Iran says it will ban tankers from Gulf oil terminals from 11:30pm AEST Saturday, and calls any that defy it a target.",
+    "Bitcoin fell about 5% to near $46,900, a bad sign for crypto-linked shares such as Robinhood on Monday.",
+    "The US chip export bill is reported to be law, barring Nvidia's best chips from China. China has named no response.",
+    "No take or pick changes. Share prices are Thursday's; no new damage is confirmed at Amazon or other Gulf data centres."
   ]
 }
