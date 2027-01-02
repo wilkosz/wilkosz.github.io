@@ -1,12 +1,12 @@
 {
-  "as_of": "2027-01-02T00:40",
-  "summary": "All 30 live finds are still for sale at the same prices. Two tractors and one ripper were added, and three weaker listings made way for them. Nothing better turned up in homes, discs or diesel. New 110hp Lovols with loaders sit around $68,000 to $70,000, so a near-new one with implements at $70,000 is the one to check.",
+  "as_of": "2027-01-02T12:39",
+  "summary": "All 30 live finds are still for sale, and one got cheaper. Used loader tractors that clear every must sit at $57,000 to $77,000. New 2-bed container homes run $20,000 to $26,000. Diesel storage is the cheapest category, with 850 to 1,000 L for $250 to $700.",
   "headlines": [
-    "New: 2025 Lovol 110hp, 143 hours, loader, backhoe and implements, $70,000 plus buyer fee, Dubbo, about 410km.",
-    "New: 2023 Kioti PX1052, 1,390 hours, cab, loader and 4-in-1, $71,000 inc GST, Swan Hill, about 300km.",
-    "New: Daken single-shank ripper, 700mm deep, rated to 110hp, $995 plus freight.",
-    "No sales or price changes across the 30 finds already listed.",
-    "Next auction: 400 L diesel pod at Pickles Wagga, bidding starts 16 January, 9am."
+    "Lockhart 850 L diesel tank cut from $400 to $250, 150km away.",
+    "Back on the list: 2021 Deutz-Fahr 115hp with loader, 2,272 hours, $77,000 inc GST, Cohuna. It replaces the Dubbo Lovol, which is 410km away.",
+    "New single-tine ripper: Farmtech DK, 400-700mm depth, $1,950 + GST, Wodonga, 270km. Ask if it is fit for roots.",
+    "Nothing sold: all 30 finds were re-opened and are still listed.",
+    "Case JX100 with loader, 1,860 hours, Jindera, still goes to auction on 28 January with no premium."
   ],
   "finds": [
     {
@@ -22,7 +22,7 @@
         "linkage-style frame (photo)",
         "used, good",
         "no hp, shank size or depth stated",
-        "listed 9 weeks"
+        "listed 10 weeks"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1464338232242193/",
@@ -135,31 +135,32 @@
       "photo": "img/finds/fb-1092320053284936.jpg"
     },
     {
-      "key": "tfm-1061082",
+      "key": "tfm-556162",
       "want": "deep-ripper",
-      "title": "New Daken single-shank subsoil ripper, 700mm depth, up to 110hp",
-      "price_aud": 995,
-      "price_note": "inc GST; freight extra, not quoted",
-      "location": "Farm Supplies, delivers Australia wide",
-      "distance_km": null,
+      "title": "New Farmtech DK single-tine subsoiler, 400-700mm depth",
+      "price_aud": 1950,
+      "price_note": "exc GST, base price, delivery extra",
+      "location": "Wodonga, VIC",
+      "distance_km": 270,
       "detail": [
-        "single shank, 30mm thick",
-        "700mm working depth",
-        "rated to 110hp maximum",
-        "Category 2 linkage",
-        "shear bolt, replaceable point, galvanised",
-        "ad pitches it at compacted soil, tree roots not mentioned",
-        "photos show the 3-shank version",
-        "phone 07 3085 2777"
+        "new, 2026 model",
+        "single vertical tine",
+        "400-700mm working depth",
+        "155kg",
+        "needs 55hp",
+        "3-point linkage",
+        "ad does not mention tree roots",
+        "phone 02 6171 3175"
       ],
       "source": "TradeFarmMachinery",
-      "url": "https://www.tradefarmmachinery.com.au/detail/daken-cat-ii-single-shank-sub-soil-ripper-(max-110hp)-1061082",
+      "url": "https://www.tradefarmmachinery.com.au/detail/farmtech-dk-556162",
       "verdict": "decent",
-      "why": "The only ripper here with depth, shank and hp all stated. Too light for a tractor over 110hp; ask if it is fit for roots, and the freight.",
+      "why": "New single tine with depth and weight stated and a dealer 270km away; ask if the shank is rated for roots behind a 90-130hp tractor.",
       "status": "live",
       "first_seen": "2027-01-02",
       "updated": "2027-01-02",
-      "photo": "img/finds/tfm-1061082.jpg"
+      "photo": "img/finds/tfm-556162.jpg",
+      "photo_url": "https://assets.primecreative.com.au/imagegen/p/1280/960/s3/digital-cougar-assets/momoads/2017/12/12/155620/1.jpg"
     },
     {
       "key": "fb-1032322419300052",
@@ -191,7 +192,7 @@
       "key": "fb-1680015046874285",
       "want": "diesel-storage",
       "title": "850 L steel diesel tank",
-      "price_aud": 400,
+      "price_aud": 250,
       "location": "Lockhart, NSW",
       "distance_km": 150,
       "detail": [
@@ -206,12 +207,12 @@
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1680015046874285/",
       "verdict": "strong",
-      "why": "850 L for $400 and used for diesel by the seller; listed 12 weeks, so ask when it was last in use. Budget for a pump or a stand.",
+      "why": "850 L for $250, down from $400, and used for diesel by the seller; listed 12 weeks, so ask when it was last in use. Budget for a pump or a stand.",
       "status": "live",
       "first_seen": "2026-12-23",
       "updated": "2027-01-02",
       "photo": "img/finds/fb-1680015046874285.jpg",
-      "price_note": null,
+      "price_note": "was $400",
       "ends": null
     },
     {
@@ -567,7 +568,7 @@
         "hydraulic lift and transport wheels (photos)",
         "frame lettering looks like Ennor, maker not stated",
         "width and hp rating not stated",
-        "ad shows as listed a day ago"
+        "ad shows as listed 2 days ago"
       ],
       "source": "Facebook Marketplace",
       "url": "https://www.facebook.com/marketplace/item/1175540391853505/",
@@ -817,6 +818,33 @@
       "ends": null
     },
     {
+      "key": "fb-1351387397039734",
+      "want": "tractor",
+      "title": "2021 Deutz-Fahr AF 115GS cab tractor with loader, 2,272 hours",
+      "price_aud": 70000,
+      "price_note": "plus GST ($77,000 inc GST)",
+      "location": "Cohuna, VIC",
+      "distance_km": 270,
+      "detail": [
+        "2,272 hours",
+        "115hp",
+        "loader with bucket and forks",
+        "enclosed cab (photo)",
+        "used by a retired dairy farmer",
+        "AdBlue not stated",
+        "listed 4 weeks"
+      ],
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1351387397039734/",
+      "verdict": "strong",
+      "why": "Clears every must inside your 400km limit with the most power of the used tractors here; near the top of the budget once GST is added.",
+      "status": "live",
+      "ends": null,
+      "first_seen": "2027-01-02",
+      "updated": "2027-01-02",
+      "photo": "img/finds/fb-1351387397039734.jpg"
+    },
+    {
       "key": "fb-1536348871662174",
       "want": "tractor",
       "title": "2023 Kioti PX1052 cab tractor with loader and 4-in-1 bucket, 1,390 hours",
@@ -867,33 +895,6 @@
       "updated": "2027-01-02",
       "photo": "img/finds/auctionsplus-case-jx100-jindera.jpg",
       "photo_url": "https://auctionsplusblob.blob.core.windows.net/apmediaprod/Thumbnails/1639330306296244033_f01b83d3-784d-48ed-b7af-6b31e835ba6f.webp"
-    },
-    {
-      "key": "rb-16312203",
-      "want": "tractor",
-      "title": "2025 Lovol P4110 110hp cab tractor with loader, backhoe and implements, 143 hours",
-      "price_aud": 70000,
-      "price_note": "buy now or make offer; listing says not subject to GST; buyer transaction fee extra, amount not stated",
-      "location": "Dubbo, NSW",
-      "distance_km": 410,
-      "detail": [
-        "143 hours (meter reading, not guaranteed)",
-        "110hp, 4WD, A/C cab, 12F/12R shuttle",
-        "TZ10D loader, multi-purpose bucket",
-        "BH8600 backhoe with 3 buckets",
-        "slasher, mower, grader, land plane, auger, carry-all",
-        "Ritchie Bros check: engine, drivetrain and hydraulics worked",
-        "sold as-is, no condition disputes; warranty and AdBlue not stated"
-      ],
-      "source": "Ritchie Bros",
-      "url": "https://www.ritchiebros.com/au/pdp/2025-lovol-p4110-4wd-tractor/16312203",
-      "verdict": "decent",
-      "why": "About $2,000 more than a new 110hp Lovol, but with a backhoe and a shed of implements; about 10km past your 400km limit. Get the buyer fee and inspect first.",
-      "status": "live",
-      "first_seen": "2027-01-02",
-      "updated": "2027-01-02",
-      "photo": "img/finds/rb-16312203.jpg",
-      "photo_url": "https://cdn.ironpla.net/i/23579/540/b1c7b3be-ee44-3e96-b3ed-16cf0a7e540a-med.jpg"
     }
   ]
 }
