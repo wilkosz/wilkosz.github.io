@@ -54,11 +54,11 @@
     {
       "key": "2027-01-03-tehran-ministers",
       "date": "2027-01-03",
-      "time": "In doubt after the new strikes; no update found",
+      "time": "In doubt; no update found",
       "ticker": "MACRO",
       "title": "Five foreign ministers were due in Tehran for talks",
       "type": "other",
-      "why": "Planned before the war restarted; if it still happens, it is the first sign of talks",
+      "why": "Planned before the war restarted, and no talks are now reported; if it happens, it is the first sign of diplomacy",
       "link": "https://3news.com/news/world/trump-iran-strikes-not-imminent-tehran-talks-ministers"
     },
     {
@@ -66,10 +66,10 @@
       "date": "2027-01-03",
       "time": "6:00pm ET = 9:00am AEST Mon",
       "ticker": "MACRO",
-      "title": "Oil futures reopen after the Iran strikes",
+      "title": "Oil futures reopen after the Gulf attacks",
       "type": "other",
-      "why": "First full market price for the restarted war, around the same time the ASX opens",
-      "link": "https://conservativedailynews.com/2027/01/oil-prices-jump-after-iran-strikes-regular-markets-stay-closed-until-sunday/"
+      "why": "First full market price since attacks on Saudi sites and export halts in Qatar and Iraq; weekend trading had Brent above $100",
+      "link": "https://www.nbcnews.com/world/iran/live-blog/live-updates-iran-retaliatory-strikes-attack-us-israel-middle-east-rcna617424"
     },
     {
       "key": "2027-01-04-fed-barr-ai",
@@ -90,6 +90,16 @@
       "type": "central_bank",
       "why": "Topic is economists' use of AI; may not touch on rates",
       "link": "https://www.federalreserve.gov/newsevents/2027-january.htm"
+    },
+    {
+      "key": "2027-01-04-us-markets-reopen",
+      "date": "2027-01-04",
+      "time": "9:30am ET = 12:30am AEST Tue",
+      "ticker": "MARKET",
+      "title": "US shares reopen for the first session of 2027",
+      "type": "other",
+      "why": "First chance for US shares to react to the war and the chip export law",
+      "link": "https://noctaaa.substack.com/p/daily-brief-saturday-2-january-2027"
     },
     {
       "key": "2027-01-05-amd-ces",

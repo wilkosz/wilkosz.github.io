@@ -34,7 +34,7 @@
       "signal": "neutral",
       "why": "Ornn's H200 fell 2.6% on Jan 1, giving back the day before's rise. It is up over the week but down 28.4% in a month.",
       "watch": "H200 below $3.69, where it now sits.",
-      "note": "Ornn's A100 was last read at $0.91 on Dec 31. Silicon Data's daily table was unavailable this run, so its Dec 31 figure is carried over.",
+      "note": "Ornn's A100 was $0.88 on Jan 1, down 3.3% on the day. Ornn had no newer reading than Jan 1 this run. Silicon Data was not rechecked, so its Dec 31 figure is carried over.",
       "source": "https://data.ornn.com/markets/h200",
       "updated": "2027-01-02"
     },
@@ -44,10 +44,10 @@
       "value": "10-yr 5.21% (Dec 31); Fed funds 4.00-4.25%; US oil $80.87, Brent $90.33 (Dec 31 settlements)",
       "trend": "up",
       "signal": "neutral",
-      "why": "New US and Israeli strikes on Iran came after these prices. US oil rose nearly 8% in weekend trading on IG, so yields and building costs could rise when markets reopen.",
+      "why": "Attacks on Gulf oil and gas sites came after these prices. Weekend trading put US oil up almost 15% and Brent above $100, so yields and building costs could rise when markets reopen.",
       "watch": "Oil futures reopen Mon 9am AEST; jobs report Jan 8; CPI Jan 13; Fed decision Jan 27.",
       "note": "Weekend oil prices come from small round-the-clock markets and can differ from the real open. A 15% US tariff on refined copper started Jan 1. No new $/GW figure.",
-      "source": "https://www.logisticsinsider.in/us-iran-war-resumes-shipping-aviation-risks/",
+      "source": "https://www.nbcnews.com/world/iran/live-blog/live-updates-iran-retaliatory-strikes-attack-us-israel-middle-east-rcna617424",
       "updated": "2027-01-02"
     },
     {
@@ -106,8 +106,8 @@
       "signal": "neutral",
       "why": "Demand is strong, but the law bars sales of its best chips to China, and Google expects to match its AI chip volume in 2027.",
       "watch": "CES in early January; China's response; late-Feb print.",
-      "note": "No new company data. No official White House or Congress notice of the law was found. A rule on Chinese access to US cloud chips is due about March 2. Gulf projects such as Stargate UAE now carry war risk; no damage is confirmed.",
-      "source": "https://pomegra.io/news/export-controls-modernization-act-takes-effect-in-2027",
+      "note": "No new company data. Euronews reports the law bars Blackwell chips from China and requires location checks or similar safeguards on exported chips. No official notice of the law was found. Gulf projects such as Stargate UAE carry war risk; no damage has been reported.",
+      "source": "https://www.yahoo.com/news/politics/articles/trump-refuses-sign-chip-export-055145249.html",
       "updated": "2027-01-02"
     }
   ]

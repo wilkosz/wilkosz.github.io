@@ -1,18 +1,18 @@
 {
-  "as_of": "2027-01-02T06:40",
-  "market_summary": "The US and Israel restarted major strikes on Iran late on Friday, US time, and Iran has fired back at Israel and Gulf states. Stock and oil markets were shut, so share prices here are still Thursday's. US oil rose nearly 8% in weekend trading on IG, and Bitcoin fell about 5%. Dearer oil could lift inflation and the 10-year yield, which closed Thursday at 5.21%. The US chip export bill is now reported to be law, and China has not said how it will respond. Oil futures reopen Monday at 9am AEST, and the US jobs report is Friday at 11:30pm AEST.",
+  "as_of": "2027-01-02T18:25",
+  "market_summary": "The Iran war is now hitting Gulf oil supply. Saudi Arabia says Iran attacked its Ras Tanura refinery and Tanajib gas plant, and is still checking the damage. Qatar has suspended its gas ports, and sources told Reuters that Iraq's southern oil exports have stopped. Weekend prices put US oil up almost 15% and Brent above $100, but these are small markets, not the real open. Share prices here are still Thursday's. Dearer oil could push up inflation and the 10-year yield, last 5.21%. Oil futures reopen Monday at 9am AEST, and US shares open early Tuesday at 12:30am AEST.",
   "takes": {
     "AMZN": {
       "take": "hold",
-      "reason": "No trading since Thursday, when it fell 0.7%. The Iran war has restarted. Iranian strikes in March knocked out Amazon cloud sites in the UAE and Bahrain; no new data-centre damage is confirmed.",
+      "reason": "Markets are shut until Monday. No data centre had been reported hit by midday Saturday in Europe. Iran now also threatens undersea internet cables if attacks continue.",
       "price_usd": 270.02,
       "updated": "2027-01-02",
       "pe_forward": 27.27,
-      "source": "https://insight.tmcnet.com/insight/new-strikes-on-iran-put-gulf-ai-data-centers-at-risk-fe2e13"
+      "source": "https://thenextweb.com/news/iran-internet-blackout-us-israel-strikes-starlink"
     },
     "AXOS": {
       "take": "hold",
-      "reason": "No trading since Thursday, when it rose 0.3%. No company news found. An oil jump could push interest rates up when markets reopen. Next results January 28.",
+      "reason": "Markets are shut until Monday. No company news found. A bigger oil jump raises the risk of higher interest rates. Next results January 28.",
       "price_usd": 78.83,
       "updated": "2027-01-02",
       "pe_forward": 7.83,
@@ -20,15 +20,15 @@
     },
     "BABA": {
       "take": "hold",
-      "reason": "No trading since Thursday, when it rose 0.7%. The US chip bill is now reported to be law, and China has promised a response but named no steps.",
+      "reason": "Markets are shut until Monday. The US chip law stands, and no specific Chinese countermeasure has been found yet.",
       "price_usd": 82.19,
       "updated": "2027-01-02",
       "pe_forward": 9.7,
-      "source": "https://pomegra.io/news/export-controls-modernization-act-takes-effect-in-2027"
+      "source": "https://www.yahoo.com/news/politics/articles/trump-refuses-sign-chip-export-055145249.html"
     },
     "ENPH": {
       "take": "watch",
-      "reason": "No trading since Thursday, when it fell 1.0%. No company news found. If oil lifts bond yields, home solar loans get dearer.",
+      "reason": "Markets are shut until Monday. No company news found. Dearer oil could lift bond yields, which makes home solar loans cost more.",
       "price_usd": 21.42,
       "updated": "2027-01-02",
       "pe_forward": 20.35,
@@ -36,54 +36,54 @@
     },
     "FIGR": {
       "take": "hold",
-      "reason": "No trading since Thursday, when it rose 2.3%. No company news found. Bitcoin fell about 5% after the Iran strikes, which may weigh on crypto-linked shares Monday.",
+      "reason": "Markets are shut until Monday. No company news found. Bitcoin is down about 4% over a day after a small rebound, still a risk for crypto-linked shares.",
       "price_usd": 24.45,
       "updated": "2027-01-02",
       "pe_forward": 16.75,
-      "source": "https://stockanalysis.com/stocks/figr/"
+      "source": "https://qncnews.com/2027/01/02/weekend-oil-contracts-jump-10-per-cent-as-bitcoin-falls-near-47000-dollars/"
     },
     "GOOGL": {
       "take": "hold",
-      "reason": "No trading since Thursday, when it fell 0.3%. Iran named Google's cloud sites in the region as targets in March. No new data-centre damage is confirmed.",
+      "reason": "Markets are shut until Monday. No company news found, and no Gulf data centre had been reported hit by midday Saturday in Europe.",
       "price_usd": 281.25,
       "updated": "2027-01-02",
       "pe_forward": 20.4,
-      "source": "https://stockanalysis.com/stocks/googl/"
+      "source": "https://thenextweb.com/news/iran-internet-blackout-us-israel-strikes-starlink"
     },
     "LDI": {
       "take": "watch",
-      "reason": "No trading since Thursday, when it fell 4.8%. No company news found. Still far below the NYSE's $1 minimum; speculative only.",
+      "reason": "Markets are shut until Monday. No company news found. Higher mortgage rates would hurt. Still far below the NYSE's $1 minimum; speculative only.",
       "price_usd": 0.3124,
       "updated": "2027-01-02",
       "source": "https://stockanalysis.com/stocks/ldi/"
     },
     "META": {
       "take": "hold",
-      "reason": "No trading since Thursday, when it fell 0.3%. No company news found. Market risk is higher on Monday now the Iran war has restarted.",
+      "reason": "Markets are shut until Monday. No company news found. S&P 500 weekend contracts were down more than 1%, a guide rather than a real open.",
       "price_usd": 703.13,
       "updated": "2027-01-02",
       "pe_forward": 21.63,
-      "source": "https://stockanalysis.com/stocks/meta/"
+      "source": "https://qncnews.com/2027/01/02/weekend-oil-contracts-jump-10-per-cent-as-bitcoin-falls-near-47000-dollars/"
     },
     "MRVL": {
       "take": "hold",
-      "reason": "No trading since Thursday, when it fell 1.5%. No company news found. The US chip bill is now reported to be law, and China's response is still unknown.",
+      "reason": "Markets are shut until Monday. No company news found. China's response to the US chip law is still unknown.",
       "price_usd": 155.54,
       "updated": "2027-01-02",
       "pe_forward": 20.68,
-      "source": "https://stockanalysis.com/stocks/mrvl/"
+      "source": "https://www.yahoo.com/news/politics/articles/trump-refuses-sign-chip-export-055145249.html"
     },
     "MU": {
       "take": "hold",
-      "reason": "No trading since Thursday, its ninth fall in a row, 20.9% in total. No company news found. China's response to the US chip law is the next risk.",
+      "reason": "Markets are shut until Monday, after nine falls in a row totalling 20.9%. No company news found. China's response to the chip law is the next risk.",
       "price_usd": 680.03,
       "updated": "2027-01-02",
       "pe_forward": 3.53,
-      "source": "https://stockanalysis.com/stocks/mu/"
+      "source": "https://www.yahoo.com/news/politics/articles/trump-refuses-sign-chip-export-055145249.html"
     },
     "NFLX": {
       "take": "hold",
-      "reason": "No trading since Thursday, when it rose 0.1%. No company news found. Q4 results are January 21.",
+      "reason": "Markets are shut until Monday. No company news found. Q4 results are January 21.",
       "price_usd": 62.34,
       "updated": "2027-01-02",
       "pe_forward": 17.41,
@@ -91,15 +91,15 @@
     },
     "NVDA": {
       "take": "hold",
-      "reason": "No trading since Thursday, when it fell 1.3%. The bill barring its best chips from China is now reported to be law. Its Stargate UAE project with OpenAI is in a region Iran is attacking.",
+      "reason": "Markets are shut until Monday. The chip law bars its Blackwell chips from China. Jensen Huang is reported, not confirmed, to speak at CES on Tuesday US time.",
       "price_usd": 134.85,
       "updated": "2027-01-02",
       "pe_forward": 9.34,
-      "source": "https://pomegra.io/news/export-controls-modernization-act-takes-effect-in-2027"
+      "source": "https://www.yahoo.com/news/politics/articles/trump-refuses-sign-chip-export-055145249.html"
     },
     "RKT": {
       "take": "hold",
-      "reason": "No trading since Thursday, when it fell 1.6%. Dearer oil could push up bond yields and mortgage rates, which were already at a six-week high of 7.25%.",
+      "reason": "Markets are shut until Monday. No company news found. A bigger oil jump could push mortgage rates above the current 7.25%.",
       "price_usd": 14.38,
       "updated": "2027-01-02",
       "pe_forward": 25.02,
@@ -107,7 +107,7 @@
     },
     "TSM": {
       "take": "hold",
-      "reason": "No trading since Thursday, when it fell 0.7%. No company news found. December sales are due January 8 and results January 14.",
+      "reason": "Markets are shut until Monday. No company news found. December sales are due January 8 and results January 14.",
       "price_usd": 339.09,
       "updated": "2027-01-02",
       "pe_forward": 16.38,
@@ -123,19 +123,19 @@
     },
     "OPENAI": {
       "take": "hold",
-      "reason": "No new round found. The latest valuation is still $1.25T, from November. Its Stargate UAE data centre in Abu Dhabi is in a region Iran is attacking; no damage is confirmed.",
+      "reason": "No new round found. The latest valuation is still $1.25T, from November. No damage has been reported at its Stargate UAE site.",
       "price_usd": null,
       "updated": "2027-01-02",
       "mark_multiple": 7.96,
-      "source": "https://stockanalysis.com/private/openai/"
+      "source": "https://thenextweb.com/news/iran-internet-blackout-us-israel-strikes-starlink"
     }
   },
   "headlines": [
-    "The Iran war has restarted: the US and Israel launched major strikes Friday, and Iran fired missiles at Israel and Gulf states.",
-    "Oil rose nearly 8% in weekend trading. Main oil futures reopen Monday 9am AEST, about when the ASX opens.",
-    "Iran says it will ban tankers from Gulf oil terminals from 11:30pm AEST Saturday, and calls any that defy it a target.",
-    "Bitcoin fell about 5% to near $46,900, a bad sign for crypto-linked shares such as Robinhood on Monday.",
-    "The US chip export bill is reported to be law, barring Nvidia's best chips from China. China has named no response.",
-    "No take or pick changes. Share prices are Thursday's; no new damage is confirmed at Amazon or other Gulf data centres."
+    "Saudi Arabia says Iran attacked its Ras Tanura oil refinery and Tanajib gas plant. Damage is still being assessed.",
+    "Qatar suspended its gas ports, and sources told Reuters all of Iraq's southern oil exports have stopped.",
+    "Brent rose above $100 in weekend trading and US oil rose almost 15%. Main futures reopen Monday 9am AEST.",
+    "Iran says the Strait of Hormuz is closed. Two tankers were reported hit Saturday; Iran claims eight ships.",
+    "Trump says Iran's supreme leader is dead. Iran has not confirmed it, and no talks are reported.",
+    "No take or pick changes. Share prices are Thursday's, and no Gulf data centre has been reported hit."
   ]
 }

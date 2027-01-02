@@ -2,6 +2,70 @@
   {
     "date": "2027-01-02",
     "ticker": "MACRO",
+    "headline": "Saudi Arabia says Iran attacked Ras Tanura refinery and Tanajib gas plant",
+    "summary": "The defence ministry blamed Iran for both attacks. The energy ministry is still assessing the damage, and no effect on output has been given.",
+    "source": "https://thursdaytimes.com/2027/01/02/news/international/saudi-arabia-says-iran-attacked-ras-tanura-refinery-and-tanajib-gas-plant/",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "MACRO",
+    "headline": "Qatar suspends gas ports and Iraq's southern oil exports stop",
+    "summary": "QatarEnergy told ships to leave Ras Laffan and Mesaieed. Four sources told Reuters that Iraq's southern exports had halted. A senior Iranian official said ports, oil terminals and undersea internet cables would be targets if attacks continue.",
+    "source": "https://www.gmanetwork.com/news/topstories/world/1014399/middle-east-ports-order-vessels-to-leave-after-iran-threats/story/",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "MACRO",
+    "headline": "Trump says Iran's supreme leader is dead; Iran has not confirmed it",
+    "summary": "Iran's foreign minister said he was confident the leader was fine, and that the Strait of Hormuz is closed. NBC put weekend US oil up almost 15% at about $93 and Brent above $100.",
+    "source": "https://www.nbcnews.com/world/iran/live-blog/live-updates-iran-retaliatory-strikes-attack-us-israel-middle-east-rcna617424",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "MACRO",
+    "headline": "Two tankers reported hit as Iran claims strikes on eight ships",
+    "summary": "Ship captains reported hits off Saudi Arabia's Red Sea coast and in the Gulf of Oman; crews are safe and the attackers are not identified. Iran's claim of eight ships is unverified. US protection for ships in Hormuz is reported suspended.",
+    "source": "https://www.hngn.com/articles/274272/20270102/strait-hormuz-ship-attacks-running-tracker.htm",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "AMZN",
+    "headline": "No Gulf data centre reported hit in the new fighting",
+    "summary": "The Next Web found no report of a hit by midday Saturday, European time. Iran had threatened US AI sites in the region, and its March strikes left Amazon unable to restore its Bahrain cloud region.",
+    "source": "https://thenextweb.com/news/iran-internet-blackout-us-israel-strikes-starlink",
+    "impact": "neutral"
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "MARKET",
+    "headline": "Bitcoin steadies near $47,200 as weekend share contracts fall",
+    "summary": "Bitcoin dropped to about $46,600 before a small rebound, leaving it down about 4% over a day. Weekend S&P 500 and Nikkei contracts were down more than 1%.",
+    "source": "https://qncnews.com/2027/01/02/weekend-oil-contracts-jump-10-per-cent-as-bitcoin-falls-near-47000-dollars/",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "NVDA",
+    "headline": "Trump lets chip export law through but calls it ridiculous",
+    "summary": "Euronews reports the law bars Nvidia's Blackwell chips from China and requires location checks or similar safeguards on exported chips. The report names no specific Chinese countermeasure.",
+    "source": "https://www.yahoo.com/news/politics/articles/trump-refuses-sign-chip-export-055145249.html",
+    "impact": "negative"
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "TSLA",
+    "headline": "Tesla's battery storage sales hit a record 20.7 GWh in Q4",
+    "summary": "That is up 46% from 14.2 GWh a year earlier. Full-year storage rose 21% to 56.7 GWh, and car deliveries rose 12% to 1.84M, also a record.",
+    "source": "https://www.teslarati.com/tesla-q4-deliveries-record-annual-high/",
+    "impact": "positive"
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "MACRO",
     "headline": "US and Israel restart major strikes on Iran",
     "summary": "Trump said the attacks could go on \"a long time\". Iran fired missiles at Israel and Gulf states; Saudi Arabia says it shot down five. Israel targeted Supreme Leader Mojtaba Khamenei, whose fate is not known.",
     "source": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
@@ -574,69 +638,5 @@
     "summary": "The chip index was down 1.5%. No clear cause was found. The cost of insuring its debt was little changed at about 1,159bp on Tuesday.",
     "source": "https://stockanalysis.com/stocks/crwv/",
     "impact": "negative"
-  },
-  {
-    "date": "2026-12-30",
-    "ticker": "NVDA",
-    "headline": "GPU rent indexes disagree: Ornn's H100 price is down 16% in a month",
-    "summary": "Ornn, built from completed rentals, was $2.68 an hour on December 29, from $3.20 thirty days earlier. Silicon Data's index was $3.16, about 3% above late November.",
-    "source": "https://data.ornn.com/markets/h100-sxm",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-30",
-    "ticker": "MACRO",
-    "headline": "US oil falls to about $77 after stockpiles jump",
-    "summary": "US crude stocks rose 4.96 million barrels last week, the most since early August. A fall was expected. It was oil's fifth daily drop in a row.",
-    "source": "https://tradingeconomics.com/commodity/crude-oil",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-30",
-    "ticker": "MACRO",
-    "headline": "Chicago business index slows to 53.9 in December",
-    "summary": "It was 57.4 in November, and about 56.6 was expected. Above 50 still means growth. Its prices measure fell 11 points to the lowest since March.",
-    "source": "https://tradingeconomics.com/united-states/chicago-pmi",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-30",
-    "ticker": "MARKET",
-    "headline": "Chip shares pull Seoul down 1.7% on its last trading day of 2026",
-    "summary": "Prices are from afternoon trade, before the close. SK Hynix was down 3.5% and Samsung 2.8%. Hong Kong rose 0.9%, helped by electric car makers, and Japan's Nikkei rose 0.4%.",
-    "source": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-30",
-    "ticker": "1211.HK",
-    "headline": "BYD jumps in Hong Kong after China's new electric car subsidy",
-    "summary": "BYD was up 6.8% in Hong Kong on Wednesday afternoon, before the close. Nikkei Asia linked gains in Chinese EV shares to the 2027 subsidies announced Tuesday, which also cover buyers with no car to trade in.",
-    "source": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-and-chinese-ev-stocks-rally-on-beijing-s-new-subsidies",
-    "impact": "positive"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "AVGO",
-    "headline": "Broadcom reported to be lending Oracle up to $15.7B to buy OpenAI's chip",
-    "summary": "The Information names Broadcom as the lender; an earlier Semafor report said Nvidia. Both companies disclosed a loan of that size without naming each other. The rate is 5.5%, and nothing had been drawn by Nov 30.",
-    "source": "https://stockanalysis.com/news/oracle-broadcom-loan-openai-jalapeno-chips/",
-    "impact": "neutral"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "MARKET",
-    "headline": "S&P 500 falls 0.3% and chip index 1.9%; 10-year yield closes at 5.06%",
-    "summary": "The Nasdaq fell 0.6%. The 10-year yield rose for a ninth day to its highest close since Dec 3. The S&P 500's 50-day average closed below its 200-day for the first time since April 2025.",
-    "source": "https://pro.thestreet.com/market-commentary/stocks-slip-again-as-more-death-crosses-arrive",
-    "impact": "negative"
-  },
-  {
-    "date": "2026-12-29",
-    "ticker": "ANTHROPIC",
-    "headline": "SEC questioned Anthropic's compute deals in all six letters before its IPO",
-    "summary": "Anthropic reports about $900.9B of obligations, nearly all for compute. It now shows a further $150-175B estimate next to that total. Such letters are a normal part of an IPO.",
-    "source": "https://stockanalysis.com/news/anthropic-sec-letters-compute-deals/",
-    "impact": "neutral"
   }
 ]
